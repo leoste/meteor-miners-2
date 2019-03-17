@@ -12,11 +12,11 @@ Meteor Mining game
 1. do your work in folder "/mm2 datapack"
 2. run /build.bat
 3. first time: run following server command
-```mcfunction
+```
 /datapack enable "file/mm2" after vanilla
 ```
 otherwise: run
-```mcfunction
+```
 /reload
 ```
 
