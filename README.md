@@ -11,14 +11,8 @@ Meteor Mining game
 ## working on the datapack
 1. do your work in folder "/mm2 datapack"
 2. run /build.bat
-3. first time: run following server command
-```
-/datapack enable "file/mm2" after vanilla
-```
-otherwise: run
-```
-/reload
-```
+3. first time: run following server command /datapack enable "file/mm2" after vanilla
+otherwise: run /reload
 
 ## building or testing the world
 1. open file /server/server*.jar
