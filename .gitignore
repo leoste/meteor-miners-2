@@ -4,5 +4,5 @@
 /server/ops.json
 /server/usercache.json
 /server/whitelist.json
-/server/mm2-development/datapacks
+/server/world/datapacks/
 *.lnk
