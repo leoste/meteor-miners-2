@@ -4,5 +4,10 @@
 /server/ops.json
 /server/usercache.json
 /server/whitelist.json
+/server/world/advancements/
 /server/world/datapacks/
+/server/world/DIM1/
+/server/world/DIM-1/
+/server/world/stats/
+/server/world/poi/
 *.lnk
