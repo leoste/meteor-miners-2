@@ -1,1 +1,1 @@
-execute run function meteor_miners:game/block/loop
+execute run function meteor_miners:game/object/cube/loop
