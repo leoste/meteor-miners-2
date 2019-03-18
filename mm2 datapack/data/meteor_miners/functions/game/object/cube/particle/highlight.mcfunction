@@ -1,0 +1,1 @@
+execute run particle minecraft:cloud ~ ~ ~ 0.1 0.1 0.1 0.01 1 normal

@@ -1,0 +1,12 @@
+execute run particle minecraft:mycelium ~ ~-0.5 ~-0.5 0.2 0 0 0.01 2 normal
+execute run particle minecraft:mycelium ~ ~-0.5 ~0.5 0.2 0 0 0.01 2 normal
+execute run particle minecraft:mycelium ~ ~0.5 ~-0.5 0.2 0 0 0.01 2 normal
+execute run particle minecraft:mycelium ~ ~0.5 ~0.5 0.2 0 0 0.01 2 normal
+execute run particle minecraft:mycelium ~-0.5 ~-0.5 ~ 0 0 0.2 0.01 2 normal
+execute run particle minecraft:mycelium ~0.5 ~-0.5 ~ 0 0 0.2 0.01 2 normal
+execute run particle minecraft:mycelium ~-0.5 ~0.5 ~ 0 0 0.2 0.01 2 normal
+execute run particle minecraft:mycelium ~0.5 ~0.5 ~ 0 0 0.2 0.01 2 normal
+execute run particle minecraft:mycelium ~-0.5 ~ ~-0.5 0 0.2 0 0.01 2 normal
+execute run particle minecraft:mycelium ~0.5 ~ ~-0.5 0 0.2 0 0.01 2 normal
+execute run particle minecraft:mycelium ~-0.5 ~ ~0.5 0 0.2 0 0.01 2 normal
+execute run particle minecraft:mycelium ~0.5 ~ ~0.5 0 0.2 0 0.01 2 normal

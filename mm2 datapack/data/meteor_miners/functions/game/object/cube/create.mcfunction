@@ -1,2 +1,2 @@
-summon minecraft:area_effect_cloud 0 0 0 {CustomName:"\"created_cube\"",Tags:[],Age:-2147483648,Duration:-1,WaitTime:-2147483648}
-execute as @e[type=minecraft:area_effect_cloud,name=created_cube] run function meteor_miners:game/object/cube/on_create
+summon minecraft:area_effect_cloud ~ ~ ~ {CustomName:"\"create_cube\"",Tags:[],Age:-2147483648,Duration:-1,WaitTime:-2147483648}
+execute as @e[type=minecraft:area_effect_cloud,name=create_cube] run function meteor_miners:game/object/cube/on_create
