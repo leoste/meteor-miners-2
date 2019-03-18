@@ -1,0 +1,1 @@
+execute run function meteor_miners:game/block/loop
