@@ -1,0 +1,2 @@
+tag @e[type=minecraft:area_effect_cloud,name=cube,tag=!core] add connecting
+execute as @e[type=minecraft:area_effect_cloud,name=cube,tag=core] at @s run function meteor_miners:game/object/cube/connect/core
