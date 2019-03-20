@@ -1,0 +1,2 @@
+scoreboard players operation @s CubeEastId = *Temp4 CubeId
+scoreboard players operation @s CubeNorthId = *Temp1 CubeId
