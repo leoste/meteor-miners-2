@@ -113,15 +113,15 @@
     },
     "done": true
   },
-  "minecraft:recipes/decorations/magenta_bed": {
-    "criteria": {
-      "has_magenta_wool": "2019-03-20 19:06:27 +0200"
-    },
-    "done": true
-  },
   "minecraft:recipes/building_blocks/brown_wool": {
     "criteria": {
       "has_white_wool": "2019-03-20 19:05:27 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/magenta_bed": {
+    "criteria": {
+      "has_magenta_wool": "2019-03-20 19:06:27 +0200"
     },
     "done": true
   },
@@ -455,5 +455,5 @@
     },
     "done": true
   },
-  "DataVersion": 1938
+  "DataVersion": 1941
 }
