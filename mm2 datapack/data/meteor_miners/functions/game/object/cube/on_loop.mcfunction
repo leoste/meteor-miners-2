@@ -1,1 +1,0 @@
-execute run function meteor_miners:game/object/cube/on_loop/particle

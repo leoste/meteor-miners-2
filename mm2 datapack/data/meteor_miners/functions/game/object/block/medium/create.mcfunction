@@ -1,2 +1,0 @@
-summon minecraft:armor_stand ~ ~ ~ {CustomName:"\"create_medium_block\"",Invulnerable:1,Marker:1,NoGravity:1}
-execute as @e[type=minecraft:armor_stand,name="create_medium_block"] run function meteor_miners:game/object/block/medium/on_create
