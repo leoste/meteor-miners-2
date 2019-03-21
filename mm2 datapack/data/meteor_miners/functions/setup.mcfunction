@@ -25,5 +25,6 @@ scoreboard objectives setdisplay sidebar GameInfo
 # run other setups
 execute run function meteor_miners:lobby/setup
 execute run function meteor_miners:game/setup
+execute run function meteor_miners:object/setup
 
 say MM2 Datapack setup complete!
