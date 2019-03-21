@@ -1,0 +1,128 @@
+---- Minecraft Profiler Results ----
+// Speedy. Zoooooom!
+
+Time span: 15512 ms
+Tick span: 311 ticks
+// This is approximately 20.05 ticks per second. It should be 20 ticks per second
+
+--- BEGIN PROFILE DUMP ---
+
+[00] nextTickWait - 94.57%/94.57%
+[01] |   unspecified - 99.98%/94.55%
+[01] |   move - 0.02%/0.02%
+[01] |   rest - 0.01%/0.01%
+[00] tick - 5.42%/5.42%
+[01] |   commandFunctions - 61.52%/3.34%
+[02] |   |   minecraft:tick - 99.25%/3.31%
+[03] |   |   |   unspecified - 50.63%/1.68%
+[03] |   |   |   execute as @e[type=minecraft:area_effect_cloud,name=cube,tag=structuring] run function meteor_miners:object/cube/update_structure/compare_side - 14.29%/0.47%
+[03] |   |   |   tag @s remove structuring - 4.16%/0.14%
+[03] |   |   |   execute as @e[type=minecraft:area_effect_cloud,name=cube,tag=core] at @s run function meteor_miners:object/cube/update_structure/core - 2.96%/0.10%
+[03] |   |   |   execute if score *Temp CubeId = @s CubeWestId run function meteor_miners:object/cube/update_structure/side_west - 2.33%/0.08%
+[03] |   |   |   execute as @e[type=minecraft:area_effect_cloud,name=cube] at @s run function meteor_miners:object/cube/on_loop - 2.23%/0.07%
+[03] |   |   |   execute if score *Temp CubeId = @s CubeNorthId run function meteor_miners:object/cube/update_structure/side_north - 1.84%/0.06%
+[03] |   |   |   execute if score *Temp CubeId = @s CubeEastId run function meteor_miners:object/cube/update_structure/side_east - 1.72%/0.06%
+[03] |   |   |   execute run function meteor_miners:object/cube/on_loop/particle - 1.68%/0.06%
+[03] |   |   |   execute if score *Temp CubeId = @s CubeSouthId run function meteor_miners:object/cube/update_structure/side_south - 1.61%/0.05%
+[03] |   |   |   tag @e[type=minecraft:area_effect_cloud,name=cube,tag=!core] add structuring - 1.57%/0.05%
+[03] |   |   |   execute if score *Temp CubeId = @s CubeDownId run function meteor_miners:object/cube/update_structure/side_down - 1.56%/0.05%
+[03] |   |   |   scoreboard players operation @s CubeIdTemp = *Temp CubeId - 1.53%/0.05%
+[03] |   |   |   tp @s ^ ^ ^1 ~ ~ - 1.36%/0.04%
+[03] |   |   |   execute if score *Temp CubeId = @s CubeUpId run function meteor_miners:object/cube/update_structure/side_up - 1.29%/0.04%
+[03] |   |   |   execute if entity @s[tag=highlight] run function meteor_miners:object/cube/particle/highlight - 1.13%/0.04%
+[03] |   |   |   execute at @s run function meteor_miners:object/cube/update_structure/cube - 0.97%/0.03%
+[03] |   |   |   scoreboard players operation *Temp CubeId = @s CubeIdTemp - 0.93%/0.03%
+[03] |   |   |   tp @s ^1 ^ ^ ~ ~ - 0.88%/0.03%
+[03] |   |   |   scoreboard players operation *Temp CubeId = @s CubeId - 0.78%/0.03%
+[03] |   |   |   execute if score *State GameInfo = *lobby GameInfo run function meteor_miners:lobby/loop - 0.71%/0.02%
+[03] |   |   |   tp @s ^-1 ^ ^ ~ ~ - 0.67%/0.02%
+[03] |   |   |   execute run function meteor_miners:object/cube/particle/outline - 0.63%/0.02%
+[03] |   |   |   execute if score *State GameInfo = *ending GameInfo run function meteor_miners:game/ending - 0.45%/0.01%
+[03] |   |   |   execute if score *State GameInfo = *running GameInfo run function meteor_miners:game/running - 0.43%/0.01%
+[03] |   |   |   function meteor_miners:object/cube/update_structure/sides - 0.43%/0.01%
+[03] |   |   |   function meteor_miners:object/cube/update_structure/compare_side - 0.43%/0.01%
+[03] |   |   |   function meteor_miners:object/cube/particle/outline - 0.25%/0.01%
+[03] |   |   |   function meteor_miners:object/cube/on_loop - 0.11%/0.00%
+[03] |   |   |   execute if score *State GameInfo = *starting GameInfo run function meteor_miners:game/starting - 0.09%/0.00%
+[03] |   |   |   execute run function meteor_miners:object/cube/loop - 0.08%/0.00%
+[03] |   |   |   function meteor_miners:object/cube/on_loop/particle - 0.07%/0.00%
+[03] |   |   |   execute run function meteor_miners:object/cube/loop/update_structure - 0.06%/0.00%
+[03] |   |   |   function meteor_miners:object/cube/update_structure/cube - 0.05%/0.00%
+[03] |   |   |   function meteor_miners:game/running - 0.03%/0.00%
+[03] |   |   |   function meteor_miners:object/cube/update_structure/side_north - 0.02%/0.00%
+[03] |   |   |   function meteor_miners:object/cube/update_structure/core - 0.01%/0.00%
+[03] |   |   |   function meteor_miners:object/cube/loop - 0.01%/0.00%
+[03] |   |   |   function meteor_miners:object/cube/update_structure/side_west - 0.01%/0.00%
+[03] |   |   |   function meteor_miners:object/cube/update_structure/side_east - 0.01%/0.00%
+[03] |   |   |   function meteor_miners:object/cube/loop/update_structure - 0.00%/0.00%
+[02] |   |   unspecified - 0.75%/0.03%
+[01] |   levels - 32.29%/1.75%
+[02] |   |   world minecraft:overworld - 96.65%/1.69%
+[03] |   |   |   tick - 99.73%/1.69%
+[04] |   |   |   |   chunkSource - 82.89%/1.40%
+[05] |   |   |   |   |   chunks - 91.20%/1.28%
+[06] |   |   |   |   |   |   pollingChunks - 98.67%/1.26%
+[07] |   |   |   |   |   |   |   unspecified - 92.59%/1.17%
+[07] |   |   |   |   |   |   |   iceandsnow - 4.10%/0.05%
+[07] |   |   |   |   |   |   |   tickBlocks - 1.75%/0.02%
+[07] |   |   |   |   |   |   |   thunder - 1.55%/0.02%
+[06] |   |   |   |   |   |   unspecified - 1.33%/0.02%
+[05] |   |   |   |   |   purge - 7.02%/0.10%
+[05] |   |   |   |   |   unload - 0.92%/0.01%
+[06] |   |   |   |   |   |   unspecified - 57.64%/0.01%
+[06] |   |   |   |   |   |   chunk_unload - 22.76%/0.00%
+[06] |   |   |   |   |   |   poi - 19.60%/0.00%
+[05] |   |   |   |   |   unspecified - 0.86%/0.01%
+[04] |   |   |   |   entities - 14.23%/0.24%
+[05] |   |   |   |   |   regular - 93.44%/0.22%
+[06] |   |   |   |   |   |   tick - 80.27%/0.18%
+[07] |   |   |   |   |   |   |   minecraft:area_effect_cloud - 51.36%/0.09%
+[08] |   |   |   |   |   |   |   |   entityBaseTick - 64.27%/0.06%
+[08] |   |   |   |   |   |   |   |   unspecified - 35.73%/0.03%
+[07] |   |   |   |   |   |   |   unspecified - 38.21%/0.07%
+[07] |   |   |   |   |   |   |   minecraft:player - 8.78%/0.02%
+[07] |   |   |   |   |   |   |   chunkCheck - 1.65%/0.00%
+[06] |   |   |   |   |   |   unspecified - 18.98%/0.04%
+[06] |   |   |   |   |   |   remove - 0.76%/0.00%
+[05] |   |   |   |   |   unspecified - 4.45%/0.01%
+[05] |   |   |   |   |   blockEntities - 1.29%/0.00%
+[05] |   |   |   |   |   pendingBlockEntities - 0.55%/0.00%
+[05] |   |   |   |   |   global - 0.27%/0.00%
+[04] |   |   |   |   unspecified - 1.20%/0.02%
+[04] |   |   |   |   tickPending - 0.73%/0.01%
+[05] |   |   |   |   |   unspecified - 81.16%/0.01%
+[05] |   |   |   |   |   ticking - 13.43%/0.00%
+[05] |   |   |   |   |   cleaning - 5.42%/0.00%
+[04] |   |   |   |   weather - 0.53%/0.01%
+[04] |   |   |   |   village - 0.12%/0.00%
+[04] |   |   |   |   raid - 0.09%/0.00%
+[04] |   |   |   |   portalForcer - 0.09%/0.00%
+[04] |   |   |   |   world border - 0.08%/0.00%
+[04] |   |   |   |   blockEvents - 0.03%/0.00%
+[03] |   |   |   unspecified - 0.23%/0.00%
+[03] |   |   |   timeSync - 0.04%/0.00%
+[02] |   |   unspecified - 3.35%/0.06%
+[01] |   connection - 5.28%/0.29%
+[02] |   |   unspecified - 53.34%/0.15%
+[02] |   |   travel - 27.84%/0.08%
+[03] |   |   |   move - 41.76%/0.03%
+[03] |   |   |   rest - 31.16%/0.02%
+[03] |   |   |   unspecified - 27.08%/0.02%
+[02] |   |   livingEntityBaseTick - 8.58%/0.02%
+[02] |   |   entityBaseTick - 3.17%/0.01%
+[02] |   |   push - 2.67%/0.01%
+[02] |   |   ai - 1.99%/0.01%
+[03] |   |   |   unspecified - 65.88%/0.00%
+[03] |   |   |   newAi - 34.12%/0.00%
+[02] |   |   headTurn - 1.03%/0.00%
+[02] |   |   keepAlive - 0.73%/0.00%
+[02] |   |   rangeChecks - 0.42%/0.00%
+[02] |   |   jump - 0.24%/0.00%
+[01] |   unspecified - 0.58%/0.03%
+[01] |   server gui refresh - 0.25%/0.01%
+[01] |   tallying - 0.04%/0.00%
+[01] |   snooper - 0.03%/0.00%
+[01] |   players - 0.02%/0.00%
+[00] unspecified - 0.01%/0.01%
+--- END PROFILE DUMP ---
+
