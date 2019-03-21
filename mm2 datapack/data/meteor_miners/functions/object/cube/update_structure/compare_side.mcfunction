@@ -1,12 +1,6 @@
-scoreboard players operation @s CubeIdTemp2 = *Temp CubeId
 execute if score *Temp CubeId = @s CubeWestId run function meteor_miners:object/cube/update_structure/side_west
-scoreboard players operation *Temp CubeId = @s CubeIdTemp2
 execute if score *Temp CubeId = @s CubeEastId run function meteor_miners:object/cube/update_structure/side_east
-scoreboard players operation *Temp CubeId = @s CubeIdTemp2
 execute if score *Temp CubeId = @s CubeSouthId run function meteor_miners:object/cube/update_structure/side_south
-scoreboard players operation *Temp CubeId = @s CubeIdTemp2
 execute if score *Temp CubeId = @s CubeNorthId run function meteor_miners:object/cube/update_structure/side_north
-scoreboard players operation *Temp CubeId = @s CubeIdTemp2
 execute if score *Temp CubeId = @s CubeDownId run function meteor_miners:object/cube/update_structure/side_down
-scoreboard players operation *Temp CubeId = @s CubeIdTemp2
 execute if score *Temp CubeId = @s CubeUpId run function meteor_miners:object/cube/update_structure/side_up
