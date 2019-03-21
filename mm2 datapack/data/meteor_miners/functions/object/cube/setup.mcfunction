@@ -3,7 +3,9 @@ scoreboard objectives remove CubeId
 scoreboard objectives add CubeId dummy
 
 scoreboard objectives remove CubeIdTemp
-scoreboard objectives add CubeIdTemp
+scoreboard objectives add CubeIdTemp dummy
+scoreboard objectives remove CubeIdTemp2
+scoreboard objectives add CubeIdTemp2 dummy
 
 # Cube face ids. says what other Cube connects to this face.
 scoreboard objectives remove CubeNorthId
