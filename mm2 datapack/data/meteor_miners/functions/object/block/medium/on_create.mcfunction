@@ -9,6 +9,6 @@ function meteor_miners:object/cube/create
 scoreboard players operation *Temp4 CubeId = *Counter CubeId
 function meteor_miners:object/cube/create
 
-execute as @e[type=minecraft:area_effect_cloud,name=cube] run function meteor_miners:object/block/medium/create/cube
+execute as @e[type=minecraft:area_effect_cloud,name=cube] run function meteor_miners:object/block/medium/on_create/cube
 
 function meteor_miners:object/block/on_create

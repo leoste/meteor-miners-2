@@ -1,11 +1,10 @@
-say Begun MM2 Datapack setup.
+say MM2 Datapack setup begun.
 
 # these commands will be useful later
 # kill @e[type=minecraft:area_effect_cloud,name=gamer]
 # summon minecraft:area_effect_cloud 0 0 0 {CustomName:"{\"text\":\"gamer\"}",Tags:["lobby"],Age:-2147483648,Duration:-1,WaitTime:-2147483648}
 
 # game info objective. contains game info
-scoreboard objectives remove GameInfo
 scoreboard objectives add GameInfo dummy
 
 # game state. list of game states:
@@ -23,8 +22,8 @@ scoreboard players set *ending GameInfo 3
 scoreboard objectives setdisplay sidebar GameInfo
 
 # run other setups
-execute run function meteor_miners:lobby/setup
-execute run function meteor_miners:game/setup
-execute run function meteor_miners:object/setup
+execute run function meteor_miners:object/setup_objectives
+execute run function meteor_miners:lobby/setup_objectives
+execute run function meteor_miners:game/setup_objectives
 
 say MM2 Datapack setup complete!
