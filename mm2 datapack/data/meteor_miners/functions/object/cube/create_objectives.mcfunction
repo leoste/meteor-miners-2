@@ -2,6 +2,9 @@
 scoreboard objectives add CubeId dummy
 scoreboard objectives add CubeIdTemp dummy
 
+# id of the core of the bigger structure this cube is a part of
+scoreboard objectives add CubeCoreId dummy
+
 # Cube face ids. says what other Cube connects to this face.
 scoreboard objectives add CubeNorthId dummy
 scoreboard objectives add CubeSouthId dummy
