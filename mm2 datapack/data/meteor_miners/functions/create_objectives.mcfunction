@@ -22,8 +22,8 @@ scoreboard players set *ending GameInfo 3
 scoreboard objectives setdisplay sidebar GameInfo
 
 # run other setups
-execute run function meteor_miners:object/setup_objectives
-execute run function meteor_miners:lobby/setup_objectives
-execute run function meteor_miners:game/setup_objectives
+execute run function meteor_miners:object/create_objectives
+execute run function meteor_miners:lobby/create_objectives
+execute run function meteor_miners:game/create_objectives
 
 say MM2 Datapack setup complete!
