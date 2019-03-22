@@ -1,4 +1,5 @@
 tag @s remove updatingcore
+tag @s remove core
 execute if score *Temp CubeId = @s CubeWestId run scoreboard players operation @s CubeCoreId = *Temp CubeCoreId
 execute if score *Temp CubeId = @s CubeEastId run scoreboard players operation @s CubeCoreId = *Temp CubeCoreId
 execute if score *Temp CubeId = @s CubeNorthId run scoreboard players operation @s CubeCoreId = *Temp CubeCoreId
