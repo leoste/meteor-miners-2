@@ -1,0 +1,1 @@
+execute as @e[type=minecraft:area_effect_cloud,name=cube] run function meteor_miners:object/block/update_structure/cube
