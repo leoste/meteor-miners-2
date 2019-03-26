@@ -1,5 +1,4 @@
 tag @s remove updatingcore
-tag @s remove core
 scoreboard players operation @s CubeCoreId = *Temp CubeCoreId
 scoreboard players operation @s CubeCoreX = *Temp CubeCoreX
 scoreboard players operation @s CubeCoreY = *Temp CubeCoreY

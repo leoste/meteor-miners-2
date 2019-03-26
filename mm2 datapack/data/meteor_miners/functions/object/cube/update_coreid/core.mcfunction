@@ -1,6 +1,7 @@
 tag @s remove updatingcore
 scoreboard players operation *Temp CubeId = @s CubeId
 scoreboard players operation *Temp CubeCoreId = @s CubeId
+scoreboard players operation @s CubeCoreId = @s CubeId
 scoreboard players set @s CubeCoreX 0
 scoreboard players set @s CubeCoreY 0
 scoreboard players set @s CubeCoreZ 0
