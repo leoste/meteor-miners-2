@@ -1,0 +1,20 @@
+execute if entity @s[tag=core] run particle minecraft:block minecraft:white_wool ^ ^ ^ 0 0 0 1 1 normal
+execute if entity @s[scores={CubeCoreX=1}] run particle minecraft:block minecraft:yellow_wool ^ ^ ^ 0 0 0 1 1 normal
+execute if entity @s[scores={CubeCoreX=2}] run particle minecraft:block minecraft:orange_wool ^ ^ ^ 0 0 0 1 1 normal
+execute if entity @s[scores={CubeCoreX=3}] run particle minecraft:block minecraft:red_wool ^ ^ ^ 0 0 0 1 1 normal
+execute if entity @s[scores={CubeCoreY=1}] run particle minecraft:block minecraft:lime_wool ^ ^ ^ 0 0 0 1 1 normal
+execute if entity @s[scores={CubeCoreY=2}] run particle minecraft:block minecraft:green_wool ^ ^ ^ 0 0 0 1 1 normal
+execute if entity @s[scores={CubeCoreY=3}] run particle minecraft:block minecraft:brown_wool ^ ^ ^ 0 0 0 1 1 normal
+execute if entity @s[scores={CubeCoreZ=1}] run particle minecraft:block minecraft:cyan_wool ^ ^ ^ 0 0 0 1 1 normal
+execute if entity @s[scores={CubeCoreZ=2}] run particle minecraft:block minecraft:light_blue_wool ^ ^ ^ 0 0 0 1 1 normal
+execute if entity @s[scores={CubeCoreZ=3}] run particle minecraft:block minecraft:blue_wool ^ ^ ^ 0 0 0 1 1 normal
+
+execute if entity @s[scores={CubeCoreX=-1}] run particle minecraft:block minecraft:yellow_wool ^ ^ ^ 0 0 0 1 1 normal
+execute if entity @s[scores={CubeCoreX=-2}] run particle minecraft:block minecraft:orange_wool ^ ^ ^ 0 0 0 1 1 normal
+execute if entity @s[scores={CubeCoreX=-3}] run particle minecraft:block minecraft:red_wool ^ ^ ^ 0 0 0 1 1 normal
+execute if entity @s[scores={CubeCoreY=-1}] run particle minecraft:block minecraft:lime_wool ^ ^ ^ 0 0 0 1 1 normal
+execute if entity @s[scores={CubeCoreY=-2}] run particle minecraft:block minecraft:green_wool ^ ^ ^ 0 0 0 1 1 normal
+execute if entity @s[scores={CubeCoreY=-3}] run particle minecraft:block minecraft:brown_wool ^ ^ ^ 0 0 0 1 1 normal
+execute if entity @s[scores={CubeCoreZ=-1}] run particle minecraft:block minecraft:cyan_wool ^ ^ ^ 0 0 0 1 1 normal
+execute if entity @s[scores={CubeCoreZ=-2}] run particle minecraft:block minecraft:light_blue_wool ^ ^ ^ 0 0 0 1 1 normal
+execute if entity @s[scores={CubeCoreZ=-3}] run particle minecraft:block minecraft:blue_wool ^ ^ ^ 0 0 0 1 1 normal

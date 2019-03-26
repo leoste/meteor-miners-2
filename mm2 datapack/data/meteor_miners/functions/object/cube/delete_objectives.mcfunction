@@ -9,3 +9,10 @@ scoreboard objectives remove CubeEastId
 scoreboard objectives remove CubeWestId
 scoreboard objectives remove CubeUpId
 scoreboard objectives remove CubeDownId
+
+scoreboard objectives remove CubeCoreX
+scoreboard objectives remove CubeCoreY
+scoreboard objectives remove CubeCoreZ
+scoreboard objectives remove CubeCoreXTemp
+scoreboard objectives remove CubeCoreYTemp
+scoreboard objectives remove CubeCoreZTemp
