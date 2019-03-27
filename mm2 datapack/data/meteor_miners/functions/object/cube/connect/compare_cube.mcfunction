@@ -1,1 +1,6 @@
+execute if score @s CubeCoreX = *TempWest CubeCoreX if score @s CubeCoreY = *Temp CubeCoreY if score @s CubeCoreZ = *Temp CubeCoreZ run function meteor_miners:object/cube/connect/westeast/new_cube
+execute if score @s CubeCoreX = *TempEast CubeCoreX if score @s CubeCoreY = *Temp CubeCoreY if score @s CubeCoreZ = *Temp CubeCoreZ run function meteor_miners:object/cube/connect/eastwest/new_cube
+execute if score @s CubeCoreY = *TempDown CubeCoreY if score @s CubeCoreX = *Temp CubeCoreX if score @s CubeCoreZ = *Temp CubeCoreZ run function meteor_miners:object/cube/connect/downup/new_cube
+execute if score @s CubeCoreY = *TempUp CubeCoreY if score @s CubeCoreX = *Temp CubeCoreX if score @s CubeCoreZ = *Temp CubeCoreZ run function meteor_miners:object/cube/connect/updown/new_cube
 execute if score @s CubeCoreZ = *TempNorth CubeCoreZ if score @s CubeCoreX = *Temp CubeCoreX if score @s CubeCoreY = *Temp CubeCoreY run function meteor_miners:object/cube/connect/northsouth/new_cube
+execute if score @s CubeCoreZ = *TempSouth CubeCoreZ if score @s CubeCoreX = *Temp CubeCoreX if score @s CubeCoreY = *Temp CubeCoreY run function meteor_miners:object/cube/connect/southnorth/new_cube
