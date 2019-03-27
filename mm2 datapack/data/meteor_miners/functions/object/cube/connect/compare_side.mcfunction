@@ -10,16 +10,16 @@ scoreboard players operation *TempNorth CubeId = @s CubeId
 scoreboard players operation *TempSouth CubeId = @s CubeId
 
 scoreboard players operation *TempWest CubeCoreX = *Temp CubeCoreX
-scoreboard players remove *TempWest CubeCoreX 1
 scoreboard players operation *TempEast CubeCoreX = *Temp CubeCoreX
-scoreboard players add *TempEast CubeCoreX 1
 scoreboard players operation *TempDown CubeCoreY = *Temp CubeCoreY
-scoreboard players add *TempDown CubeCoreY 1
 scoreboard players operation *TempUp CubeCoreY = *Temp CubeCoreY
-scoreboard players remove *TempUp CubeCoreY 1
 scoreboard players operation *TempNorth CubeCoreZ = *Temp CubeCoreZ
-scoreboard players remove *TempNorth CubeCoreZ 1
 scoreboard players operation *TempSouth CubeCoreZ = *Temp CubeCoreZ
+scoreboard players remove *TempWest CubeCoreX 1
+scoreboard players add *TempEast CubeCoreX 1
+scoreboard players remove *TempDown CubeCoreY 1
+scoreboard players add *TempUp CubeCoreY 1
+scoreboard players remove *TempNorth CubeCoreZ 1
 scoreboard players add *TempSouth CubeCoreZ 1
 
 execute as @e[type=minecraft:area_effect_cloud,name=cube,tag=potential_from] run function meteor_miners:object/cube/connect/compare_cube

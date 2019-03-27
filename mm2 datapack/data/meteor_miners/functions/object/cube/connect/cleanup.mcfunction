@@ -2,4 +2,4 @@ execute as @e[type=minecraft:area_effect_cloud,name=cube,tag=connect_to] run fun
 tag @e remove connect_to
 tag @e remove connect_from
 tag @e remove potential_to
-tag @e remove potential_From
+tag @e remove potential_from
