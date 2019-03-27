@@ -1,0 +1,2 @@
+execute as @e[type=minecraft:area_effect_cloud,name=cube,tag=connect_to] run function meteor_miners:object/cube/update_connection/z/prepare_to
+execute as @e[type=minecraft:area_effect_cloud,name=cube,tag=connect_from] run function meteor_miners:object/cube/update_connection/z/prepare_from

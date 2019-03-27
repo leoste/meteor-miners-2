@@ -1,0 +1,3 @@
+function meteor_miners:object/cube/update_connection/z/prepare_compare_side
+execute as @e[type=minecraft:area_effect_cloud,name=cube,tag=potential_from] if score @s CubeCoreX = *Temp CubeCoreX if score @s CubeCoreY = *Temp CubeCoreY run function meteor_miners:object/cube/update_connection/southnorth/new_cube
+execute unless score *Temp CubeId = @s CubeId run scoreboard players operation @s CubeSouthId = *Temp CubeId
