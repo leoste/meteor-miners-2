@@ -1,0 +1,1 @@
+execute if score @s CubeCoreZ = *TempNorth CubeCoreZ if score @s CubeCoreX = *Temp CubeCoreX if score @s CubeCoreY = *Temp CubeCoreY run function meteor_miners:object/cube/connect/northsouth/new_cube
