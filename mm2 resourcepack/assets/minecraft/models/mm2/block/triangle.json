@@ -1,0 +1,34 @@
+{
+	"credit": "Made with Blockbench",
+	"textures": {
+		"0": "mm2/blocks/blue_metal_1x1",
+		"1": "mm2/blocks/blue_metal_1x1_triangle_hypothenus",
+		"2": "mm2/blocks/blue_metal_1x1_triangle_side",
+		"3": "mm2/blocks/blue_metal_1x1_triangle_top",
+		"4": "mm2/blocks/blue_metal_1x1_triangle_front"
+	},
+	"elements": [
+		{
+			"name": "diagonal",
+			"from": [0, 3, 0],
+			"to": [16, 3, 18.38478],
+			"rotation": {"angle": -45, "axis": "x", "origin": [0, 3, 0]},
+			"faces": {
+				"up": {"uv": [0, 0, 16, 16], "texture": "#1"}
+			}
+		},
+		{
+			"name": "base",
+			"from": [0, 0, 0],
+			"to": [16, 16, 16],
+			"faces": {
+				"north": {"uv": [0, 0, 16, 16], "texture": "#4"},
+				"east": {"uv": [0, 0, 16, 16], "texture": "#2"},
+				"south": {"uv": [0, 0, 16, 16], "texture": "#0"},
+				"west": {"uv": [0, 0, 16, 16], "rotation": 270, "texture": "#2"},
+				"up": {"uv": [0, 0, 16, 16], "rotation": 180, "texture": "#3"},
+				"down": {"uv": [0, 0, 16, 16], "texture": "#0"}
+			}
+		}
+	]
+}
