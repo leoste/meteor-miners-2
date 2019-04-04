@@ -30,5 +30,12 @@
 				"down": {"uv": [0, 0, 16, 16], "texture": "#0"}
 			}
 		}
-	]
+	],
+	"display": {
+		"head": {
+			"scale": [1.6, 1.6, 1.6],
+			"translation": [0, -7, 0],
+			"rotation": [0, 0, 0]
+		}
+	}
 }
