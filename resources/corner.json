@@ -1,11 +1,12 @@
 {
 	"credit": "Made with Blockbench",
 	"textures": {
+		"0": "mm2/blocks/blue_metal_1x1",
 		"1": "mm2/blocks/blue_metal_1x1_triangle_front",
 		"3": "mm2/blocks/blue_metal_1x1_triangle_side",
-		"7": "resources/blue_metal_1x1_corner_top",
+		"7": "mm2/blocks/blue_metal_1x1_corner_top",
 		"8": "mm2/blocks/blue_metal_1x1_corner_left_hypothenus",
-		"9": "mm2/blocks/blue_metal_1x1_triangle_right_hypothenus"
+		"9": "mm2/blocks/blue_metal_1x1_corner_right_hypothenus"
 	},
 	"elements": [
 		{
@@ -17,7 +18,7 @@
 				"south": {"uv": [0, 0, 16, 16], "texture": "#3"},
 				"west": {"uv": [0, 0, 16, 16], "rotation": 270, "texture": "#3"},
 				"up": {"uv": [0, 0, 16, 16], "rotation": 180, "texture": "#7"},
-				"down": {"uv": [0, 0, 16, 16], "rotation": 90, "texture": "#3"}
+				"down": {"uv": [0, 0, 16, 16], "texture": "#0"}
 			}
 		},
 		{
@@ -38,5 +39,12 @@
 				"up": {"uv": [0, 0, 16, 16], "rotation": 270, "texture": "#8"}
 			}
 		}
-	]
+	],
+	"display": {
+		"head": {
+			"scale": [1.6, 1.6, 1.6],
+			"translation": [0, -7, 0],
+			"rotation": [0, 0, 0]
+		}
+	}
 }
