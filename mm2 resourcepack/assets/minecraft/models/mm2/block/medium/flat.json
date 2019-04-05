@@ -1,0 +1,10 @@
+{
+    "parent": "mm2/block/medium",    
+	"display": {
+		"head": {
+			"scale": [1.6, 1.6, 1.6],
+			"translation": [-13, -7, -13],
+			"rotation": [0, 0, 0]
+		}
+	}
+}
