@@ -1,2 +1,3 @@
 scoreboard objectives remove BlockId
 scoreboard objectives remove BlockType
+scoreboard objectives remove BlockData

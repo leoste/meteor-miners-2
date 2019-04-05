@@ -7,6 +7,9 @@ say MM2 Datapack setup begun.
 # game info objective. contains game info
 scoreboard objectives add GameInfo dummy
 
+# used for constant numbers
+scoreboard objectives add Constant dummy
+
 # game state. list of game states:
 # 0 lobby. it handles lobby stuff
 # 1 starting. it should handle stopping lobby, level generation, player setup, countdown timer
@@ -17,6 +20,8 @@ scoreboard players set *lobby GameInfo 0
 scoreboard players set *starting GameInfo 1
 scoreboard players set *running GameInfo 2
 scoreboard players set *ending GameInfo 3
+
+scoreboard players set *16 Constant 16
 
 # for debugging purposes
 scoreboard objectives setdisplay sidebar GameInfo
