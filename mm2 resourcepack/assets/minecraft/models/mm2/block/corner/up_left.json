@@ -1,0 +1,10 @@
+{
+    "parent": "mm2/block/corner",    
+	"display": {
+		"head": {
+			"scale": [1.6, 1.6, 1.6],
+			"translation": [0, -7, 0],
+			"rotation": [0, 90, 0]
+		}
+	}
+}
