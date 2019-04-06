@@ -32,19 +32,18 @@
             this.radioButton2 = new System.Windows.Forms.RadioButton();
             this.radioButton1 = new System.Windows.Forms.RadioButton();
             this.button1 = new System.Windows.Forms.Button();
-            this.progressBar1 = new System.Windows.Forms.ProgressBar();
             this.groupBox2 = new System.Windows.Forms.GroupBox();
             this.groupBox3 = new System.Windows.Forms.GroupBox();
             this.groupBox4 = new System.Windows.Forms.GroupBox();
             this.textBox1 = new System.Windows.Forms.TextBox();
             this.groupBox5 = new System.Windows.Forms.GroupBox();
             this.betterPicturebox1 = new TextureRenderer.BetterPicturebox();
-            this._1x1_corner_right_diagonal = new TextureRenderer.ImageDisplay();
-            this._1x1_corner_left_diagonal = new TextureRenderer.ImageDisplay();
+            this._1x1_corner_right_hypothenus = new TextureRenderer.ImageDisplay();
+            this._1x1_corner_left_hypothenus = new TextureRenderer.ImageDisplay();
             this._1x1_corner_top = new TextureRenderer.ImageDisplay();
             this._2x2 = new TextureRenderer.ImageDisplay();
             this._2x1 = new TextureRenderer.ImageDisplay();
-            this._1x1_slope_diagonal = new TextureRenderer.ImageDisplay();
+            this._1x1_slope_hypothenus = new TextureRenderer.ImageDisplay();
             this._1x1_slope_top = new TextureRenderer.ImageDisplay();
             this._1x1_slope_front = new TextureRenderer.ImageDisplay();
             this._1x1_slope_side = new TextureRenderer.ImageDisplay();
@@ -55,6 +54,8 @@
             this.hintColorDisplay = new TextureRenderer.ColorDisplay();
             this.armorColorDisplay = new TextureRenderer.ColorDisplay();
             this.hullColorDisplay = new TextureRenderer.ColorDisplay();
+            this.button2 = new System.Windows.Forms.Button();
+            this.textBox2 = new System.Windows.Forms.TextBox();
             this.groupBox1.SuspendLayout();
             this.groupBox2.SuspendLayout();
             this.groupBox3.SuspendLayout();
@@ -114,13 +115,6 @@
             this.button1.UseVisualStyleBackColor = true;
             this.button1.Click += new System.EventHandler(this.button1_Click);
             // 
-            // progressBar1
-            // 
-            this.progressBar1.Location = new System.Drawing.Point(95, 12);
-            this.progressBar1.Name = "progressBar1";
-            this.progressBar1.Size = new System.Drawing.Size(77, 23);
-            this.progressBar1.TabIndex = 2;
-            // 
             // groupBox2
             // 
             this.groupBox2.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
@@ -139,7 +133,7 @@
             // 
             // groupBox3
             // 
-            this.groupBox3.Controls.Add(this._1x1_slope_diagonal);
+            this.groupBox3.Controls.Add(this._1x1_slope_hypothenus);
             this.groupBox3.Controls.Add(this._1x1_slope_top);
             this.groupBox3.Controls.Add(this._1x1_slope_front);
             this.groupBox3.Controls.Add(this._1x1_slope_side);
@@ -170,8 +164,8 @@
             // 
             // groupBox5
             // 
-            this.groupBox5.Controls.Add(this._1x1_corner_right_diagonal);
-            this.groupBox5.Controls.Add(this._1x1_corner_left_diagonal);
+            this.groupBox5.Controls.Add(this._1x1_corner_right_hypothenus);
+            this.groupBox5.Controls.Add(this._1x1_corner_left_hypothenus);
             this.groupBox5.Controls.Add(this._1x1_corner_top);
             this.groupBox5.Location = new System.Drawing.Point(6, 192);
             this.groupBox5.Name = "groupBox5";
@@ -190,25 +184,25 @@
             // 
             // _1x1_corner_right_diagonal
             // 
-            this._1x1_corner_right_diagonal.BackColor = System.Drawing.SystemColors.Control;
-            this._1x1_corner_right_diagonal.Color = System.Drawing.SystemColors.Control;
-            this._1x1_corner_right_diagonal.Image = null;
-            this._1x1_corner_right_diagonal.LabelText = "right diagonal";
-            this._1x1_corner_right_diagonal.Location = new System.Drawing.Point(126, 19);
-            this._1x1_corner_right_diagonal.Name = "_1x1_corner_right_diagonal";
-            this._1x1_corner_right_diagonal.Size = new System.Drawing.Size(54, 67);
-            this._1x1_corner_right_diagonal.TabIndex = 9;
+            this._1x1_corner_right_hypothenus.BackColor = System.Drawing.SystemColors.Control;
+            this._1x1_corner_right_hypothenus.Color = System.Drawing.SystemColors.Control;
+            this._1x1_corner_right_hypothenus.Image = null;
+            this._1x1_corner_right_hypothenus.LabelText = "right diagonal";
+            this._1x1_corner_right_hypothenus.Location = new System.Drawing.Point(126, 19);
+            this._1x1_corner_right_hypothenus.Name = "_1x1_corner_right_diagonal";
+            this._1x1_corner_right_hypothenus.Size = new System.Drawing.Size(54, 67);
+            this._1x1_corner_right_hypothenus.TabIndex = 9;
             // 
             // _1x1_corner_left_diagonal
             // 
-            this._1x1_corner_left_diagonal.BackColor = System.Drawing.SystemColors.Control;
-            this._1x1_corner_left_diagonal.Color = System.Drawing.SystemColors.Control;
-            this._1x1_corner_left_diagonal.Image = null;
-            this._1x1_corner_left_diagonal.LabelText = "left diagonal";
-            this._1x1_corner_left_diagonal.Location = new System.Drawing.Point(66, 19);
-            this._1x1_corner_left_diagonal.Name = "_1x1_corner_left_diagonal";
-            this._1x1_corner_left_diagonal.Size = new System.Drawing.Size(54, 67);
-            this._1x1_corner_left_diagonal.TabIndex = 6;
+            this._1x1_corner_left_hypothenus.BackColor = System.Drawing.SystemColors.Control;
+            this._1x1_corner_left_hypothenus.Color = System.Drawing.SystemColors.Control;
+            this._1x1_corner_left_hypothenus.Image = null;
+            this._1x1_corner_left_hypothenus.LabelText = "left diagonal";
+            this._1x1_corner_left_hypothenus.Location = new System.Drawing.Point(66, 19);
+            this._1x1_corner_left_hypothenus.Name = "_1x1_corner_left_diagonal";
+            this._1x1_corner_left_hypothenus.Size = new System.Drawing.Size(54, 67);
+            this._1x1_corner_left_hypothenus.TabIndex = 6;
             // 
             // _1x1_corner_top
             // 
@@ -245,14 +239,14 @@
             // 
             // _1x1_slope_diagonal
             // 
-            this._1x1_slope_diagonal.BackColor = System.Drawing.SystemColors.Control;
-            this._1x1_slope_diagonal.Color = System.Drawing.SystemColors.Control;
-            this._1x1_slope_diagonal.Image = null;
-            this._1x1_slope_diagonal.LabelText = "diagonal";
-            this._1x1_slope_diagonal.Location = new System.Drawing.Point(186, 19);
-            this._1x1_slope_diagonal.Name = "_1x1_slope_diagonal";
-            this._1x1_slope_diagonal.Size = new System.Drawing.Size(54, 67);
-            this._1x1_slope_diagonal.TabIndex = 8;
+            this._1x1_slope_hypothenus.BackColor = System.Drawing.SystemColors.Control;
+            this._1x1_slope_hypothenus.Color = System.Drawing.SystemColors.Control;
+            this._1x1_slope_hypothenus.Image = null;
+            this._1x1_slope_hypothenus.LabelText = "diagonal";
+            this._1x1_slope_hypothenus.Location = new System.Drawing.Point(186, 19);
+            this._1x1_slope_hypothenus.Name = "_1x1_slope_diagonal";
+            this._1x1_slope_hypothenus.Size = new System.Drawing.Size(54, 67);
+            this._1x1_slope_hypothenus.TabIndex = 8;
             // 
             // _1x1_slope_top
             // 
@@ -352,15 +346,35 @@
             this.hullColorDisplay.Size = new System.Drawing.Size(67, 17);
             this.hullColorDisplay.TabIndex = 2;
             // 
+            // button2
+            // 
+            this.button2.Enabled = false;
+            this.button2.Location = new System.Drawing.Point(95, 12);
+            this.button2.Name = "button2";
+            this.button2.Size = new System.Drawing.Size(77, 23);
+            this.button2.TabIndex = 6;
+            this.button2.Text = "Change path";
+            this.button2.UseVisualStyleBackColor = true;
+            // 
+            // textBox2
+            // 
+            this.textBox2.Location = new System.Drawing.Point(178, 14);
+            this.textBox2.Name = "textBox2";
+            this.textBox2.ReadOnly = true;
+            this.textBox2.Size = new System.Drawing.Size(311, 20);
+            this.textBox2.TabIndex = 7;
+            this.textBox2.Text = "..\\..\\..\\..\\mm2 resourcepack\\assets\\minecraft\\textures\\mm2\\blocks";
+            // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(1022, 624);
+            this.Controls.Add(this.textBox2);
+            this.Controls.Add(this.button2);
             this.Controls.Add(this.groupBox4);
             this.Controls.Add(this.betterPicturebox1);
             this.Controls.Add(this.groupBox2);
-            this.Controls.Add(this.progressBar1);
             this.Controls.Add(this.button1);
             this.Controls.Add(this.groupBox1);
             this.Name = "Form1";
@@ -373,6 +387,7 @@
             this.groupBox4.PerformLayout();
             this.groupBox5.ResumeLayout(false);
             this.ResumeLayout(false);
+            this.PerformLayout();
 
         }
 
@@ -388,13 +403,12 @@
         private ColorDisplay rivet2ColorDisplay;
         private ColorDisplay rivet1ColorDisplay;
         private System.Windows.Forms.Button button1;
-        private System.Windows.Forms.ProgressBar progressBar1;
         private System.Windows.Forms.GroupBox groupBox2;
         private ImageDisplay _1x1;
         private System.Windows.Forms.GroupBox groupBox3;
         private ImageDisplay _1x1_slope_side;
         private ImageDisplay _1x1_slope_front;
-        private ImageDisplay _1x1_slope_diagonal;
+        private ImageDisplay _1x1_slope_hypothenus;
         private ImageDisplay _1x1_slope_top;
         private BetterPicturebox betterPicturebox1;
         private System.Windows.Forms.GroupBox groupBox4;
@@ -402,9 +416,11 @@
         private ImageDisplay _2x2;
         private ImageDisplay _2x1;
         private System.Windows.Forms.GroupBox groupBox5;
-        private ImageDisplay _1x1_corner_left_diagonal;
+        private ImageDisplay _1x1_corner_left_hypothenus;
         private ImageDisplay _1x1_corner_top;
-        private ImageDisplay _1x1_corner_right_diagonal;
+        private ImageDisplay _1x1_corner_right_hypothenus;
+        private System.Windows.Forms.Button button2;
+        private System.Windows.Forms.TextBox textBox2;
     }
 }
 

@@ -4,6 +4,7 @@ using System.ComponentModel;
 using System.Data;
 using System.Drawing;
 using System.Drawing.Drawing2D;
+using System.IO;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
@@ -24,15 +25,15 @@ namespace TextureRenderer
             _1x1_slope_side.PictureClicked += PictureClicked;
             _1x1_slope_front.PictureClicked += PictureClicked;
             _1x1_slope_top.PictureClicked += PictureClicked;
-            _1x1_slope_diagonal.PictureClicked += PictureClicked;
+            _1x1_slope_hypothenus.PictureClicked += PictureClicked;
 
             _1x1_corner_top.PictureClicked += PictureClicked;
-            _1x1_corner_left_diagonal.PictureClicked += PictureClicked;
-            _1x1_corner_right_diagonal.PictureClicked += PictureClicked;
+            _1x1_corner_left_hypothenus.PictureClicked += PictureClicked;
+            _1x1_corner_right_hypothenus.PictureClicked += PictureClicked;
 
             rivet1ColorDisplay.Color = Color.FromArgb(112, 112, 112);
             rivet2ColorDisplay.Color = Color.FromArgb(143, 143, 143);
-            rivet3ColorDisplay.Color = Color.FromArgb(80, 80, 80);            
+            rivet3ColorDisplay.Color = Color.FromArgb(80, 80, 80);
         }
 
         private void PictureClicked(object sender, EventArgs e)
@@ -70,6 +71,18 @@ namespace TextureRenderer
             GenerateBasic();
             GenerateSlope();
             GenerateCorner();
+
+            string folder = textBox2.Text + "\\";
+            _1x1.Image.Save(folder + "1x1.png");
+            _2x1.Image.Save(folder + "2x1.png");
+            _2x2.Image.Save(folder + "2x2.png");
+            _1x1_slope_side.Image.Save(folder + "1x1_slope_side.png");
+            _1x1_slope_top.Image.Save(folder + "1x1_slope_top.png");
+            _1x1_slope_front.Image.Save(folder + "1x1_slope_front.png");
+            _1x1_slope_hypothenus.Image.Save(folder + "1x1_slope_hypothenus.png");
+            _1x1_corner_top.Image.Save(folder + "1x1_corner_top.png");
+            _1x1_corner_left_hypothenus.Image.Save(folder + "1x1_corner_left_hypothenus.png");
+            _1x1_corner_right_hypothenus.Image.Save(folder + "1x1_corner_right_hypothenus.png");            
         }
 
         private void GenerateBasic()
@@ -271,7 +284,7 @@ namespace TextureRenderer
             {
                 g.FillRectangle(hull, 0, 0, 16, 16);
             }
-            _1x1_slope_diagonal.Image = diagonal;
+            _1x1_slope_hypothenus.Image = diagonal;
         }
 
         private void GenerateCorner()
@@ -306,7 +319,7 @@ namespace TextureRenderer
                     new Point(x3, y2), new Point(x1, y2)
                 }));
             }
-            _1x1_corner_left_diagonal.Image = left;
+            _1x1_corner_left_hypothenus.Image = left;
 
             Bitmap right = new Bitmap(16 * scale, 16 * scale);
             using (Graphics g = Graphics.FromImage(right))
@@ -324,7 +337,7 @@ namespace TextureRenderer
                     new Point(x3, y1), new Point(x3, y3)
                 }));
             }
-            _1x1_corner_right_diagonal.Image = right;
+            _1x1_corner_right_hypothenus.Image = right;
         }
 
         private void DrawHint(Graphics g, int x, int y, int scale = 1)
