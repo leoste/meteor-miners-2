@@ -20,6 +20,3 @@ scoreboard objectives add CubeCoreZ dummy
 scoreboard objectives add CubeCoreXTemp dummy
 scoreboard objectives add CubeCoreYTemp dummy
 scoreboard objectives add CubeCoreZTemp dummy
-
-# used to assign ids to new Cubes. increments each time a new Cube is created
-scoreboard players set *Counter CubeId 0

@@ -3,11 +3,10 @@ scoreboard objectives add BlockId dummy
 
 # block type
 # 1 - tiny
-# 2 - triangle
+# 2 - slope
 # 3 - medium
+# 4 - corner
 scoreboard objectives add BlockType dummy
 
 # mostly just block rotation, meaning of values depends on each block
 scoreboard objectives add BlockData dummy
-
-scoreboard players set *Counter BlockId 0
