@@ -6,6 +6,8 @@ scoreboard objectives add CubeIdTemp dummy
 scoreboard objectives add CubeCoreId dummy
 
 # Cube face ids. says what other Cube connects to this face.
+# -1 = no cube connected yet
+# -2 = no cube can be connected
 scoreboard objectives add CubeNorthId dummy
 scoreboard objectives add CubeSouthId dummy
 scoreboard objectives add CubeEastId dummy

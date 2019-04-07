@@ -1,0 +1,2 @@
+summon minecraft:armor_stand ~ ~ ~ {CustomName:"\"create_slope_block\"",Invulnerable:1,Marker:1,NoGravity:1,ArmorItems:[{},{},{},{id:"minecraft:diamond_hoe",Count:1b,tag:{Unbreakable:1,Damage:64}}]}
+execute as @e[type=minecraft:armor_stand,name="create_slope_block"] run function meteor_miners:object/block/slope/on_create
