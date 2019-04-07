@@ -286,7 +286,7 @@ namespace TextureRenderer
             Bitmap diagonal = new Bitmap(16, 16);
             using (Graphics g = Graphics.FromImage(diagonal))
             {
-                g.FillRectangle(hull, 0, 0, 16, 16);
+                g.FillRectangle(armor, 0, 0, 16, 16);
             }
             _1x1_slope_hypothenus.Image = diagonal;
         }
