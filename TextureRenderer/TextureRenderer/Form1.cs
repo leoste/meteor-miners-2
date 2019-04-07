@@ -48,7 +48,11 @@ namespace TextureRenderer
             hullColorDisplay.Color = Color.FromArgb(134, 145, 191);
             armorColorDisplay.Color = Color.FromArgb(120, 131, 181);
             hintColorDisplay.Color = Color.FromArgb(145, 158, 201);
+
+            prefix = "blue_metal_";
         }
+
+        string prefix = "";
 
         Brush hull;
         Brush armor;
@@ -72,17 +76,17 @@ namespace TextureRenderer
             GenerateSlope();
             GenerateCorner();
 
-            string folder = textBox2.Text + "\\";
-            _1x1.Image.Save(folder + "1x1.png");
-            _2x1.Image.Save(folder + "2x1.png");
-            _2x2.Image.Save(folder + "2x2.png");
-            _1x1_slope_side.Image.Save(folder + "1x1_slope_side.png");
-            _1x1_slope_top.Image.Save(folder + "1x1_slope_top.png");
-            _1x1_slope_front.Image.Save(folder + "1x1_slope_front.png");
-            _1x1_slope_hypothenus.Image.Save(folder + "1x1_slope_hypothenus.png");
-            _1x1_corner_top.Image.Save(folder + "1x1_corner_top.png");
-            _1x1_corner_left_hypothenus.Image.Save(folder + "1x1_corner_left_hypothenus.png");
-            _1x1_corner_right_hypothenus.Image.Save(folder + "1x1_corner_right_hypothenus.png");            
+            string path = textBox2.Text + "\\" + prefix;
+            _1x1.Image.Save(path + "1x1.png");
+            _2x1.Image.Save(path + "2x1.png");
+            _2x2.Image.Save(path + "2x2.png");
+            _1x1_slope_side.Image.Save(path + "1x1_slope_side.png");
+            _1x1_slope_top.Image.Save(path + "1x1_slope_top.png");
+            _1x1_slope_front.Image.Save(path + "1x1_slope_front.png");
+            _1x1_slope_hypothenus.Image.Save(path + "1x1_slope_hypothenus.png");
+            _1x1_corner_top.Image.Save(path + "1x1_corner_top.png");
+            _1x1_corner_left_hypothenus.Image.Save(path + "1x1_corner_left_hypothenus.png");
+            _1x1_corner_right_hypothenus.Image.Save(path + "1x1_corner_right_hypothenus.png");            
         }
 
         private void GenerateBasic()

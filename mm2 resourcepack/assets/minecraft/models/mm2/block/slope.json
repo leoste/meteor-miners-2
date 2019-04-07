@@ -2,10 +2,10 @@
 	"credit": "Made with Blockbench",
 	"textures": {
 		"0": "mm2/blocks/blue_metal_1x1",
-		"1": "mm2/blocks/blue_metal_1x1_triangle_hypothenus",
-		"2": "mm2/blocks/blue_metal_1x1_triangle_side",
-		"3": "mm2/blocks/blue_metal_1x1_triangle_top",
-		"4": "mm2/blocks/blue_metal_1x1_triangle_front"
+		"1": "mm2/blocks/blue_metal_1x1_slope_hypothenus",
+		"2": "mm2/blocks/blue_metal_1x1_slope_side",
+		"3": "mm2/blocks/blue_metal_1x1_slope_top",
+		"4": "mm2/blocks/blue_metal_1x1_slope_front"
 	},
 	"elements": [
 		{
