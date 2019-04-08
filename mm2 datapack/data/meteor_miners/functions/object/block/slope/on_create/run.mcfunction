@@ -9,4 +9,4 @@ scoreboard players operation *Temp1 CubeId = *Counter CubeId
 scoreboard players operation @s CubeId = *Temp1 CubeId
 
 function meteor_miners:object/cube/create/marked_core
-execute as @e[type=minecraft:area_effect_cloud,name=cube,tag=marked] run function meteor_miners:object/block/medium/on_create/core
+execute as @e[type=minecraft:area_effect_cloud,name=cube,tag=marked] run function meteor_miners:object/block/slope/on_create/core
