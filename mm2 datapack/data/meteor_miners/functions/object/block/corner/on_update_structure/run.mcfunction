@@ -1,1 +1,1 @@
-execute positioned ~ ~-1.55 ~ run tp @s ^ ^ ^ ~ ~
+tp @s ^ ^ ^ ~ ~
