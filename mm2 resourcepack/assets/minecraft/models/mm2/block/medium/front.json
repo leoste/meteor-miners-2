@@ -3,7 +3,7 @@
 	"display": {
 		"head": {
 			"scale": [1.6, 1.6, 1.6],
-			"translation": [-12.8, 6.5, 0],
+			"translation": [-12.8, 6.3875, 0],
 			"rotation": [90, 0, 0]
 		}
 	}
