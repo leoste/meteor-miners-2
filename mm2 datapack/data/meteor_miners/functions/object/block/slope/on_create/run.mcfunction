@@ -1,6 +1,6 @@
 function meteor_miners:object/block/on_create
 
-scoreboard players set @s BlockType 2
+scoreboard players set @s BlockType 3
 scoreboard players set @s BlockData 0
 
 scoreboard players operation *Temp BlockId = @s BlockId

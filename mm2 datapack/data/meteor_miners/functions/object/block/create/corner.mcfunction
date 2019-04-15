@@ -1,2 +1,2 @@
-summon minecraft:armor_stand ~ ~ ~ {CustomName:"\"create_corner_block\"",Invulnerable:1,Marker:1,NoGravity:1,ArmorItems:[{},{},{},{id:"minecraft:diamond_hoe",Count:1b,tag:{Unbreakable:1,Damage:64}}]}
-execute as @e[type=minecraft:armor_stand,name="create_corner_block"] run function meteor_miners:object/block/corner/on_create/run
+function meteor_miners:object/block/create/block
+execute as @e[type=minecraft:armor_stand,name="create_block"] run function meteor_miners:object/block/corner/on_create/run

@@ -1,3 +1,3 @@
-execute if entity @s[scores={BlockType=2}] run function meteor_miners:object/block/slope/on_rotate/run
-execute if entity @s[scores={BlockType=3}] run function meteor_miners:object/block/medium/on_rotate/run
-execute if entity @s[scores={BlockType=5}] run function meteor_miners:object/block/corner/on_rotate/run
+execute if entity @s[scores={BlockType=2}] run function meteor_miners:object/block/medium/on_rotate/run
+execute if entity @s[scores={BlockType=3}] run function meteor_miners:object/block/slope/on_rotate/run
+execute if entity @s[scores={BlockType=6}] run function meteor_miners:object/block/corner/on_rotate/run
