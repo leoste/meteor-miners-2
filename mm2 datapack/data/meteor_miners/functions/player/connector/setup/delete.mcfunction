@@ -1,0 +1,4 @@
+scoreboard objectives remove ConState
+scoreboard objectives remove ConCubeFromId
+scoreboard objectives remove ConCubeToId
+scoreboard objectives remove ConDirection

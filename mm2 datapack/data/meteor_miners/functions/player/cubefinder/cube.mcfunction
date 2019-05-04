@@ -1,0 +1,1 @@
+scoreboard players operation *Temp FindCubeId = @s CubeId

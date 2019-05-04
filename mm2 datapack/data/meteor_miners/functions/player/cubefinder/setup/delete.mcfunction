@@ -1,0 +1,3 @@
+scoreboard objectives remove FindDistance
+scoreboard objectives remove FindCubeId
+scoreboard objectives remove FindCubeSide
