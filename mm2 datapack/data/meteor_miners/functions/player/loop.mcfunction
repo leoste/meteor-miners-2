@@ -1,0 +1,1 @@
+execute as @a[tag=ingame] run function meteor_miners:player/on_loop
