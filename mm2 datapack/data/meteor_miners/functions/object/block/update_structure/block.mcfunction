@@ -11,4 +11,4 @@ execute as @s store result entity @s Pose.Head[0] float 1 run data get entity @s
 scoreboard players operation *Temp BlockType = @s BlockType
 scoreboard players operation *Temp BlockType *= *4 Constant
 scoreboard players operation *Temp BlockType += @s BlockData
-execute as @s store result entity @s ArmorItems[3].tag.Damage int 1 run scoreboard players get *Temp BlockType
+execute as @s store result entity @s ArmorItems[3].tag.CustomModelData int 1 run scoreboard players get *Temp BlockType

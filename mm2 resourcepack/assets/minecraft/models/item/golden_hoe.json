@@ -1,0 +1,36 @@
+{
+	"parent": "item/handheld",
+	"textures": {
+		"layer0": "item/golden_hoe"
+	},
+	"overrides": [
+		{ "predicate": {"custom_model_data": 4}, "model": "mm2/block/tiny"},
+		{ "predicate": {"custom_model_data": 5}, "model": ""},
+		{ "predicate": {"custom_model_data": 6}, "model": ""},
+		{ "predicate": {"custom_model_data": 7}, "model": ""},
+		{ "predicate": {"custom_model_data": 8}, "model": "mm2/block/medium/flat"},
+		{ "predicate": {"custom_model_data": 9}, "model": "mm2/block/medium/front"},
+		{ "predicate": {"custom_model_data": 10}, "model": "mm2/block/medium/side"},
+		{ "predicate": {"custom_model_data": 11}, "model": ""},
+		{ "predicate": {"custom_model_data": 12}, "model": "mm2/block/slope/up_front"},
+		{ "predicate": {"custom_model_data": 13}, "model": "mm2/block/slope/up_left"},
+		{ "predicate": {"custom_model_data": 14}, "model": "mm2/block/slope/up_back"},
+		{ "predicate": {"custom_model_data": 15}, "model": "mm2/block/slope/up_right"},
+		{ "predicate": {"custom_model_data": 16}, "model": "mm2/block/slope/down_front"},
+		{ "predicate": {"custom_model_data": 17}, "model": "mm2/block/slope/down_left"},
+		{ "predicate": {"custom_model_data": 18}, "model": "mm2/block/slope/down_back"},
+		{ "predicate": {"custom_model_data": 19}, "model": "mm2/block/slope/down_right"},
+		{ "predicate": {"custom_model_data": 20}, "model": "mm2/block/slope/side_front"},
+		{ "predicate": {"custom_model_data": 21}, "model": "mm2/block/slope/side_left"},
+		{ "predicate": {"custom_model_data": 22}, "model": "mm2/block/slope/side_back"},
+		{ "predicate": {"custom_model_data": 23}, "model": "mm2/block/slope/side_right"},
+		{ "predicate": {"custom_model_data": 24}, "model": "mm2/block/corner/up_front"},
+		{ "predicate": {"custom_model_data": 25}, "model": "mm2/block/corner/up_left"},
+		{ "predicate": {"custom_model_data": 26}, "model": "mm2/block/corner/up_back"},
+		{ "predicate": {"custom_model_data": 27}, "model": "mm2/block/corner/up_right"},
+		{ "predicate": {"custom_model_data": 28}, "model": "mm2/block/corner/down_front"},
+		{ "predicate": {"custom_model_data": 29}, "model": "mm2/block/corner/down_left"},
+		{ "predicate": {"custom_model_data": 30}, "model": "mm2/block/corner/down_back"},
+		{ "predicate": {"custom_model_data": 31}, "model": "mm2/block/corner/down_right"}
+	]
+}
