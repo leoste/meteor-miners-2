@@ -1,2 +1,2 @@
 scoreboard players operation *Temp CubeId = @s CubeId
-execute at @s as @e[type=minecraft:armor_stand,name=block,tag=updatingblock] if score @s CubeId = *Temp CubeId positioned ~ ~-1.57 ~ run function meteor_miners:object/block/update_structure/block
+execute at @s as @e[type=minecraft:armor_stand,name=block,tag=updatingblock] if score @s CubeId = *Temp CubeId positioned ~ ~-1.445 ~ run function meteor_miners:object/block/update_structure/block
