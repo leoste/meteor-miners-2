@@ -1,5 +1,5 @@
-# 6 blocks or 96 1/16-nths
-scoreboard players set *Temp FindDistance 96
+# 6 blocks or 384 1/64-nths
+scoreboard players set *Temp FindDistance 384
 scoreboard players set *Temp FindCubeId -1
 scoreboard players set *Temp FindCubeSide -1
 execute at @s anchored eyes rotated as @s run function meteor_miners:player/cubefinder/recurse
