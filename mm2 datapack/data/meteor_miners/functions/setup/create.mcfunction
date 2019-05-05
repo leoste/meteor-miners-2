@@ -8,6 +8,9 @@ scoreboard objectives add GameInfo dummy
 # used for constant numbers
 scoreboard objectives add Constant dummy
 
+# for calculations using temps
+scoreboard objectives add Calc dummy
+
 # for debugging purposes
 scoreboard objectives setdisplay sidebar GameInfo
 

@@ -1,0 +1,1 @@
+summon minecraft:area_effect_cloud ~ ~ ~ {CustomName:"\"findray\"",Age:1,Duration:-1}

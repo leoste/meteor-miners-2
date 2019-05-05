@@ -1,2 +1,2 @@
-execute as @e[type=minecraft:area_effect_cloud,name=cube,distance=..0.5,sort=nearest,limit=1] run function meteor_miners:player/cubefinder/cube
+execute as @e[type=minecraft:area_effect_cloud,name=cube,distance=..0.866,sort=nearest,limit=1] run function meteor_miners:player/cubefinder/protocube
 execute if score *Temp FindCubeId matches -1 anchored feet run function meteor_miners:player/cubefinder/recurse
