@@ -1,1 +1,1 @@
-execute as @a[tag=ingame] run function meteor_miners:player/on_loop
+execute as @a[tag=ingame] at @s run function meteor_miners:player/on_loop
