@@ -1,0 +1,2 @@
+summon minecraft:area_effect_cloud 0.0 0.0 0.0 {CustomName:"\"maths\"",Age:1,Duration:-1,WaitTime:0}
+execute as @e[x=-1,y=-1,z=-1,dx=2,dy=2,dz=2,type=minecraft:area_effect_cloud,name=maths,limit=1] at @s run function maths:sin_and_cos/on_calculate
