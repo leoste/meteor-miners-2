@@ -8,3 +8,4 @@ execute at @s run kill @e[type=minecraft:area_effect_cloud,name=findtest,limit=5
 execute as @e[type=minecraft:area_effect_cloud,name=findtest] run function meteor_miners:player/cubefinder/found
 
 scoreboard players operation *Temp FindCubeId = @s CubeId
+execute at @s run particle minecraft:angry_villager ^ ^ ^ 0.2 0.2 0.2 0.01 1
