@@ -18,8 +18,3 @@ execute if score *TempZ Find matches ..-1 if score *TempZ Calc > *TempX Calc if 
 
 scoreboard players operation *Temp FindCubeId = @s CubeId
 #execute at @s run particle minecraft:angry_villager ^ ^ ^ 0.2 0.2 0.2 0.01 1
-
-scoreboard players operation *X debug = *TempX Find
-scoreboard players operation *Y debug = *TempY Find
-scoreboard players operation *Z debug = *TempZ Find
-scoreboard players operation *Side debug = *Temp FindCubeSide
