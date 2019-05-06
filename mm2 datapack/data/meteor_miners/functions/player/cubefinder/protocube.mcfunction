@@ -8,43 +8,45 @@ scoreboard players operation *TempRayZ Find -= *TempCubeZ Find
 # transform from y to grid according to angle
 
 scoreboard players operation *TempX Calc = *TempRayX Find
-scoreboard players operation *TempX Calc *= *TempCos1 Calc
-scoreboard players operation *TempX Calc /= *1000 Constant
-scoreboard players operation *Temp Calc = *TempRayZ Find
-scoreboard players operation *Temp Calc *= *TempSin1 Calc
-scoreboard players operation *Temp Calc /= *1000 Constant
-scoreboard players operation TempX Calc -= *Temp Calc
+#scoreboard players operation *TempX Calc *= *TempCos1 Calc
+#scoreboard players operation *TempX Calc /= *1000 Constant
+#scoreboard players operation *Temp Calc = *TempRayZ Find
+#scoreboard players operation *Temp Calc *= *TempSin1 Calc
+#scoreboard players operation *Temp Calc /= *1000 Constant
+#scoreboard players operation TempX Calc -= *Temp Calc
 scoreboard players operation *TempY Calc = *TempRayY Find
 scoreboard players operation *TempZ Calc = *TempRayZ Find
-scoreboard players operation *TempZ Calc *= *TempCos1 Calc
-scoreboard players operation *TempZ Calc /= *1000 Constant
-scoreboard players operation *Temp Calc = *TempRayX Find
-scoreboard players operation *Temp Calc *= *TempSin1 Calc
-scoreboard players operation *Temp Calc /= *1000 Constant
-scoreboard players operation TempZ Calc -= *Temp Calc
+#scoreboard players operation *TempZ Calc *= *TempCos1 Calc
+#scoreboard players operation *TempZ Calc /= *1000 Constant
+#scoreboard players operation *Temp Calc = *TempRayX Find
+#scoreboard players operation *Temp Calc *= *TempSin1 Calc
+#scoreboard players operation *Temp Calc /= *1000 Constant
+#scoreboard players operation TempZ Calc -= *Temp Calc
 
 # transform from z to grid according to angle
 
 scoreboard players operation *TempCastX Find = *TempX Calc
-scoreboard players operation *TempCastX Find *= *TempCos2 Calc
-scoreboard players operation *TempCastX Find /= *1000 Constant
-scoreboard players operation *TempCastX Find += *TempCubeX Find
-scoreboard players operation *Temp Calc = *TempY Calc
-scoreboard players operation *Temp Calc *= *TempSin1 Calc
-scoreboard players operation *Temp Calc /= *1000 Constant
-scoreboard players operation *TempCastX Find -= *Temp Calc
+#scoreboard players operation *TempCastX Find *= *TempCos2 Calc
+#scoreboard players operation *TempCastX Find /= *1000 Constant
+#scoreboard players operation *Temp Calc = *TempY Calc
+#scoreboard players operation *Temp Calc *= *TempSin1 Calc
+#scoreboard players operation *Temp Calc /= *1000 Constant
+#scoreboard players operation *TempCastX Find -= *Temp Calc
 scoreboard players operation *TempCastY Find = *TempY Calc
-scoreboard players operation *TempCastY Find += *TempCubeY Find
-scoreboard players operation *TempCastY Find *= *TempCos Calc
-scoreboard players operation *TempCastY Find /= *1000 Constant
-scoreboard players operation *Temp Calc = *TempX Calc
-scoreboard players operation *Temp Calc *= *TempSin1 Calc
-scoreboard players operation *Temp Calc /= *1000 Constant
-scoreboard players operation *TempCastY Find -= *Temp Calc
+#scoreboard players operation *TempCastY Find *= *TempCos Calc
+#scoreboard players operation *TempCastY Find /= *1000 Constant
+#scoreboard players operation *Temp Calc = *TempX Calc
+#scoreboard players operation *Temp Calc *= *TempSin1 Calc
+#scoreboard players operation *Temp Calc /= *1000 Constant
+#scoreboard players operation *TempCastY Find -= *Temp Calc
 scoreboard players operation *TempCastZ Find = *TempZ Calc
+
+scoreboard players operation *TempX Find = *TempCastX Find
+scoreboard players operation *TempY Find = *TempCastY Find
+scoreboard players operation *TempZ Find = *TempCastZ Find
+scoreboard players operation *TempCastX Find += *TempCubeX Find
+scoreboard players operation *TempCastY Find += *TempCubeY Find
 scoreboard players operation *TempCastZ Find += *TempCubeZ Find
-
-
 
 scoreboard players operation *TempX1 Calc = *TempCubeX Find
 scoreboard players operation *TempY1 Calc = *TempCubeY Find
