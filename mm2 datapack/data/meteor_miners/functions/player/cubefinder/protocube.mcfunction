@@ -1,7 +1,6 @@
 execute unless score @s CubeId = *Temp CubeId run function meteor_miners:player/cubefinder/protocube_data
 
-summon minecraft:area_effect_cloud ~ ~ ~ {CustomName:"\"findray\"",Age:-2147483648,Duration:-1,WaitTime:-2147483648}
-execute as @e[type=minecraft:area_effect_cloud,name=findray,limit=1,distance=..1] at @s run function meteor_miners:player/cubefinder/ray
+execute as @e[type=minecraft:area_effect_cloud,name=findray,limit=1] run function meteor_miners:player/cubefinder/ray
 scoreboard players operation *TempRayX Find -= *TempCubeX Find
 scoreboard players operation *TempRayY Find -= *TempCubeY Find
 scoreboard players operation *TempRayZ Find -= *TempCubeZ Find
