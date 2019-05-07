@@ -1,0 +1,1 @@
+execute as @e[x=0,y=0,z=0,dx=0,dy=0,dz=0,type=minecraft:area_effect_cloud,name=ozero,limit=1] at @s run function meteor_miners:maths/sin_and_cos/on_calculate

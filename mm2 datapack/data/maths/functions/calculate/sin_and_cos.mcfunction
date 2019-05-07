@@ -1,1 +1,0 @@
-execute as @e[x=-2,y=-2,z=-2,dx=4,dy=4,dz=4,type=minecraft:area_effect_cloud,name=maths,limit=1] at @s run function maths:sin_and_cos/on_calculate

@@ -3,3 +3,4 @@ execute positioned as @s rotated as @s run tp @s 0.0 0.0 0.0 ~-90 0
 execute positioned as @s rotated as @s run tp @s ^ ^ ^1
 execute store result score *Output1 MathsIO run data get entity @s Pos[2] 1000
 execute store result score *Output2 MathsIO run data get entity @s Pos[0] 1000
+tp @s 0 0 0

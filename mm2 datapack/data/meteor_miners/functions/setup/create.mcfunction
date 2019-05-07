@@ -16,3 +16,9 @@ scoreboard objectives setdisplay sidebar GameInfo
 
 # run other setups
 function meteor_miners:object/setup/create
+function meteor_miners:player/setup/create
+function meteor_miners:maths/setup/create
+
+# summon the entity used for simulating complex calculations and other measurements which require temporary entity
+# this is because it's more efficient to almost have it and teleport it around rather than summon and kill it constantly
+function meteor_miners:schedule_ozero

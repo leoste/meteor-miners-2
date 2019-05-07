@@ -14,3 +14,5 @@ scoreboard players set *1000 Constant 1000
 
 # run other setups
 function meteor_miners:object/setup/modify
+function meteor_miners:player/setup/modify
+function meteor_miners:maths/setup/modify
