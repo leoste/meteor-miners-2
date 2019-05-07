@@ -5,3 +5,4 @@
 # note: store data before running a maths function and get information out after
 scoreboard objectives add MathsIO dummy
 
+function maths:schedule_summon_maths

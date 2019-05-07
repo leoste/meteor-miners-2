@@ -1,10 +1,20 @@
-summon minecraft:area_effect_cloud ~0.5 ~ ~ {CustomName:"\"findtest\"",Tags:["east"],Age:-2147483648,Duration:-1,WaitTime:-2147483648}
-summon minecraft:area_effect_cloud ~-0.5 ~ ~ {CustomName:"\"findtest\"",Tags:["west"],Age:-2147483648,Duration:-1,WaitTime:-2147483648}
-summon minecraft:area_effect_cloud ~ ~0.5 ~ {CustomName:"\"findtest\"",Tags:["up"],Age:-2147483648,Duration:-1,WaitTime:-2147483648}
-summon minecraft:area_effect_cloud ~ ~-0.5 ~ {CustomName:"\"findtest\"",Tags:["down"],Age:-2147483648,Duration:-1,WaitTime:-2147483648}
-summon minecraft:area_effect_cloud ~ ~ ~0.5 {CustomName:"\"findtest\"",Tags:["south"],Age:-2147483648,Duration:-1,WaitTime:-2147483648}
-summon minecraft:area_effect_cloud ~ ~ ~-0.5 {CustomName:"\"findtest\"",Tags:["north"],Age:-2147483648,Duration:-1,WaitTime:-2147483648}
-execute at @s run kill @e[type=minecraft:area_effect_cloud,name=findtest,limit=5,sort=nearest]
-execute as @e[type=minecraft:area_effect_cloud,name=findtest] run function meteor_miners:player/cubefinder/found
+# get absolute values
+scoreboard players set *TempX Calc 0
+execute if score *TempX Find matches 0.. run scoreboard players operation *TempX Calc += *TempX Find
+execute if score *TempX Find matches ..-1 run scoreboard players operation *TempX Calc -= *TempX Find
+scoreboard players set *TempY Calc 0
+execute if score *TempY Find matches 0.. run scoreboard players operation *TempY Calc += *TempY Find
+execute if score *TempY Find matches ..-1 run scoreboard players operation *TempY Calc -= *TempY Find
+scoreboard players set *TempZ Calc 0
+execute if score *TempZ Find matches 0.. run scoreboard players operation *TempZ Calc += *TempZ Find
+execute if score *TempZ Find matches ..-1 run scoreboard players operation *TempZ Calc -= *TempZ Find
+
+execute if score *TempX Find matches 0.. if score *TempX Calc > *TempY Calc if score *TempX Calc > *TempZ Calc run scoreboard players set *Temp FindCubeSide 0
+execute if score *TempX Find matches ..-1 if score *TempX Calc > *TempY Calc if score *TempX Calc > *TempZ Calc run scoreboard players set *Temp FindCubeSide 1
+execute if score *TempY Find matches 0.. if score *TempY Calc > *TempX Calc if score *TempY Calc > *TempZ Calc run scoreboard players set *Temp FindCubeSide 3
+execute if score *TempY Find matches ..-1 if score *TempY Calc > *TempX Calc if score *TempY Calc > *TempZ Calc run scoreboard players set *Temp FindCubeSide 2
+execute if score *TempZ Find matches 0.. if score *TempZ Calc > *TempX Calc if score *TempZ Calc > *TempY Calc run scoreboard players set *Temp FindCubeSide 4
+execute if score *TempZ Find matches ..-1 if score *TempZ Calc > *TempX Calc if score *TempZ Calc > *TempY Calc run scoreboard players set *Temp FindCubeSide 5
 
 scoreboard players operation *Temp FindCubeId = @s CubeId
+#execute at @s run particle minecraft:angry_villager ^ ^ ^ 0.2 0.2 0.2 0.01 1
