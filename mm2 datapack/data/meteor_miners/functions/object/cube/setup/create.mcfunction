@@ -22,3 +22,11 @@ scoreboard objectives add CubeCoreZ dummy
 scoreboard objectives add CubeCoreXTemp dummy
 scoreboard objectives add CubeCoreYTemp dummy
 scoreboard objectives add CubeCoreZTemp dummy
+
+# cube max core coordinates. core cube stores this as a reference to its bounds.
+scoreboard objectives add CubeCoreMinX dummy
+scoreboard objectives add CubeCoreMaxX dummy
+scoreboard objectives add CubeCoreMinY dummy
+scoreboard objectives add CubeCoreMaxY dummy
+scoreboard objectives add CubeCoreMinZ dummy
+scoreboard objectives add CubeCoreMaxZ dummy

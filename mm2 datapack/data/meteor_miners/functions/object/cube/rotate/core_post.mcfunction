@@ -1,1 +1,1 @@
-function meteor_miners:object/cube/update_coreid/run
+function meteor_miners:object/cube/update_coreid/core
