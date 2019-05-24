@@ -1,4 +1,3 @@
-scoreboard objectives remove ConState
-scoreboard objectives remove ConCubeFromId
-scoreboard objectives remove ConCubeToId
-scoreboard objectives remove ConDirection
+scoreboard objectives remove ToolBlockState
+scoreboard objectives remove ToolBlockId
+scoreboard objectives remove ToolBlockCubeId
