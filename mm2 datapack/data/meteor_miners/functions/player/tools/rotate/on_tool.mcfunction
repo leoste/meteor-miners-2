@@ -1,0 +1,1 @@
+execute if score @s PlayerRightClick matches 1.. run function meteor_miners:player/tools/rotate/on_click
