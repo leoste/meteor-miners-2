@@ -1,0 +1,1 @@
+execute as @e[type=minecraft:area_effect_cloud,name=cube] if score @s CubeId = *Temp FindCubeId at @s run function meteor_miners:player/tools/blockhand/tocube
