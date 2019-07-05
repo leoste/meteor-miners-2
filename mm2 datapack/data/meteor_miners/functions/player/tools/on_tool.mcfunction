@@ -3,4 +3,4 @@ execute if score *Temp Calc matches 1 run function meteor_miners:player/tools/gr
 execute if score *Temp Calc matches 2 run function meteor_miners:player/tools/rotate/on_tool
 execute if score *Temp Calc matches 3 run function meteor_miners:player/tools/weld/on_tool
 
-# something to tp blocks that need to do so
+execute if score @s ToolBlockState matches 1 run function meteor_miners:player/tools/blockhand/run
