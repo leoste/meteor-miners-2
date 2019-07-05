@@ -1,1 +1,1 @@
-execute at @s rotated as @s as @e[type=minecraft:area_effect_cloud,name=cube,tag=core] if score @s CubeId = *Temp ToolBlockCubeId run function meteor_miners:player/tools/blockhand/nocube
+execute at @s as @e[type=minecraft:area_effect_cloud,name=cube,tag=core] if score @s CubeId = *Temp ToolBlockCubeId run function meteor_miners:player/tools/blockhand/nocube
