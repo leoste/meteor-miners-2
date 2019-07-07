@@ -1,0 +1,1 @@
+function meteor_miners:player/tools/block/lock/add
