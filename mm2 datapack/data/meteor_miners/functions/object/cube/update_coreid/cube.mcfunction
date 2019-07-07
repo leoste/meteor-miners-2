@@ -4,12 +4,12 @@ scoreboard players operation @s CubeCoreX = *Temp CubeCoreX
 scoreboard players operation @s CubeCoreY = *Temp CubeCoreY
 scoreboard players operation @s CubeCoreZ = *Temp CubeCoreZ
 
-execute if score @s CubeCoreX < *Temp CubeCoreMinX run scoreboard players operation *Temp CubeCoreMinX = @s CubeCoreX
-execute if score @s CubeCoreX > *Temp CubeCoreMaxX run scoreboard players operation *Temp CubeCoreMaxX = @s CubeCoreX
-execute if score @s CubeCoreY < *Temp CubeCoreMinY run scoreboard players operation *Temp CubeCoreMinY = @s CubeCoreY
-execute if score @s CubeCoreY > *Temp CubeCoreMaxY run scoreboard players operation *Temp CubeCoreMaxY = @s CubeCoreY
-execute if score @s CubeCoreZ < *Temp CubeCoreMinZ run scoreboard players operation *Temp CubeCoreMinZ = @s CubeCoreZ
-execute if score @s CubeCoreZ > *Temp CubeCoreMaxZ run scoreboard players operation *Temp CubeCoreMaxZ = @s CubeCoreZ
+execute if score @s CubeCoreX <= *Temp CubeCoreMinX run function meteor_miners:object/cube/update_coreid/setminx
+execute if score @s CubeCoreX >= *Temp CubeCoreMaxX run function meteor_miners:object/cube/update_coreid/setmaxx
+execute if score @s CubeCoreY <= *Temp CubeCoreMinY run function meteor_miners:object/cube/update_coreid/setminy
+execute if score @s CubeCoreY >= *Temp CubeCoreMaxY run function meteor_miners:object/cube/update_coreid/setmaxy
+execute if score @s CubeCoreZ <= *Temp CubeCoreMinZ run function meteor_miners:object/cube/update_coreid/setminz
+execute if score @s CubeCoreZ >= *Temp CubeCoreMaxZ run function meteor_miners:object/cube/update_coreid/setmaxz
 
 scoreboard players operation @s CubeIdTemp = *Temp CubeId
 scoreboard players operation *Temp CubeId = @s CubeId

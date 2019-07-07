@@ -30,3 +30,11 @@ scoreboard objectives add CubeCoreMinY dummy
 scoreboard objectives add CubeCoreMaxY dummy
 scoreboard objectives add CubeCoreMinZ dummy
 scoreboard objectives add CubeCoreMaxZ dummy
+
+# cube max core coordinate id-s. the cubes at each maximum coordinate.
+scoreboard objectives add CubeCoreMinXId dummy
+scoreboard objectives add CubeCoreMaxXId dummy
+scoreboard objectives add CubeCoreMinYId dummy
+scoreboard objectives add CubeCoreMaxYId dummy
+scoreboard objectives add CubeCoreMinZId dummy
+scoreboard objectives add CubeCoreMaxZId dummy

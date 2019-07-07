@@ -23,3 +23,10 @@ scoreboard objectives remove CubeCoreMinY
 scoreboard objectives remove CubeCoreMaxY
 scoreboard objectives remove CubeCoreMinZ
 scoreboard objectives remove CubeCoreMaxZ
+
+scoreboard objectives remove CubeCoreMinXId
+scoreboard objectives remove CubeCoreMaxXId
+scoreboard objectives remove CubeCoreMinYId
+scoreboard objectives remove CubeCoreMaxYId
+scoreboard objectives remove CubeCoreMinZId
+scoreboard objectives remove CubeCoreMaxZId
