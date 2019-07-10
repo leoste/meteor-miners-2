@@ -1,2 +1,0 @@
-scoreboard players operation *Temp CubeId = @s CubeCoreId
-execute as @e[type=minecraft:area_effect_cloud,name=cube,tag=core] if score @s CubeId = *Temp CubeId run function meteor_miners:object/cube/update_coreid/core
