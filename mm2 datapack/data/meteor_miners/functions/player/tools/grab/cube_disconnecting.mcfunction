@@ -5,4 +5,3 @@ execute unless score *Temp CubeDownId matches -1 if score @s CubeId = *Temp Cube
 execute unless score *Temp CubeNorthId matches -1 if score @s CubeId = *Temp CubeNorthId run function meteor_miners:player/tools/grab/disconnecting/south
 execute unless score *Temp CubeSouthId matches -1 if score @s CubeId = *Temp CubeSouthId run function meteor_miners:player/tools/grab/disconnecting/north
 tag @s add updatingcore
-say hi
