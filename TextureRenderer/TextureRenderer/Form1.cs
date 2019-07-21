@@ -30,10 +30,14 @@ namespace TextureRenderer
             _1x1_corner_top.PictureClicked += PictureClicked;
             _1x1_corner_left_hypothenus.PictureClicked += PictureClicked;
             _1x1_corner_right_hypothenus.PictureClicked += PictureClicked;
+            _1x2_core_container_outside.PictureClicked += PictureClicked;
+            _1x2_core_container_inside.PictureClicked += PictureClicked;
 
             rivet1ColorDisplay.Color = Color.FromArgb(112, 112, 112);
             rivet2ColorDisplay.Color = Color.FromArgb(143, 143, 143);
             rivet3ColorDisplay.Color = Color.FromArgb(80, 80, 80);
+            nuclearYellowColorDisplay.Color = Color.FromArgb(0xc1, 0xae, 0x11);
+            nuclearBlackColorDisplay.Color = Color.FromArgb(0x46, 0x45, 0x3b);
         }
 
         private void PictureClicked(object sender, EventArgs e)
@@ -46,7 +50,8 @@ namespace TextureRenderer
             if (!radioButton1.Checked) return;
 
             hullColorDisplay.Color = Color.FromArgb(134, 145, 191);
-            armorColorDisplay.Color = Color.FromArgb(120, 131, 181);
+            armor1ColorDisplay.Color = Color.FromArgb(120, 131, 181);
+            armor2ColorDisplay.Color = Color.FromArgb(0x3b, 0x3d, 0x46);
             hintColorDisplay.Color = Color.FromArgb(145, 158, 201);
 
             prefix = "blue_metal_";
@@ -55,27 +60,35 @@ namespace TextureRenderer
         string prefix = "";
 
         Brush hull;
-        Brush armor;
+        Brush armor1;
+        Brush armor2;
         Brush hint;
         Brush rivet1;
         Brush rivet2;
         Brush rivet3;
+        Brush radioYellow;
+        Brush radioBlack;
         int scale;
 
         private void button1_Click(object sender, EventArgs e)
         {
             hull = new SolidBrush(hullColorDisplay.Color);
-            armor = new SolidBrush(armorColorDisplay.Color);
+            armor1 = new SolidBrush(armor1ColorDisplay.Color);
+            armor2 = new SolidBrush(armor2ColorDisplay.Color);
             hint = new SolidBrush(hintColorDisplay.Color);
             rivet1 = new SolidBrush(rivet1ColorDisplay.Color);
             rivet2 = new SolidBrush(rivet2ColorDisplay.Color);
             rivet3 = new SolidBrush(rivet3ColorDisplay.Color);
+            radioYellow = new SolidBrush(nuclearYellowColorDisplay.Color);
+            radioBlack = new SolidBrush(nuclearBlackColorDisplay.Color);
             scale = Convert.ToInt32(textBox1.Text) / 16;
 
             GenerateBasic();
             GenerateSlope();
             GenerateCorner();
+            GenerateCore();
 
+            /*
             string path = textBox2.Text + "\\" + prefix;
             _1x1.Image.Save(path + "1x1.png");
             _2x1.Image.Save(path + "2x1.png");
@@ -86,7 +99,7 @@ namespace TextureRenderer
             _1x1_slope_hypothenus.Image.Save(path + "1x1_slope_hypothenus.png");
             _1x1_corner_top.Image.Save(path + "1x1_corner_top.png");
             _1x1_corner_left_hypothenus.Image.Save(path + "1x1_corner_left_hypothenus.png");
-            _1x1_corner_right_hypothenus.Image.Save(path + "1x1_corner_right_hypothenus.png");            
+            _1x1_corner_right_hypothenus.Image.Save(path + "1x1_corner_right_hypothenus.png");  /**/          
         }
 
         private void GenerateBasic()
@@ -233,7 +246,7 @@ namespace TextureRenderer
                     new Point(x1, y5)
                 }));
 
-                g.FillRegion(armor, CreatePolygon(new Point[] {
+                g.FillRegion(armor1, CreatePolygon(new Point[] {
                     new Point(x3, y1), new Point(x5, y3),
                     new Point(x5, y4),
                     new Point(x4, y4), new Point(x2, y2),
@@ -259,7 +272,7 @@ namespace TextureRenderer
                 g.Clip = new Region(new Rectangle(0, 13 * scale, 16 * scale, 3 * scale));
 
                 g.FillRectangle(hull, new Rectangle(0, 15 * scale, 16 * scale, scale));
-                g.FillRectangle(armor, new Rectangle(0, 13 * scale, 16 * scale, 2 * scale));
+                g.FillRectangle(armor1, new Rectangle(0, 13 * scale, 16 * scale, 2 * scale));
 
                 DrawArmorRivet(g, 1, 13);
                 DrawArmorRivet(g, 5, 13);
@@ -274,7 +287,7 @@ namespace TextureRenderer
                 g.Clip = new Region(new Rectangle(0, 0, 16 * scale, 3 * scale));
 
                 g.FillRectangle(hull, new Rectangle(0, 0, 16 * scale, scale));
-                g.FillRectangle(armor, new Rectangle(0, scale, 16 * scale, 2 * scale));
+                g.FillRectangle(armor1, new Rectangle(0, scale, 16 * scale, 2 * scale));
 
                 DrawArmorRivet(g, 1, 1);
                 DrawArmorRivet(g, 5, 1);
@@ -286,7 +299,7 @@ namespace TextureRenderer
             Bitmap diagonal = new Bitmap(16, 16);
             using (Graphics g = Graphics.FromImage(diagonal))
             {
-                g.FillRectangle(armor, 0, 0, 16, 16);
+                g.FillRectangle(armor1, 0, 0, 16, 16);
             }
             _1x1_slope_hypothenus.Image = diagonal;
         }
@@ -299,8 +312,8 @@ namespace TextureRenderer
                 g.Clip = new Region(new Rectangle(13 * scale, 0, 3 * scale, 3 * scale));
 
                 g.FillRectangle(hull, new Rectangle(13 * scale, 0, 3 * scale, scale));
-                g.FillRectangle(armor, new Rectangle(13 * scale, 0, 2 * scale, 2 * scale));
-                g.FillRectangle(armor, new Rectangle(14 * scale, scale, 2 * scale, 2 * scale));
+                g.FillRectangle(armor1, new Rectangle(13 * scale, 0, 2 * scale, 2 * scale));
+                g.FillRectangle(armor1, new Rectangle(14 * scale, scale, 2 * scale, 2 * scale));
 
                 DrawArmorRivet(g, 1, 1);
                 DrawArmorRivet(g, 5, 1);
@@ -318,7 +331,7 @@ namespace TextureRenderer
                 int y1 = 0;
                 int y2 = 16 * scale;
 
-                g.FillRegion(armor, CreatePolygon(new Point[] {
+                g.FillRegion(armor1, CreatePolygon(new Point[] {
                     new Point(x1, y1), new Point(x2, y1),
                     new Point(x3, y2), new Point(x1, y2)
                 }));
@@ -335,13 +348,97 @@ namespace TextureRenderer
                 int y2 = 16 * scale - 1;
                 int y3 = 16 * scale;
 
-                g.FillRegion(armor, CreatePolygon(new Point[] {
+                g.FillRegion(armor1, CreatePolygon(new Point[] {
                     new Point(x1, y3),
                     new Point(x1, y2), new Point(x2, y1),
                     new Point(x3, y1), new Point(x3, y3)
                 }));
             }
             _1x1_corner_right_hypothenus.Image = right;
+        }
+
+        private void GenerateCore()
+        {
+            Bitmap outside = new Bitmap(32 * scale, 32 * scale);
+            using (Graphics g = Graphics.FromImage(outside))
+            {
+                g.FillRectangle(hull, 0, 0, 12 * scale, 4 * scale);
+                g.FillRectangle(hull, 0, 28 * scale, 12 * scale, 4 * scale);
+                g.FillRectangle(hull, 0, 4 * scale, 4 * scale, 28 * scale);
+                g.FillRectangle(hull, 12 * scale, 0, 20 * scale, 32 * scale);
+
+                g.FillRectangle(armor2, 0, scale, 3 * scale, 30 * scale);
+                g.FillRectangle(armor2, 13 * scale, scale, 3 * scale, 30 * scale);
+
+                for (int i = 1; i <= 29; i += 4)
+                {
+                    DrawArmorRivet(g, 1, i, armor2);
+                    DrawArmorRivet(g, 13, i, armor2);
+                }
+
+                DrawRivet(g, 5, 1, scale);
+                DrawRivet(g, 9, 1, scale);
+                DrawRivet(g, 5, 29, scale);
+                DrawRivet(g, 9, 29, scale);
+
+                for (int i = 0; i <= 16; i+= 16)
+                {
+                    Brush brush = i == 0 ? armor2 : radioBlack;
+
+                    //rivets will be drawn over so only the armor is visible
+                    //theoretically should split up function but im lazy
+                    DrawArmorRivet(g, 21, i + 5, brush);
+                    DrawArmorRivet(g, 25, i + 5, brush);
+                    DrawArmorRivet(g, 21, i + 9, brush);
+                    DrawArmorRivet(g, 25, i + 9, brush);
+                    
+                    g.FillRectangle(brush, 21 * scale, (i + 1) * scale, 6 * scale, 14 * scale);
+                    g.FillRectangle(brush, 17 * scale, (i + 5) * scale, 4 * scale, 6 * scale);
+                    g.FillRectangle(brush, 27 * scale, (i + 5) * scale, 4 * scale, 6 * scale);
+
+                    for (int k = 1; k <= 13; k += 12)
+                    {
+                        int y1 = i + k;
+                        DrawArmorRivet(g, 21, y1, brush);
+                        DrawArmorRivet(g, 25, y1, brush);
+
+                        int x2 = k + 16;
+                        int y2 = i + 5;
+                        DrawArmorRivet(g, x2, y2, brush);
+                        DrawArmorRivet(g, x2, y2 + 4, brush);
+                    }
+                }
+                
+                DrawRivet(g, 17, 1, scale);
+                DrawRivet(g, 29, 1, scale);
+                DrawRivet(g, 17, 13, scale);
+                DrawRivet(g, 29, 13, scale);
+
+                g.FillEllipse(radioYellow, 21 * scale - 0.5f, 5 * scale - 0.5f, 6 * scale, 6 * scale);
+                g.FillEllipse(radioBlack, 23.5f * scale - 0.5f, 7.5f * scale - 0.5f, scale, scale);
+
+
+                //IM TNT IM GRIEFING
+                
+                Region oldclip = g.Clip;
+                Region newclip = new Region(oldclip.GetRegionData());
+                GraphicsPath path2 = new GraphicsPath();
+                path2.AddEllipse(23.25f * scale - 0.5f, 7.25f * scale - 0.5f, 1.5f * scale, 1.5f * scale);
+                newclip.Exclude(path2);
+                                
+                float circlex = 21.325f * scale - 0.5f;
+                float circley = 5.325f * scale - 0.5f;
+                float circled = 5.35f * scale;
+
+                g.Clip = newclip;
+
+                g.FillPie(radioBlack, circlex, circley, circled, circled, 0, 60);
+                g.FillPie(radioBlack, circlex, circley, circled, circled, 120, 60);
+                g.FillPie(radioBlack, circlex, circley, circled, circled, 240, 60);
+
+                g.Clip = oldclip;
+            }
+            _1x2_core_container_outside.Image = outside;
         }
 
         private void DrawHint(Graphics g, int x, int y, int scale = 1)
@@ -357,6 +454,11 @@ namespace TextureRenderer
         }
 
         private void DrawArmorRivet(Graphics g, int x, int y)
+        {
+            DrawArmorRivet(g, x, y, armor1);
+        }
+
+        private void DrawArmorRivet(Graphics g, int x, int y, Brush armor)
         {
             int sx = x * scale;
             int sy = y * scale;
@@ -385,6 +487,19 @@ namespace TextureRenderer
         }
 
         private Region CreatePolygon(Point[] points)
+        {
+            Region region;
+
+            using (GraphicsPath gp = new GraphicsPath())
+            {
+                gp.AddPolygon(points);
+                region = new Region(gp);
+            }
+
+            return region;
+        }
+
+        private Region CreatePolygonF(PointF[] points)
         {
             Region region;
 

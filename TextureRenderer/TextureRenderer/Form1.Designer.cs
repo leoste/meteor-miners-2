@@ -33,11 +33,16 @@
             this.radioButton1 = new System.Windows.Forms.RadioButton();
             this.button1 = new System.Windows.Forms.Button();
             this.groupBox2 = new System.Windows.Forms.GroupBox();
+            this.groupBox5 = new System.Windows.Forms.GroupBox();
             this.groupBox3 = new System.Windows.Forms.GroupBox();
             this.groupBox4 = new System.Windows.Forms.GroupBox();
             this.textBox1 = new System.Windows.Forms.TextBox();
-            this.groupBox5 = new System.Windows.Forms.GroupBox();
+            this.button2 = new System.Windows.Forms.Button();
+            this.textBox2 = new System.Windows.Forms.TextBox();
+            this.button3 = new System.Windows.Forms.Button();
+            this.groupBox6 = new System.Windows.Forms.GroupBox();
             this.betterPicturebox1 = new TextureRenderer.BetterPicturebox();
+            this._1x2_core_container_outside = new TextureRenderer.ImageDisplay();
             this._1x1_corner_right_hypothenus = new TextureRenderer.ImageDisplay();
             this._1x1_corner_left_hypothenus = new TextureRenderer.ImageDisplay();
             this._1x1_corner_top = new TextureRenderer.ImageDisplay();
@@ -48,36 +53,42 @@
             this._1x1_slope_front = new TextureRenderer.ImageDisplay();
             this._1x1_slope_side = new TextureRenderer.ImageDisplay();
             this._1x1 = new TextureRenderer.ImageDisplay();
+            this.armor2ColorDisplay = new TextureRenderer.ColorDisplay();
+            this.nuclearBlackColorDisplay = new TextureRenderer.ColorDisplay();
+            this.nuclearYellowColorDisplay = new TextureRenderer.ColorDisplay();
             this.rivet3ColorDisplay = new TextureRenderer.ColorDisplay();
             this.rivet2ColorDisplay = new TextureRenderer.ColorDisplay();
             this.rivet1ColorDisplay = new TextureRenderer.ColorDisplay();
             this.hintColorDisplay = new TextureRenderer.ColorDisplay();
-            this.armorColorDisplay = new TextureRenderer.ColorDisplay();
+            this.armor1ColorDisplay = new TextureRenderer.ColorDisplay();
             this.hullColorDisplay = new TextureRenderer.ColorDisplay();
-            this.button2 = new System.Windows.Forms.Button();
-            this.textBox2 = new System.Windows.Forms.TextBox();
+            this._1x2_core_container_inside = new TextureRenderer.ImageDisplay();
             this.groupBox1.SuspendLayout();
             this.groupBox2.SuspendLayout();
+            this.groupBox5.SuspendLayout();
             this.groupBox3.SuspendLayout();
             this.groupBox4.SuspendLayout();
-            this.groupBox5.SuspendLayout();
+            this.groupBox6.SuspendLayout();
             this.SuspendLayout();
             // 
             // groupBox1
             // 
             this.groupBox1.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
             | System.Windows.Forms.AnchorStyles.Left)));
+            this.groupBox1.Controls.Add(this.armor2ColorDisplay);
+            this.groupBox1.Controls.Add(this.nuclearBlackColorDisplay);
+            this.groupBox1.Controls.Add(this.nuclearYellowColorDisplay);
             this.groupBox1.Controls.Add(this.rivet3ColorDisplay);
             this.groupBox1.Controls.Add(this.rivet2ColorDisplay);
             this.groupBox1.Controls.Add(this.rivet1ColorDisplay);
             this.groupBox1.Controls.Add(this.hintColorDisplay);
-            this.groupBox1.Controls.Add(this.armorColorDisplay);
+            this.groupBox1.Controls.Add(this.armor1ColorDisplay);
             this.groupBox1.Controls.Add(this.hullColorDisplay);
             this.groupBox1.Controls.Add(this.radioButton2);
             this.groupBox1.Controls.Add(this.radioButton1);
             this.groupBox1.Location = new System.Drawing.Point(12, 41);
             this.groupBox1.Name = "groupBox1";
-            this.groupBox1.Size = new System.Drawing.Size(160, 185);
+            this.groupBox1.Size = new System.Drawing.Size(243, 285);
             this.groupBox1.TabIndex = 0;
             this.groupBox1.TabStop = false;
             this.groupBox1.Text = "Colorset";
@@ -119,17 +130,30 @@
             // 
             this.groupBox2.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
             | System.Windows.Forms.AnchorStyles.Left)));
+            this.groupBox2.Controls.Add(this.groupBox6);
             this.groupBox2.Controls.Add(this.groupBox5);
             this.groupBox2.Controls.Add(this._2x2);
             this.groupBox2.Controls.Add(this._2x1);
             this.groupBox2.Controls.Add(this.groupBox3);
             this.groupBox2.Controls.Add(this._1x1);
-            this.groupBox2.Location = new System.Drawing.Point(178, 41);
+            this.groupBox2.Location = new System.Drawing.Point(261, 41);
             this.groupBox2.Name = "groupBox2";
             this.groupBox2.Size = new System.Drawing.Size(311, 571);
             this.groupBox2.TabIndex = 3;
             this.groupBox2.TabStop = false;
             this.groupBox2.Text = "Textures";
+            // 
+            // groupBox5
+            // 
+            this.groupBox5.Controls.Add(this._1x1_corner_right_hypothenus);
+            this.groupBox5.Controls.Add(this._1x1_corner_left_hypothenus);
+            this.groupBox5.Controls.Add(this._1x1_corner_top);
+            this.groupBox5.Location = new System.Drawing.Point(6, 192);
+            this.groupBox5.Name = "groupBox5";
+            this.groupBox5.Size = new System.Drawing.Size(299, 93);
+            this.groupBox5.TabIndex = 9;
+            this.groupBox5.TabStop = false;
+            this.groupBox5.Text = "1x1 corner";
             // 
             // groupBox3
             // 
@@ -147,7 +171,7 @@
             // groupBox4
             // 
             this.groupBox4.Controls.Add(this.textBox1);
-            this.groupBox4.Location = new System.Drawing.Point(12, 233);
+            this.groupBox4.Location = new System.Drawing.Point(12, 332);
             this.groupBox4.Name = "groupBox4";
             this.groupBox4.Size = new System.Drawing.Size(160, 100);
             this.groupBox4.TabIndex = 5;
@@ -162,45 +186,84 @@
             this.textBox1.TabIndex = 0;
             this.textBox1.Text = "64";
             // 
-            // groupBox5
+            // button2
             // 
-            this.groupBox5.Controls.Add(this._1x1_corner_right_hypothenus);
-            this.groupBox5.Controls.Add(this._1x1_corner_left_hypothenus);
-            this.groupBox5.Controls.Add(this._1x1_corner_top);
-            this.groupBox5.Location = new System.Drawing.Point(6, 192);
-            this.groupBox5.Name = "groupBox5";
-            this.groupBox5.Size = new System.Drawing.Size(299, 93);
-            this.groupBox5.TabIndex = 9;
-            this.groupBox5.TabStop = false;
-            this.groupBox5.Text = "1x1 corner";
+            this.button2.Enabled = false;
+            this.button2.Location = new System.Drawing.Point(178, 12);
+            this.button2.Name = "button2";
+            this.button2.Size = new System.Drawing.Size(77, 23);
+            this.button2.TabIndex = 6;
+            this.button2.Text = "Change path";
+            this.button2.UseVisualStyleBackColor = true;
+            // 
+            // textBox2
+            // 
+            this.textBox2.Location = new System.Drawing.Point(261, 14);
+            this.textBox2.Name = "textBox2";
+            this.textBox2.ReadOnly = true;
+            this.textBox2.Size = new System.Drawing.Size(311, 20);
+            this.textBox2.TabIndex = 7;
+            this.textBox2.Text = "..\\..\\..\\..\\mm2 resourcepack\\assets\\minecraft\\textures\\mm2\\blocks";
+            // 
+            // button3
+            // 
+            this.button3.Enabled = false;
+            this.button3.Location = new System.Drawing.Point(95, 12);
+            this.button3.Name = "button3";
+            this.button3.Size = new System.Drawing.Size(77, 23);
+            this.button3.TabIndex = 8;
+            this.button3.Text = "empty button";
+            this.button3.UseVisualStyleBackColor = true;
+            // 
+            // groupBox6
+            // 
+            this.groupBox6.Controls.Add(this._1x2_core_container_inside);
+            this.groupBox6.Controls.Add(this._1x2_core_container_outside);
+            this.groupBox6.Location = new System.Drawing.Point(6, 291);
+            this.groupBox6.Name = "groupBox6";
+            this.groupBox6.Size = new System.Drawing.Size(299, 93);
+            this.groupBox6.TabIndex = 9;
+            this.groupBox6.TabStop = false;
+            this.groupBox6.Text = "1x2 core";
             // 
             // betterPicturebox1
             // 
             this.betterPicturebox1.Image = null;
-            this.betterPicturebox1.Location = new System.Drawing.Point(495, 41);
+            this.betterPicturebox1.Location = new System.Drawing.Point(578, 41);
             this.betterPicturebox1.Name = "betterPicturebox1";
             this.betterPicturebox1.Size = new System.Drawing.Size(512, 512);
             this.betterPicturebox1.TabIndex = 4;
             // 
-            // _1x1_corner_right_diagonal
+            // _1x1_core_container_outside
+            // 
+            this._1x2_core_container_outside.BackColor = System.Drawing.SystemColors.Control;
+            this._1x2_core_container_outside.Color = System.Drawing.SystemColors.Control;
+            this._1x2_core_container_outside.Image = null;
+            this._1x2_core_container_outside.LabelText = "core outside";
+            this._1x2_core_container_outside.Location = new System.Drawing.Point(6, 19);
+            this._1x2_core_container_outside.Name = "_1x1_core_container_outside";
+            this._1x2_core_container_outside.Size = new System.Drawing.Size(54, 67);
+            this._1x2_core_container_outside.TabIndex = 5;
+            // 
+            // _1x1_corner_right_hypothenus
             // 
             this._1x1_corner_right_hypothenus.BackColor = System.Drawing.SystemColors.Control;
             this._1x1_corner_right_hypothenus.Color = System.Drawing.SystemColors.Control;
             this._1x1_corner_right_hypothenus.Image = null;
             this._1x1_corner_right_hypothenus.LabelText = "right diagonal";
             this._1x1_corner_right_hypothenus.Location = new System.Drawing.Point(126, 19);
-            this._1x1_corner_right_hypothenus.Name = "_1x1_corner_right_diagonal";
+            this._1x1_corner_right_hypothenus.Name = "_1x1_corner_right_hypothenus";
             this._1x1_corner_right_hypothenus.Size = new System.Drawing.Size(54, 67);
             this._1x1_corner_right_hypothenus.TabIndex = 9;
             // 
-            // _1x1_corner_left_diagonal
+            // _1x1_corner_left_hypothenus
             // 
             this._1x1_corner_left_hypothenus.BackColor = System.Drawing.SystemColors.Control;
             this._1x1_corner_left_hypothenus.Color = System.Drawing.SystemColors.Control;
             this._1x1_corner_left_hypothenus.Image = null;
             this._1x1_corner_left_hypothenus.LabelText = "left diagonal";
             this._1x1_corner_left_hypothenus.Location = new System.Drawing.Point(66, 19);
-            this._1x1_corner_left_hypothenus.Name = "_1x1_corner_left_diagonal";
+            this._1x1_corner_left_hypothenus.Name = "_1x1_corner_left_hypothenus";
             this._1x1_corner_left_hypothenus.Size = new System.Drawing.Size(54, 67);
             this._1x1_corner_left_hypothenus.TabIndex = 6;
             // 
@@ -237,14 +300,14 @@
             this._2x1.Size = new System.Drawing.Size(54, 67);
             this._2x1.TabIndex = 8;
             // 
-            // _1x1_slope_diagonal
+            // _1x1_slope_hypothenus
             // 
             this._1x1_slope_hypothenus.BackColor = System.Drawing.SystemColors.Control;
             this._1x1_slope_hypothenus.Color = System.Drawing.SystemColors.Control;
             this._1x1_slope_hypothenus.Image = null;
             this._1x1_slope_hypothenus.LabelText = "diagonal";
             this._1x1_slope_hypothenus.Location = new System.Drawing.Point(186, 19);
-            this._1x1_slope_hypothenus.Name = "_1x1_slope_diagonal";
+            this._1x1_slope_hypothenus.Name = "_1x1_slope_hypothenus";
             this._1x1_slope_hypothenus.Size = new System.Drawing.Size(54, 67);
             this._1x1_slope_hypothenus.TabIndex = 8;
             // 
@@ -276,7 +339,7 @@
             this._1x1_slope_side.Color = System.Drawing.SystemColors.Control;
             this._1x1_slope_side.Image = null;
             this._1x1_slope_side.LabelText = "side";
-            this._1x1_slope_side.Location = new System.Drawing.Point(6, 20);
+            this._1x1_slope_side.Location = new System.Drawing.Point(6, 19);
             this._1x1_slope_side.Name = "_1x1_slope_side";
             this._1x1_slope_side.Size = new System.Drawing.Size(54, 67);
             this._1x1_slope_side.TabIndex = 5;
@@ -292,11 +355,38 @@
             this._1x1.Size = new System.Drawing.Size(54, 67);
             this._1x1.TabIndex = 4;
             // 
+            // armor2ColorDisplay
+            // 
+            this.armor2ColorDisplay.Color = System.Drawing.Color.White;
+            this.armor2ColorDisplay.LabelText = "Armor 2";
+            this.armor2ColorDisplay.Location = new System.Drawing.Point(87, 65);
+            this.armor2ColorDisplay.Name = "armor2ColorDisplay";
+            this.armor2ColorDisplay.Size = new System.Drawing.Size(67, 17);
+            this.armor2ColorDisplay.TabIndex = 10;
+            // 
+            // nuclearBlackColorDisplay
+            // 
+            this.nuclearBlackColorDisplay.Color = System.Drawing.Color.White;
+            this.nuclearBlackColorDisplay.LabelText = "N. Bla";
+            this.nuclearBlackColorDisplay.Location = new System.Drawing.Point(176, 111);
+            this.nuclearBlackColorDisplay.Name = "nuclearBlackColorDisplay";
+            this.nuclearBlackColorDisplay.Size = new System.Drawing.Size(67, 17);
+            this.nuclearBlackColorDisplay.TabIndex = 9;
+            // 
+            // nuclearYellowColorDisplay
+            // 
+            this.nuclearYellowColorDisplay.Color = System.Drawing.Color.White;
+            this.nuclearYellowColorDisplay.LabelText = "N. Yel";
+            this.nuclearYellowColorDisplay.Location = new System.Drawing.Point(176, 88);
+            this.nuclearYellowColorDisplay.Name = "nuclearYellowColorDisplay";
+            this.nuclearYellowColorDisplay.Size = new System.Drawing.Size(67, 17);
+            this.nuclearYellowColorDisplay.TabIndex = 8;
+            // 
             // rivet3ColorDisplay
             // 
             this.rivet3ColorDisplay.Color = System.Drawing.Color.White;
             this.rivet3ColorDisplay.LabelText = "Rivet 3";
-            this.rivet3ColorDisplay.Location = new System.Drawing.Point(87, 134);
+            this.rivet3ColorDisplay.Location = new System.Drawing.Point(176, 65);
             this.rivet3ColorDisplay.Name = "rivet3ColorDisplay";
             this.rivet3ColorDisplay.Size = new System.Drawing.Size(67, 17);
             this.rivet3ColorDisplay.TabIndex = 7;
@@ -305,7 +395,7 @@
             // 
             this.rivet2ColorDisplay.Color = System.Drawing.Color.White;
             this.rivet2ColorDisplay.LabelText = "Rivet 2";
-            this.rivet2ColorDisplay.Location = new System.Drawing.Point(87, 111);
+            this.rivet2ColorDisplay.Location = new System.Drawing.Point(176, 42);
             this.rivet2ColorDisplay.Name = "rivet2ColorDisplay";
             this.rivet2ColorDisplay.Size = new System.Drawing.Size(67, 17);
             this.rivet2ColorDisplay.TabIndex = 6;
@@ -314,7 +404,7 @@
             // 
             this.rivet1ColorDisplay.Color = System.Drawing.Color.White;
             this.rivet1ColorDisplay.LabelText = "Rivet 1";
-            this.rivet1ColorDisplay.Location = new System.Drawing.Point(87, 88);
+            this.rivet1ColorDisplay.Location = new System.Drawing.Point(176, 19);
             this.rivet1ColorDisplay.Name = "rivet1ColorDisplay";
             this.rivet1ColorDisplay.Size = new System.Drawing.Size(67, 17);
             this.rivet1ColorDisplay.TabIndex = 5;
@@ -323,19 +413,19 @@
             // 
             this.hintColorDisplay.Color = System.Drawing.Color.White;
             this.hintColorDisplay.LabelText = "Hint";
-            this.hintColorDisplay.Location = new System.Drawing.Point(87, 65);
+            this.hintColorDisplay.Location = new System.Drawing.Point(87, 88);
             this.hintColorDisplay.Name = "hintColorDisplay";
             this.hintColorDisplay.Size = new System.Drawing.Size(67, 17);
             this.hintColorDisplay.TabIndex = 4;
             // 
-            // armorColorDisplay
+            // armor1ColorDisplay
             // 
-            this.armorColorDisplay.Color = System.Drawing.Color.White;
-            this.armorColorDisplay.LabelText = "Armor";
-            this.armorColorDisplay.Location = new System.Drawing.Point(87, 42);
-            this.armorColorDisplay.Name = "armorColorDisplay";
-            this.armorColorDisplay.Size = new System.Drawing.Size(67, 17);
-            this.armorColorDisplay.TabIndex = 3;
+            this.armor1ColorDisplay.Color = System.Drawing.Color.White;
+            this.armor1ColorDisplay.LabelText = "Armor 1";
+            this.armor1ColorDisplay.Location = new System.Drawing.Point(87, 42);
+            this.armor1ColorDisplay.Name = "armor1ColorDisplay";
+            this.armor1ColorDisplay.Size = new System.Drawing.Size(67, 17);
+            this.armor1ColorDisplay.TabIndex = 3;
             // 
             // hullColorDisplay
             // 
@@ -343,33 +433,26 @@
             this.hullColorDisplay.LabelText = "Hull";
             this.hullColorDisplay.Location = new System.Drawing.Point(87, 19);
             this.hullColorDisplay.Name = "hullColorDisplay";
-            this.hullColorDisplay.Size = new System.Drawing.Size(67, 17);
+            this.hullColorDisplay.Size = new System.Drawing.Size(73, 17);
             this.hullColorDisplay.TabIndex = 2;
             // 
-            // button2
+            // _1x1_core_container_inside
             // 
-            this.button2.Enabled = false;
-            this.button2.Location = new System.Drawing.Point(95, 12);
-            this.button2.Name = "button2";
-            this.button2.Size = new System.Drawing.Size(77, 23);
-            this.button2.TabIndex = 6;
-            this.button2.Text = "Change path";
-            this.button2.UseVisualStyleBackColor = true;
-            // 
-            // textBox2
-            // 
-            this.textBox2.Location = new System.Drawing.Point(178, 14);
-            this.textBox2.Name = "textBox2";
-            this.textBox2.ReadOnly = true;
-            this.textBox2.Size = new System.Drawing.Size(311, 20);
-            this.textBox2.TabIndex = 7;
-            this.textBox2.Text = "..\\..\\..\\..\\mm2 resourcepack\\assets\\minecraft\\textures\\mm2\\blocks";
+            this._1x2_core_container_inside.BackColor = System.Drawing.SystemColors.Control;
+            this._1x2_core_container_inside.Color = System.Drawing.SystemColors.Control;
+            this._1x2_core_container_inside.Image = null;
+            this._1x2_core_container_inside.LabelText = "core inside";
+            this._1x2_core_container_inside.Location = new System.Drawing.Point(66, 19);
+            this._1x2_core_container_inside.Name = "_1x1_core_container_inside";
+            this._1x2_core_container_inside.Size = new System.Drawing.Size(54, 67);
+            this._1x2_core_container_inside.TabIndex = 6;
             // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(1022, 624);
+            this.ClientSize = new System.Drawing.Size(1102, 624);
+            this.Controls.Add(this.button3);
             this.Controls.Add(this.textBox2);
             this.Controls.Add(this.button2);
             this.Controls.Add(this.groupBox4);
@@ -382,10 +465,11 @@
             this.groupBox1.ResumeLayout(false);
             this.groupBox1.PerformLayout();
             this.groupBox2.ResumeLayout(false);
+            this.groupBox5.ResumeLayout(false);
             this.groupBox3.ResumeLayout(false);
             this.groupBox4.ResumeLayout(false);
             this.groupBox4.PerformLayout();
-            this.groupBox5.ResumeLayout(false);
+            this.groupBox6.ResumeLayout(false);
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -398,7 +482,7 @@
         private System.Windows.Forms.RadioButton radioButton2;
         private ColorDisplay hullColorDisplay;
         private ColorDisplay hintColorDisplay;
-        private ColorDisplay armorColorDisplay;
+        private ColorDisplay armor1ColorDisplay;
         private ColorDisplay rivet3ColorDisplay;
         private ColorDisplay rivet2ColorDisplay;
         private ColorDisplay rivet1ColorDisplay;
@@ -421,6 +505,13 @@
         private ImageDisplay _1x1_corner_right_hypothenus;
         private System.Windows.Forms.Button button2;
         private System.Windows.Forms.TextBox textBox2;
+        private System.Windows.Forms.Button button3;
+        private ColorDisplay nuclearBlackColorDisplay;
+        private ColorDisplay nuclearYellowColorDisplay;
+        private ColorDisplay armor2ColorDisplay;
+        private System.Windows.Forms.GroupBox groupBox6;
+        private ImageDisplay _1x2_core_container_outside;
+        private ImageDisplay _1x2_core_container_inside;
     }
 }
 
