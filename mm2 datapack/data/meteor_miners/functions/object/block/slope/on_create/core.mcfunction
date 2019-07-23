@@ -1,2 +1,1 @@
-tag @s remove marked
-scoreboard players operation @s BlockId = *Temp BlockId
+function meteor_miners:object/block/core_on_create_final
