@@ -1,0 +1,3 @@
+# player isnt holding a block, so put cube to block he is looking at
+execute unless score *Temp FindCubeId matches -1 as @e[type=minecraft:area_effect_cloud,name=cube] if score @s CubeId = *Temp FindCubeId run function meteor_miners:player/rclickfixer/cube
+execute if score @s ToolBlockState matches 1 as @e[type=minecraft:area_effect_cloud,name=cube] if score @s CubeId = *Temp ToolBlockCubeId run function meteor_miners:player/rclickfixer/cube
