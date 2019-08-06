@@ -1,2 +1,0 @@
-execute at @s positioned ~ ~0.9375 ~ run function meteor_miners:object/cube/particle/outline
-execute at @s positioned ~ ~0.9375 ~ as @e[type=minecraft:slime,name=rclickable,x=0,y=0,z=0,dx=0,dy=0,dz=0,limit=1] run tp @s ~ ~ ~

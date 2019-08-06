@@ -1,0 +1,1 @@
+execute at @s run function meteor_miners:player/rclickfixer/stand

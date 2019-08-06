@@ -1,0 +1,3 @@
+execute positioned ~ ~-0.5 ~ as @e[type=minecraft:armor_stand,name=block,distance=..1,sort=nearest,limit=1] run function meteor_miners:player/rclickfixer/bottomstand
+execute positioned ~ ~-1.5 ~ as @e[type=minecraft:armor_stand,name=block,distance=..1,sort=nearest,limit=1] run function meteor_miners:player/rclickfixer/upperstand
+execute anchored feet run function meteor_miners:player/rclickfixer/recurse
