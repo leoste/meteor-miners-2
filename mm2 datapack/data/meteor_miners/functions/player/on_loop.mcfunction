@@ -1,6 +1,3 @@
-# the results of this are used for different things
-function meteor_miners:player/cubefinder/run
-
 # run different actions a player might be doing
 execute if entity @s[nbt={SelectedItem:{tag:{ItemType:"tool"}}}] run function meteor_miners:player/tools/on_tool
 
