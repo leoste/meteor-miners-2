@@ -1,0 +1,10 @@
+{
+  "parent": "mm2/block/cabin_top",    
+  "display": {
+    "head": {
+      "scale": [1.6, 1.6, 1.6],
+      "translation": [-12.8, -19.1875, -12.8],
+      "rotation": [0, 0, 0]
+    }
+  }
+}

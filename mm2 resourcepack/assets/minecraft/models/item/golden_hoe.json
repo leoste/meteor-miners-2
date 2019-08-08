@@ -36,9 +36,9 @@
 		{ "predicate": {"custom_model_data": 33}, "model": "mm2/block/core/front"},
 		{ "predicate": {"custom_model_data": 34}, "model": "mm2/block/core/side"},
 		{ "predicate": {"custom_model_data": 35}, "model": ""},
-		{ "predicate": {"custom_model_data": 36}, "model": "mm2/block/cabin/front"},
-		{ "predicate": {"custom_model_data": 37}, "model": "mm2/block/cabin/left"},
-		{ "predicate": {"custom_model_data": 38}, "model": "mm2/block/cabin/back"},
-		{ "predicate": {"custom_model_data": 39}, "model": "mm2/block/cabin/right"}
+		{ "predicate": {"custom_model_data": 36}, "model": "mm2/block/cabin/top"},
+		{ "predicate": {"custom_model_data": 37}, "model": "mm2/block/cabin/front"},
+		{ "predicate": {"custom_model_data": 38}, "model": ""},
+		{ "predicate": {"custom_model_data": 39}, "model": ""}
 	]
 }
