@@ -1,0 +1,1 @@
+scoreboard players add *Counter SeatId 1

@@ -1,2 +1,2 @@
 # motion capture :3
-execute as @a[tag=ingame] run function meteor_miners:object/seat/mocap/player
+execute as @e[type=minecraft:minecart,name=seat] run function meteor_miners:object/seat/cart_on_loop
