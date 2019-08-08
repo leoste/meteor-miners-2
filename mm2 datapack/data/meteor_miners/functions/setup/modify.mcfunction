@@ -12,6 +12,9 @@ scoreboard players set *ending Constant 3
 scoreboard players set *2 Constant 2
 scoreboard players set *16 Constant 16
 scoreboard players set *1000 Constant 1000
+scoreboard players set *68 Constant 68
+scoreboard players set *69 Constant 69
+scoreboard players set *70 Constant 70
 
 # run other setups
 function meteor_miners:object/setup/modify
