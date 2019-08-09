@@ -1,0 +1,1 @@
+execute if score @s BlockData matches 0 run tp @s ^-0.5 ^0.5 ^-0.5 ~ ~
