@@ -9,6 +9,7 @@ scoreboard players set *starting Constant 1
 scoreboard players set *running Constant 2
 scoreboard players set *ending Constant 3
 
+scoreboard players set *-1 Constant -1
 scoreboard players set *2 Constant 2
 scoreboard players set *16 Constant 16
 scoreboard players set *1000 Constant 1000

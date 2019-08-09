@@ -38,3 +38,9 @@ scoreboard objectives add CubeCoreMinYId dummy
 scoreboard objectives add CubeCoreMaxYId dummy
 scoreboard objectives add CubeCoreMinZId dummy
 scoreboard objectives add CubeCoreMaxZId dummy
+
+# momentum calculations
+scoreboard objectives add CubeStrForce dummy
+scoreboard objectives add CubeAngForce dummy
+scoreboard objectives add CubeStrSpeed dummy
+scoreboard objectives add CubeAngSpeed dummy

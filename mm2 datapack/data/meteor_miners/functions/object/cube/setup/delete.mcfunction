@@ -30,3 +30,8 @@ scoreboard objectives remove CubeCoreMinYId
 scoreboard objectives remove CubeCoreMaxYId
 scoreboard objectives remove CubeCoreMinZId
 scoreboard objectives remove CubeCoreMaxZId
+
+scoreboard objectives remove CubeStrForce
+scoreboard objectives remove CubeAngForce
+scoreboard objectives remove CubeStrSpeed
+scoreboard objectives remove CubeAngSpeed

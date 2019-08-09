@@ -9,3 +9,8 @@ scoreboard players set @s CubeWestId -1
 scoreboard players set @s CubeEastId -1
 scoreboard players set @s CubeUpId -1
 scoreboard players set @s CubeDownId -1
+
+scoreboard players set @s CubeStrForce 0
+scoreboard players set @s CubeAngForce 0
+scoreboard players set @s CubeStrSpeed 0
+scoreboard players set @s CubeAngSpeed 0

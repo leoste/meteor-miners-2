@@ -1,4 +1,4 @@
-tp @e[type=slime,name=rclickable] 0.0 0.0 0.0
+tp @e[type=slime,name=rclickable,nbt={Size:1}] 0.0 0.0 0.0
 
 # make sure that the amount of slimes is proportional to the amount of players
 execute store result score *Temp1 Calc if entity @a[tag=ingame]
