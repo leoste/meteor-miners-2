@@ -7,8 +7,6 @@ scoreboard players operation *Temp2 Calc /= *universeC Constant
 execute if score @s CubeStrSpeed matches 0.. run scoreboard players operation *Temp1 Calc -= *Temp2 Calc
 execute unless score @s CubeStrSpeed matches 0.. run scoreboard players operation *Temp1 Calc += *Temp2 Calc
 
-scoreboard players operation SPEEDLIMIT CubeStrSpeed = *Temp1 Calc
-
 # calculate restriction with the force that should be added
 scoreboard players operation *Temp1 Calc *= @s CubeStrForce
 
@@ -17,8 +15,8 @@ scoreboard players operation *Temp3 Calc = *universeDrag Constant
 scoreboard players operation *Temp3 Calc *= *Temp2 Calc
 scoreboard players operation *Temp1 Calc -= *Temp3 Calc
 
-# calculate how much speed this force will add based on total weight (not implemented yet)
-#scoreboard players operation *Temp1 Calc /= @s CubeTotalWeight
+# very basic calculation to take inertia into account, sort of, basically more weight = less speed gain
+execute if score @s CubeTotalWeight matches 1.. run scoreboard players operation *Temp1 Calc /= @s CubeTotalWeight
 
 # add speed gain and universe drag to current speed
 scoreboard players operation *Temp1 Calc /= *1000 Constant

@@ -44,3 +44,5 @@ scoreboard objectives add CubeStrForce dummy
 scoreboard objectives add CubeAngForce dummy
 scoreboard objectives add CubeStrSpeed dummy
 scoreboard objectives add CubeAngSpeed dummy
+scoreboard objectives add CubeWeight dummy
+scoreboard objectives add CubeTotalWeight dummy

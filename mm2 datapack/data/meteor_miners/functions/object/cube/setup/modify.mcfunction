@@ -4,8 +4,8 @@ scoreboard players set *Counter CubeId 0
 
 # used for momentum calculations
 
-# constant force acting against objects because le epic custom universe where that can happen. in 1/1000ths of block
-scoreboard players set *universeDrag Constant 1000
+# force acting against objects to slow them down in 1/1000ths of block. at 0 b/s its 0% considered and at C b/s its 100%.
+scoreboard players set *universeDrag Constant 56000
 
 # maximum speed allowed for anything. IN FULL BLOCKS
 scoreboard players set *universeC Constant 64

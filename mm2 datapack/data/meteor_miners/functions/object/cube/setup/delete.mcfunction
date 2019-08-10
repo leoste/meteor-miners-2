@@ -35,3 +35,5 @@ scoreboard objectives remove CubeStrForce
 scoreboard objectives remove CubeAngForce
 scoreboard objectives remove CubeStrSpeed
 scoreboard objectives remove CubeAngSpeed
+scoreboard objectives remove CubeWeight
+scoreboard objectives remove CubeTotalWeight
