@@ -63,3 +63,7 @@ execute if score @s CubeTotalWeight matches 1.. run scoreboard players operation
 # add speed gain and universe drag to current speed
 scoreboard players operation *Temp1 Calc /= *1000 Constant
 scoreboard players operation @s CubeAngSpeed += *Temp1 Calc
+
+
+# teleport
+function meteor_miners:object/cube/update_momentum/tp_rotate/core
