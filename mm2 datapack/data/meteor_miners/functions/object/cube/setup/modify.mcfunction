@@ -12,3 +12,6 @@ scoreboard players set *universeC Constant 64
 
 # necessary for a fix
 scoreboard players set *universeC-1 Constant 63
+
+# VERY ROUGH APPROXIMATION
+scoreboard players set *360/2PI Constant 57
