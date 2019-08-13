@@ -22,6 +22,7 @@ scoreboard players set *Temp CubeCoreMinZId -1
 scoreboard players set *Temp CubeCoreMaxZId -1
 scoreboard players operation *Temp CubeTotalWeight = @s CubeWeight
 execute as @e[type=minecraft:area_effect_cloud,name=cube,tag=updatingcore] run function meteor_miners:object/cube/update_coreid/compare_side
+
 scoreboard players operation @s CubeCoreMinX = *Temp CubeCoreMinX
 scoreboard players operation @s CubeCoreMaxX = *Temp CubeCoreMaxX
 scoreboard players operation @s CubeCoreMinY = *Temp CubeCoreMinY
@@ -29,6 +30,7 @@ scoreboard players operation @s CubeCoreMaxY = *Temp CubeCoreMaxY
 scoreboard players operation @s CubeCoreMinZ = *Temp CubeCoreMinZ
 scoreboard players operation @s CubeCoreMaxZ = *Temp CubeCoreMaxZ
 scoreboard players operation @s CubeTotalWeight = *Temp CubeTotalWeight
+
 execute unless score *Temp CubeCoreMinXId matches -1 run scoreboard players operation @s CubeCoreMinXId = *Temp CubeCoreMinXId
 execute if score *Temp CubeCoreMinXId matches -1 run scoreboard players operation @s CubeCoreMinXId = @s CubeId
 execute unless score *Temp CubeCoreMaxXId matches -1 run scoreboard players operation @s CubeCoreMaxXId = *Temp CubeCoreMaxXId
@@ -41,3 +43,30 @@ execute unless score *Temp CubeCoreMinZId matches -1 run scoreboard players oper
 execute if score *Temp CubeCoreMinZId matches -1 run scoreboard players operation @s CubeCoreMinZId = @s CubeId
 execute unless score *Temp CubeCoreMaxZId matches -1 run scoreboard players operation @s CubeCoreMaxZId = *Temp CubeCoreMaxZId
 execute if score *Temp CubeCoreMaxZId matches -1 run scoreboard players operation @s CubeCoreMaxZId = @s CubeId
+
+
+# find out MinR and MaxR
+
+# absolute values
+scoreboard players set *Temp CubeCoreMinX 0
+scoreboard players set *Temp CubeCoreMinY 0
+scoreboard players set *Temp CubeCoreMinZ 0
+scoreboard players operation *Temp CubeCoreMinX -= @s CubeCoreMinX
+scoreboard players operation *Temp CubeCoreMinY -= @s CubeCoreMinY
+scoreboard players operation *Temp CubeCoreMinZ -= @s CubeCoreMinZ
+
+scoreboard players operation *Temp CubeCoreMinR = *Temp CubeCoreMinX
+execute if score *Temp CubeCoreMinR > *Temp CubeCoreMinY run scoreboard players operation *Temp CubeCoreMinR = *Temp CubeCoreMinY
+execute if score *Temp CubeCoreMinR > *Temp CubeCoreMinZ run scoreboard players operation *Temp CubeCoreMinR = *Temp CubeCoreMinZ
+execute if score *Temp CubeCoreMinR > *Temp CubeCoreMaxX run scoreboard players operation *Temp CubeCoreMinR = *Temp CubeCoreMaxX
+execute if score *Temp CubeCoreMinR > *Temp CubeCoreMaxY run scoreboard players operation *Temp CubeCoreMinR = *Temp CubeCoreMaxY
+execute if score *Temp CubeCoreMinR > *Temp CubeCoreMaxZ run scoreboard players operation *Temp CubeCoreMinR = *Temp CubeCoreMaxZ
+scoreboard players operation @s CubeCoreMinR = *Temp CubeCoreMinR
+
+scoreboard players operation *Temp CubeCoreMaxR = *Temp CubeCoreMinX
+execute if score *Temp CubeCoreMaxR < *Temp CubeCoreMinY run scoreboard players operation *Temp CubeCoreMaxR = *Temp CubeCoreMinY
+execute if score *Temp CubeCoreMaxR < *Temp CubeCoreMinZ run scoreboard players operation *Temp CubeCoreMaxR = *Temp CubeCoreMinZ
+execute if score *Temp CubeCoreMaxR < *Temp CubeCoreMaxX run scoreboard players operation *Temp CubeCoreMaxR = *Temp CubeCoreMaxX
+execute if score *Temp CubeCoreMaxR < *Temp CubeCoreMaxY run scoreboard players operation *Temp CubeCoreMaxR = *Temp CubeCoreMaxY
+execute if score *Temp CubeCoreMaxR < *Temp CubeCoreMaxZ run scoreboard players operation *Temp CubeCoreMaxR = *Temp CubeCoreMaxZ
+scoreboard players operation @s CubeCoreMaxR = *Temp CubeCoreMaxR

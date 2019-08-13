@@ -30,6 +30,9 @@ scoreboard objectives add CubeCoreMinY dummy
 scoreboard objectives add CubeCoreMaxY dummy
 scoreboard objectives add CubeCoreMinZ dummy
 scoreboard objectives add CubeCoreMaxZ dummy
+# maximum and minimum distance from core (counting absolute coords)
+scoreboard objectives add CubeCoreMinR dummy
+scoreboard objectives add CubeCoreMaxR dummy
 
 # cube max core coordinate id-s. the cubes at each maximum coordinate.
 scoreboard objectives add CubeCoreMinXId dummy
