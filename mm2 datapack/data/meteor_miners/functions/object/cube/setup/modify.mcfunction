@@ -8,10 +8,10 @@ scoreboard players set *Counter CubeId 0
 scoreboard players set *universeDrag Constant 56000
 
 # maximum speed allowed for anything. IN FULL BLOCKS
-scoreboard players set *universeC Constant 64
+scoreboard players set *universeC Constant 32
 
 # necessary for a fix
-scoreboard players set *universeC-1 Constant 63
+scoreboard players set *universeC-1 Constant 31
 
 # VERY ROUGH APPROXIMATION
 scoreboard players set *360/2PI Constant 57296
