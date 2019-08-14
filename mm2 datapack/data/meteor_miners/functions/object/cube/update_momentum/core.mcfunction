@@ -67,4 +67,6 @@ scoreboard players operation @s CubeAngSpeed += *Temp1 Calc
 
 # teleport
 
-# i will put something better and epicker here
+# if there is no rotation then skip calculating radiuses etc because otherwise we would get a divide by zero
+execute if score @s CubeAngSpeed matches 0 run function meteor_miners:object/cube/update_momentum/calc_point_yeszero
+execute unless score @s CubeAngSpeed matches 0 run function meteor_miners:object/cube/update_momentum/calc_point_notzero
