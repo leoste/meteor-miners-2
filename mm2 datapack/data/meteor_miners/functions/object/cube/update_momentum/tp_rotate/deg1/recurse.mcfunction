@@ -1,2 +1,0 @@
-execute if score *Temp Calc matches 1..999 run function meteor_miners:object/cube/update_momentum/tp_rotate/deg01/recurse
-execute if score *Temp Calc matches 1000.. run function meteor_miners:object/cube/update_momentum/tp_rotate/deg1/tp

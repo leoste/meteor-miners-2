@@ -66,4 +66,5 @@ scoreboard players operation @s CubeAngSpeed += *Temp1 Calc
 
 
 # teleport
-function meteor_miners:object/cube/update_momentum/tp_rotate/core
+
+# i will put something better and epicker here
