@@ -1,3 +1,3 @@
 # "calculate" x and y
-scoreboard players operation *TempX Calc = @s CubeStrSpeed
-scoreboard players set *TempY Calc 0
+scoreboard players operation *TempX1 Calc = @s CubeStrSpeed
+scoreboard players set *TempZ1 Calc 0

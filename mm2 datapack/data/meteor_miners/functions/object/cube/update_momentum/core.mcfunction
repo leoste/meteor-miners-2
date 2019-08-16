@@ -70,7 +70,7 @@ scoreboard players operation *Temp1 Calc /= *2PI/360m Constant
 scoreboard players operation @s CubeAngSpeed += *Temp1 Calc
 
 
-# teleport
+# calculate next point where to go
 # if there is no rotation then skip calculating radiuses etc because otherwise we would get a divide by zero
 execute if score @s CubeAngSpeed matches 0 run function meteor_miners:object/cube/update_momentum/calc_point_zero
 # for more than 30 degrees we dont need fractions that much
@@ -80,4 +80,53 @@ execute if score @s CubeAngSpeed matches 30001.. run function meteor_miners:obje
 execute if score @s CubeAngSpeed matches -30000..-5001 run function meteor_miners:object/cube/update_momentum/calc_point_accurate
 execute if score @s CubeAngSpeed matches 5001..30000 run function meteor_miners:object/cube/update_momentum/calc_point_accurate
 # for less than 5 degrees our calculations get very inaccurate, because of this we approximate it
-execute if score @s CubeAngSpeed matches -5000..5000 run function meteor_miners:object/cube/update_momentum/calc_point_tiny
+execute if score @s CubeAngSpeed matches -5000..-1 run function meteor_miners:object/cube/update_momentum/calc_point_tiny
+execute if score @s CubeAngSpeed matches 1..5000 run function meteor_miners:object/cube/update_momentum/calc_point_tiny
+
+
+scoreboard players operation *TempX1 test = *TempX1 Calc
+scoreboard players operation *TempZ1 test = *TempZ1 Calc
+
+# transform point based on current rotation
+
+# around y-axis
+
+execute store result score *TempRotY Calc run data get entity @s Rotation[0] 1000
+scoreboard players operation *Input1 MathsIO = *TempRotY Calc
+function meteor_miners:maths/calculate/sin_and_cos
+scoreboard players operation *TempSin1 Calc = *Output1 MathsIO
+scoreboard players operation *TempCos1 Calc = *Output2 MathsIO
+
+scoreboard players operation *Temp Calc = *TempZ1 Calc
+scoreboard players operation *Temp Calc *= *TempCos1 Calc
+scoreboard players set *TempX Calc 0
+scoreboard players operation *TempX Calc -= *TempX1 Calc
+scoreboard players operation *TempX Calc *= *TempSin1 Calc
+scoreboard players operation *TempX Calc -= *Temp Calc
+scoreboard players operation *TempX Calc /= *1000 Constant
+
+scoreboard players operation *TempZ Calc = *TempX1 Calc
+scoreboard players operation *TempZ Calc *= *TempCos1 Calc
+scoreboard players operation *Temp Calc = *TempZ1 Calc
+scoreboard players operation *Temp Calc *= *TempSin1 Calc
+scoreboard players operation *TempZ Calc -= *Temp Calc
+scoreboard players operation *TempZ Calc /= *1000 Constant
+
+
+# add rotation and movement
+execute store result score *TempX1 Calc run data get entity @s Pos[0] 1000
+execute store result score *TempZ1 Calc run data get entity @s Pos[2] 1000
+
+scoreboard players operation *TempX1 Calc += *TempX Calc
+scoreboard players operation *TempZ1 Calc += *TempZ Calc
+scoreboard players operation *TempRotY Calc += @s CubeAngSpeed
+
+execute store result entity @s Rotation[0] float 0.001 run scoreboard players get *TempRotY Calc
+execute store result entity @s Pos[0] double 0.001 run scoreboard players get *TempX1 Calc
+execute store result entity @s Pos[2] double 0.001 run scoreboard players get *TempZ1 Calc
+
+execute positioned as @s rotated as @s run tp @s ~ ~ ~ ~ ~
+
+scoreboard players operation *TempX test = *TempX Calc
+scoreboard players operation *TempZ test = *TempZ Calc
+scoreboard players operation *TempRotY test = *TempRotY Calc

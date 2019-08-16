@@ -4,13 +4,11 @@
 scoreboard players operation *Input1 MathsIO = @s CubeAngSpeed
 function meteor_miners:maths/calculate/sin_and_cos_1m
 
-scoreboard players operation *TempX Calc = *Output2 MathsIO
-scoreboard players operation *TempX Calc /= *1000 Constant
+scoreboard players operation *TempX1 Calc = *Output2 MathsIO
+scoreboard players operation *TempX1 Calc *= @s CubeStrSpeed
+scoreboard players operation *TempX1 Calc /= *1000000 Constant
 
-scoreboard players operation *TempY Calc = *Output1 MathsIO
-scoreboard players operation *TempY Calc /= *1000 Constant
-scoreboard players operation *TempY Calc /= *2 Constant
-
-scoreboard players operation *Temp1 test = *Temp1 Calc
-scoreboard players operation *TempX test = *TempX Calc
-scoreboard players operation *TempY test = *TempY Calc
+scoreboard players operation *TempZ1 Calc = *Output1 MathsIO
+scoreboard players operation *TempZ1 Calc *= @s CubeStrSpeed
+scoreboard players operation *TempZ1 Calc /= *1000000 Constant
+scoreboard players operation *TempZ1 Calc /= *2 Constant
