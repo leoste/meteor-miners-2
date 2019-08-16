@@ -4,9 +4,12 @@ scoreboard players set *Temp1 Calc 1000
 
 # calculate universe restriction to gaining new speed
 scoreboard players operation *Temp2 Calc = @s CubeStrSpeed
+
+# this block isn't necessary anymore since assuming C to be 1 b/t or 20 b/s
 # this is necessary cause 0.5 is floored to 0 and -0.5 is floored to -1 but i need 0.5 to also become 1. this fixes causes a bit of stuttering sometimes but meh
-execute if score *Temp2 Calc matches 0.. run scoreboard players operation *Temp2 Calc += *universeC-1 Constant
-scoreboard players operation *Temp2 Calc /= *universeC Constant
+#execute if score *Temp2 Calc matches 0.. run scoreboard players operation *Temp2 Calc += *universeC-1 Constant
+#scoreboard players operation *Temp2 Calc /= *universeC Constant
+
 execute if score @s CubeStrSpeed matches 0.. run scoreboard players operation *Temp1 Calc -= *Temp2 Calc
 execute unless score @s CubeStrSpeed matches 0.. run scoreboard players operation *Temp1 Calc += *Temp2 Calc
 
@@ -42,9 +45,10 @@ scoreboard players operation *Temp2 Calc *= @s CubeAngSpeed
 
 scoreboard players operation *Temp2 Calc /= *360/2PI Constant
 
+# this block isn't necessary anymore since assuming C to be 1 b/t or 20 b/s
 # divide by universe speed limit
-execute if score *Temp2 Calc matches 0.. run scoreboard players operation *Temp2 Calc += *universeC-1 Constant
-scoreboard players operation *Temp2 Calc /= *universeC Constant
+#execute if score *Temp2 Calc matches 0.. run scoreboard players operation *Temp2 Calc += *universeC-1 Constant
+#scoreboard players operation *Temp2 Calc /= *universeC Constant
 
 execute if score @s CubeAngSpeed matches 0.. run scoreboard players operation *Temp1 Calc -= *Temp2 Calc
 execute unless score @s CubeAngSpeed matches 0.. run scoreboard players operation *Temp1 Calc += *Temp2 Calc
@@ -61,12 +65,18 @@ scoreboard players operation *Temp1 Calc -= *Temp3 Calc
 execute if score @s CubeTotalWeight matches 1.. run scoreboard players operation *Temp1 Calc /= @s CubeTotalWeight
 
 # add speed gain and universe drag to current speed
-scoreboard players operation *Temp1 Calc /= *1000 Constant
+scoreboard players operation *Temp1 Calc *= *1000 Constant
+scoreboard players operation *Temp1 Calc /= *2PI/360 Constant
 scoreboard players operation @s CubeAngSpeed += *Temp1 Calc
 
 
 # teleport
-
+function meteor_miners:object/cube/update_momentum/calc_point_normal
 # if there is no rotation then skip calculating radiuses etc because otherwise we would get a divide by zero
-execute if score @s CubeAngSpeed matches 0 run function meteor_miners:object/cube/update_momentum/calc_point_yeszero
-execute unless score @s CubeAngSpeed matches 0 run function meteor_miners:object/cube/update_momentum/calc_point_notzero
+#execute if score @s CubeAngSpeed matches 0 run function meteor_miners:object/cube/update_momentum/calc_point_zero
+# for more than 30 degrees we dont need fractions that much
+#execute if score @s CubeAngSpeed matches ..-30001 run function meteor_miners:object/cube/update_momentum/calc_point_normal
+#execute if score @s CubeAngSpeed matches 30001.. run function meteor_miners:object/cube/update_momentum/calc_point_normal
+# for less than 30 degrees the radius starts increasing quite fast, we will need more accurate numbers
+#execute if score @s CubeAngSpeed matches -30000.. run function meteor_miners:object/cube/update_momentum/calc_point_accurate
+#execute if score @s CubeAngSpeed matches ..30000 run function meteor_miners:object/cube/update_momentum/calc_point_accurate
