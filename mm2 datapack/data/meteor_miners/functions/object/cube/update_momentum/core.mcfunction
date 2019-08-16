@@ -66,17 +66,18 @@ execute if score @s CubeTotalWeight matches 1.. run scoreboard players operation
 
 # add speed gain and universe drag to current speed
 scoreboard players operation *Temp1 Calc *= *1000 Constant
-scoreboard players operation *Temp1 Calc /= *2PI/360 Constant
+scoreboard players operation *Temp1 Calc /= *2PI/360m Constant
 scoreboard players operation @s CubeAngSpeed += *Temp1 Calc
 
 
 # teleport
-function meteor_miners:object/cube/update_momentum/calc_point_normal
 # if there is no rotation then skip calculating radiuses etc because otherwise we would get a divide by zero
-#execute if score @s CubeAngSpeed matches 0 run function meteor_miners:object/cube/update_momentum/calc_point_zero
+execute if score @s CubeAngSpeed matches 0 run function meteor_miners:object/cube/update_momentum/calc_point_zero
 # for more than 30 degrees we dont need fractions that much
-#execute if score @s CubeAngSpeed matches ..-30001 run function meteor_miners:object/cube/update_momentum/calc_point_normal
-#execute if score @s CubeAngSpeed matches 30001.. run function meteor_miners:object/cube/update_momentum/calc_point_normal
-# for less than 30 degrees the radius starts increasing quite fast, we will need more accurate numbers
-#execute if score @s CubeAngSpeed matches -30000.. run function meteor_miners:object/cube/update_momentum/calc_point_accurate
-#execute if score @s CubeAngSpeed matches ..30000 run function meteor_miners:object/cube/update_momentum/calc_point_accurate
+execute if score @s CubeAngSpeed matches ..-30001 run function meteor_miners:object/cube/update_momentum/calc_point_normal
+execute if score @s CubeAngSpeed matches 30001.. run function meteor_miners:object/cube/update_momentum/calc_point_normal
+# for less than 30 degrees sin values start being not too accurate so we use a more accurate sine calculation
+execute if score @s CubeAngSpeed matches -30000..-5001 run function meteor_miners:object/cube/update_momentum/calc_point_accurate
+execute if score @s CubeAngSpeed matches 5001..30000 run function meteor_miners:object/cube/update_momentum/calc_point_accurate
+# for less than 5 degrees our calculations get very inaccurate, because of this we approximate it
+execute if score @s CubeAngSpeed matches -5000..5000 run function meteor_miners:object/cube/update_momentum/calc_point_tiny

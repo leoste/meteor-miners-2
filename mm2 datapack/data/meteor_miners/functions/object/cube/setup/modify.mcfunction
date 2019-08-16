@@ -15,4 +15,4 @@ scoreboard players set *universeC Constant 1
 # 1 thousandths
 scoreboard players set *360/2PI Constant 57296
 # 1 millionths
-scoreboard players set *2PI/360 Constant 17453
+scoreboard players set *2PI/360m Constant 17453
