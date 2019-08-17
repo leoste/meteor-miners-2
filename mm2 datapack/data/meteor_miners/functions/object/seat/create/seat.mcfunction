@@ -1,4 +1,4 @@
-summon minecraft:area_effect_cloud ~ ~ ~ {CustomName:"\"create_seat\"",Tags:[],Age:-2147483648,Duration:-1,WaitTime:-2147483648,Passengers:[{id:"minecraft:minecart",CustomName:"\"create_seat\"",Tags:[],NoGravity:1}]}
-execute as @e[type=minecraft:area_effect_cloud,name=create_seat] run function meteor_miners:object/seat/create/aec_init_values
+summon minecraft:armor_stand ~ ~ ~ {CustomName:"\"create_seat\"",Tags:[],Passengers:[{id:"minecraft:minecart",CustomName:"\"create_seat\"",Tags:[]}],NoGravity:1,Marker:1,Invisible:1}
+execute as @e[type=minecraft:armor_stand,name=create_seat] run function meteor_miners:object/seat/create/aec_init_values
 execute as @e[type=minecraft:minecart,name=create_seat] run function meteor_miners:object/seat/create/cart_init_values
 function meteor_miners:object/seat/create/last_init_values
