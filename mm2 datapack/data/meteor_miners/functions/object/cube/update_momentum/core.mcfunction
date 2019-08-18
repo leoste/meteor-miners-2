@@ -69,6 +69,7 @@ scoreboard players operation *Temp1 Calc *= *1000 Constant
 scoreboard players operation *Temp1 Calc /= *2PI/360m Constant
 
 # very hacky solution to the problem but hey it works
+execute if score @s CubeAngSpeed matches -26 run scoreboard players set *Temp1 Calc 9
 execute if score @s CubeAngSpeed matches -17 run scoreboard players set *Temp1 Calc 17
 execute if score @s CubeAngSpeed matches 16 run scoreboard players set *Temp1 Calc -16
 
