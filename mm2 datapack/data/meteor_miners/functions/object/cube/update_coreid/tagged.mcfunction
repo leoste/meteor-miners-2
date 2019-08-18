@@ -6,6 +6,11 @@ scoreboard players operation @s CubeCoreZ = *Temp CubeCoreZ
 
 scoreboard players operation *Temp CubeTotalWeight += @s CubeWeight
 
+# do block-specific stuff such as adding onto booster forces etc and getting seat id etc
+execute if score @s BlockType matches 9 run function meteor_miners:object/cube/update_coreid/tagged_block/cabin
+# in the future replace this with checking for BlockPurpose or some other blanket term for all engines
+execute if score @s BlockType matches 10 run function meteor_miners:object/cube/update_coreid/tagged_block/emp
+
 execute if score @s CubeCoreX <= *Temp CubeCoreMinX run function meteor_miners:object/cube/update_coreid/setminx
 execute if score @s CubeCoreX >= *Temp CubeCoreMaxX run function meteor_miners:object/cube/update_coreid/setmaxx
 execute if score @s CubeCoreY <= *Temp CubeCoreMinY run function meteor_miners:object/cube/update_coreid/setminy

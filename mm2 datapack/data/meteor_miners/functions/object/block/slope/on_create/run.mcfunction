@@ -6,6 +6,8 @@ scoreboard players set @s BlockData 0
 scoreboard players operation *Temp BlockId = @s BlockId
 scoreboard players operation *Temp1 CubeId = *Counter CubeId
 
+scoreboard players operation *Temp BlockType = @s BlockType
+
 scoreboard players operation @s CubeId = *Temp1 CubeId
 
 function meteor_miners:object/cube/create/marked_core

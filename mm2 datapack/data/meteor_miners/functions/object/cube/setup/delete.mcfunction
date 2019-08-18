@@ -39,3 +39,16 @@ scoreboard objectives remove CubeStrSpeed
 scoreboard objectives remove CubeAngSpeed
 scoreboard objectives remove CubeWeight
 scoreboard objectives remove CubeTotalWeight
+
+scoreboard objectives remove CubeNorthForce
+scoreboard objectives remove CubeSouthForce
+scoreboard objectives remove CubeEastForce
+scoreboard objectives remove CubeWestForce
+scoreboard objectives remove CubeUpForce
+scoreboard objectives remove CubeDownForce
+scoreboard objectives remove CubeAvNorthForce
+scoreboard objectives remove CubeAvSouthForce
+scoreboard objectives remove CubeAvEastForce
+scoreboard objectives remove CubeAvWestForce
+scoreboard objectives remove CubeAvUpForce
+scoreboard objectives remove CubeAvDownForce

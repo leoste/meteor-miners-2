@@ -49,3 +49,17 @@ scoreboard objectives add CubeStrSpeed dummy
 scoreboard objectives add CubeAngSpeed dummy
 scoreboard objectives add CubeWeight dummy
 scoreboard objectives add CubeTotalWeight dummy
+
+# force calculations
+scoreboard objectives add CubeNorthForce dummy
+scoreboard objectives add CubeSouthForce dummy
+scoreboard objectives add CubeEastForce dummy
+scoreboard objectives add CubeWestForce dummy
+scoreboard objectives add CubeUpForce dummy
+scoreboard objectives add CubeDownForce dummy
+scoreboard objectives add CubeAvNorthForce dummy
+scoreboard objectives add CubeAvSouthForce dummy
+scoreboard objectives add CubeAvEastForce dummy
+scoreboard objectives add CubeAvWestForce dummy
+scoreboard objectives add CubeAvUpForce dummy
+scoreboard objectives add CubeAvDownForce dummy

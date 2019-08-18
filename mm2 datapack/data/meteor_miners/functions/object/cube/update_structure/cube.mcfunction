@@ -1,3 +1,6 @@
+# do block-specific stuff such as updating booster position
+execute if score @s BlockType matches 9 run function meteor_miners:object/cube/update_structure/cube_block/cabin
+
 tag @s remove structuring
 scoreboard players operation @s CubeIdTemp = *Temp CubeId
 scoreboard players operation *Temp CubeId = @s CubeId

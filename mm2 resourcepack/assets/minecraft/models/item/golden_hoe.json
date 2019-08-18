@@ -39,6 +39,10 @@
 		{ "predicate": {"custom_model_data": 36}, "model": "mm2/block/cabin/top"},
 		{ "predicate": {"custom_model_data": 37}, "model": "mm2/block/cabin/front"},
 		{ "predicate": {"custom_model_data": 38}, "model": ""},
-		{ "predicate": {"custom_model_data": 39}, "model": ""}
+		{ "predicate": {"custom_model_data": 39}, "model": ""},
+		{ "predicate": {"custom_model_data": 40}, "model": "mm2/block/emp"},
+		{ "predicate": {"custom_model_data": 41}, "model": ""},
+		{ "predicate": {"custom_model_data": 42}, "model": ""},
+		{ "predicate": {"custom_model_data": 43}, "model": ""}
 	]
 }

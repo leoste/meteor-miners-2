@@ -20,6 +20,8 @@ scoreboard players add *Temp6 CubeId 5
 scoreboard players add *Temp7 CubeId 6
 scoreboard players add *Temp8 CubeId 7
 
+scoreboard players operation *Temp BlockType = @s BlockType
+
 scoreboard players operation @s CubeId = *Temp8 CubeId
 
 function meteor_miners:object/cube/create/marked_cube

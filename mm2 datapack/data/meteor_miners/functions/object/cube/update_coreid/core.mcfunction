@@ -21,6 +21,14 @@ scoreboard players set *Temp CubeCoreMaxYId -1
 scoreboard players set *Temp CubeCoreMinZId -1
 scoreboard players set *Temp CubeCoreMaxZId -1
 scoreboard players operation *Temp CubeTotalWeight = @s CubeWeight
+scoreboard players set *Temp CubeNorthForce 0
+scoreboard players set *Temp CubeSouthForce 0
+scoreboard players set *Temp CubeEastForce 0
+scoreboard players set *Temp CubeWestForce 0
+scoreboard players set *Temp CubeUpForce 0
+scoreboard players set *Temp CubeDownForce 0
+scoreboard players set *Temp CubeCoreSeatId -1
+
 execute as @e[type=minecraft:area_effect_cloud,name=cube,tag=updatingcore] run function meteor_miners:object/cube/update_coreid/compare_side
 
 scoreboard players operation @s CubeCoreMinX = *Temp CubeCoreMinX
@@ -30,6 +38,13 @@ scoreboard players operation @s CubeCoreMaxY = *Temp CubeCoreMaxY
 scoreboard players operation @s CubeCoreMinZ = *Temp CubeCoreMinZ
 scoreboard players operation @s CubeCoreMaxZ = *Temp CubeCoreMaxZ
 scoreboard players operation @s CubeTotalWeight = *Temp CubeTotalWeight
+scoreboard players operation @s CubeNorthForce = *Temp CubeNorthForce
+scoreboard players operation @s CubeSouthForce = *Temp CubeSouthForce
+scoreboard players operation @s CubeEastForce = *Temp CubeEastForce
+scoreboard players operation @s CubeWestForce = *Temp CubeWestForce
+scoreboard players operation @s CubeUpForce = *Temp CubeUpForce
+scoreboard players operation @s CubeDownForce = *Temp CubeDownForce
+scoreboard players operation @s CubeCoreSeatId = *Temp CubeCoreSeatId
 
 execute unless score *Temp CubeCoreMinXId matches -1 run scoreboard players operation @s CubeCoreMinXId = *Temp CubeCoreMinXId
 execute if score *Temp CubeCoreMinXId matches -1 run scoreboard players operation @s CubeCoreMinXId = @s CubeId

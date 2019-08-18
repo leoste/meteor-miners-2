@@ -1,3 +1,7 @@
+# contact the seat to get controls and do stuff with them
+execute unless score @s SeatId matches -1 run function meteor_miners:object/cube/update_structure/contact_seat
+
+# calculate movement changes etc
 function meteor_miners:object/cube/update_momentum/core
 
 scoreboard players operation *Temp CubeId = @s CubeId

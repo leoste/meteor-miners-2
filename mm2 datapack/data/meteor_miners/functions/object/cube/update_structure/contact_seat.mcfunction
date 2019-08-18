@@ -1,0 +1,18 @@
+scoreboard players operation *Temp SeatId = @s CubeCoreSeatId
+execute as @e[type=minecart,name=seat] if score @s SeatId = *Temp SeatId run function meteor_miners:object/cube/update_structure/seat
+
+
+# apply motions based on input
+
+# straight force
+scoreboard players set @s CubeStrForce 0
+execute unless score *Temp SeatInputMove matches 0 unless score *Temp SeatInputMove matches 3..7 run scoreboard players operation @s CubeStrForce = @s CubeSouthForce
+execute if score *Temp SeatInputMove matches 4..6 run scoreboard players operation @s CubeStrForce -= @s CubeNorthForce
+
+# angular force
+scoreboard players set @s CubeAngForce 0
+execute if score *Temp SeatInputMove matches 2..4 run scoreboard players operation @s CubeAngForce -= @s CubeWestForce
+execute if score *Temp SeatInputMove matches 6..8 run scoreboard players operation @s CubeAngForce = @s CubeEastForce
+
+# up/down force
+# coming soon

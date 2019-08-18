@@ -5,7 +5,7 @@ scoreboard players set *Counter CubeId 0
 # used for momentum calculations
 
 # force acting against objects to slow them down in 1/1000ths of block. at 0 b/s its 0% considered and at C b/s its 100%.
-scoreboard players set *universeDrag Constant 2800
+scoreboard players set *universeDrag Constant 6400
 
 # maximum speed allowed for anything. IN FULL BLOCKS and in b/t (i.e 1 b/t is 20 b/s)
 # also hehe this isn't actually used in calculations anymore since it's just 1 :/ tough luck kiddo
