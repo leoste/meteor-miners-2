@@ -67,6 +67,11 @@ execute if score @s CubeTotalWeight matches 1.. run scoreboard players operation
 # add speed gain and universe drag to current speed
 scoreboard players operation *Temp1 Calc *= *1000 Constant
 scoreboard players operation *Temp1 Calc /= *2PI/360m Constant
+
+# very hacky solution to the problem but hey it works
+execute if score @s CubeAngSpeed matches -17 run scoreboard players set *Temp1 Calc 17
+execute if score @s CubeAngSpeed matches 16 run scoreboard players set *Temp1 Calc -16
+
 scoreboard players operation @s CubeAngSpeed += *Temp1 Calc
 
 
