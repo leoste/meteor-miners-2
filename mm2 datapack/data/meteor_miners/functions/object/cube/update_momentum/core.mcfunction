@@ -68,12 +68,11 @@ execute if score @s CubeTotalWeight matches 1.. run scoreboard players operation
 scoreboard players operation *Temp1 Calc *= *1000 Constant
 scoreboard players operation *Temp1 Calc /= *2PI/360m Constant
 
-# very hacky solution to the problem but hey it works
-execute if score @s CubeAngSpeed matches -26 run scoreboard players set *Temp1 Calc 9
-execute if score @s CubeAngSpeed matches -17 run scoreboard players set *Temp1 Calc 17
-execute if score @s CubeAngSpeed matches 16 run scoreboard players set *Temp1 Calc -16
-
 scoreboard players operation @s CubeAngSpeed += *Temp1 Calc
+
+# very hacky solution to the problem but hey it works
+execute if score @s CubeAngSpeed matches -50..-1 run scoreboard players set @s CubeAngSpeed 0
+execute if score @s CubeAngSpeed matches 1..50 run scoreboard players set @s CubeAngSpeed 0
 
 
 # calculate next point where to go
