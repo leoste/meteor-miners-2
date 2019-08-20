@@ -1,1 +1,1 @@
-execute if entity @s[tag=updatingblock] run function meteor_miners:object/block/update_structure/tagged
+execute if entity @s[tag=updatingblock] positioned ~ ~-1.445 ~ run function meteor_miners:object/block/update_structure/tagged

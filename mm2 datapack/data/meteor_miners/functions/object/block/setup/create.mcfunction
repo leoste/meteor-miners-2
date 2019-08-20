@@ -10,3 +10,4 @@ scoreboard objectives add BlockType dummy
 
 # mostly just block rotation, meaning of values depends on each block
 scoreboard objectives add BlockData dummy
+scoreboard objectives add BlockDataOld dummy
