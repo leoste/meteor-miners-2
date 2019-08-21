@@ -8,6 +8,3 @@ execute if score @s PlayerRightClick matches 1.. run title @s actionbar "rightcl
 
 # could also subtract 1 instead of setting 1 to catch players up after they lag but might be very bad ingame
 execute if score @s PlayerRightClick matches 1.. run scoreboard players set @s PlayerRightClick 0
-
-# right click fix
-function meteor_miners:player/rclickfixer/run
