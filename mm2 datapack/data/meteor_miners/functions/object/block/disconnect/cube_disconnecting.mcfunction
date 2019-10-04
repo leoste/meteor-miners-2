@@ -4,4 +4,3 @@ execute unless score *Temp CubeUpId matches -1 if score @s CubeId = *Temp CubeUp
 execute unless score *Temp CubeDownId matches -1 if score @s CubeId = *Temp CubeDownId run function meteor_miners:object/block/disconnect/disconnecting/up
 execute unless score *Temp CubeNorthId matches -1 if score @s CubeId = *Temp CubeNorthId run function meteor_miners:object/block/disconnect/disconnecting/south
 execute unless score *Temp CubeSouthId matches -1 if score @s CubeId = *Temp CubeSouthId run function meteor_miners:object/block/disconnect/disconnecting/north
-execute unless entity @s[tag=updatingcore] run tag @s add updatingcore

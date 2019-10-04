@@ -1,0 +1,1 @@
+execute if entity @s[tag=disconnecting] run function meteor_miners:object/block/disconnect/rescan/compare
