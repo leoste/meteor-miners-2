@@ -16,6 +16,8 @@ execute as @e[type=minecraft:area_effect_cloud,name=cube,tag=core,tag=disconnect
 
 # take CubeCoreId and force that cube to recalculate
 # reset own CubeCoreId to right one, maybe just recalculate on core
-execute as @e[type=minecraft:area_effect_cloud,name=cube,tag=core,tag=updatingcore] run function meteor_miners:object/block/disconnect/core_disconnected
+execute as @e[type=minecraft:area_effect_cloud,name=cube,tag=core,tag=needsupdate] run function meteor_miners:object/cube/update_coreid/core
+
+tag @e[type=minecraft:area_effect_cloud,name=cube,tag=needsupdate] remove needsupdate
 
 scoreboard players operation *Temp BlockId = @s BlockId
