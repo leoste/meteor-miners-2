@@ -5,6 +5,8 @@ VisualStudioVersion = 15.0.28010.2036
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TextureRenderer", "TextureRenderer\TextureRenderer.csproj", "{78DC4239-01ED-4800-946E-AF3FFE9506FF}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ColorMaker", "ColorMaker\ColorMaker.csproj", "{E68F2B05-AB22-449F-8BEE-8E68BBB378AF}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -15,6 +17,10 @@ Global
 		{78DC4239-01ED-4800-946E-AF3FFE9506FF}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{78DC4239-01ED-4800-946E-AF3FFE9506FF}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{78DC4239-01ED-4800-946E-AF3FFE9506FF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E68F2B05-AB22-449F-8BEE-8E68BBB378AF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E68F2B05-AB22-449F-8BEE-8E68BBB378AF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E68F2B05-AB22-449F-8BEE-8E68BBB378AF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E68F2B05-AB22-449F-8BEE-8E68BBB378AF}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
