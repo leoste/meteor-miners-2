@@ -11,14 +11,12 @@ using ColorMine;
 
 namespace ColorMaker
 {
-    public partial class Form1 : Form
+    public partial class Form2 : Form
     {
-        public Form1()
+        public Form2()
         {
             InitializeComponent();
-
-            // setup colours list
-
+            
             List<dynamic> stuff = new List<dynamic>()
             {
                 new List<dynamic>()
@@ -26,12 +24,15 @@ namespace ColorMaker
                     "Rivet 1", Color.FromArgb(112, 112, 112),
                     "Rivet 2", Color.FromArgb(143, 143, 143),
                     "Rivet 3", Color.FromArgb(80, 80, 80),
-                    "Nuclear Yellow", Color.FromArgb(0xc1, 0xae, 0x11),
-                    "Nuclear Black", Color.FromArgb(0x46, 0x45, 0x3b)
+                    "Nuclear Yellow", Color.FromArgb(193, 174, 17),
+                    "Nuclear Black", Color.FromArgb(70, 69, 59)
                 }
             };
+            GenerateDisplays(flowLayoutPanel1, stuff);
 
             // generate additional content for colours list
+
+            List<dynamic> colours = new List<dynamic>();
 
             List<dynamic> plains = new List<dynamic>()
             {
@@ -41,7 +42,7 @@ namespace ColorMaker
                 "Hint 1", Color.FromArgb(201, 201, 201),
                 "Hint 2", Color.FromArgb(87, 87, 87),
             };
-            stuff.Add(plains);
+            colours.Add(plains);
 
             int[] sats = new int[] { 30, 34, 16, 28, 17 };
             List<dynamic> variants = new List<dynamic>()
@@ -80,31 +81,35 @@ namespace ColorMaker
                     set.Add(color);
                 }
 
-                stuff.Add(set);
+                colours.Add(set);
             }
 
             // generate epic displays to show colours
 
-            for (int i = 0; i < stuff.Count; i++)
+            GenerateDisplays(flowLayoutPanel2, colours);
+        }
+
+        void GenerateDisplays(FlowLayoutPanel parent, List<dynamic> content)
+        {
+            for (int i = 0; i < content.Count; i++)
             {
                 FlowLayoutPanel panel = new FlowLayoutPanel();
 
-                panel.Width = 781;
-                panel.Height = 141;
+                panel.AutoSize = true;
                 panel.Anchor = AnchorStyles.Left | AnchorStyles.Top | AnchorStyles.Right;
                 panel.AutoScroll = true;
                 panel.WrapContents = true;
                 panel.FlowDirection = FlowDirection.LeftToRight;
                 panel.Margin = new Padding(0);
 
-                for (int k = 0; k < stuff[i].Count; k += 2)
+                for (int k = 0; k < content[i].Count; k += 2)
                 {
                     EpicColorDisplay display = new EpicColorDisplay();
-                    display.Label = stuff[i][k];
-                    display.Color = stuff[i][k + 1];
+                    display.Label = content[i][k];
+                    display.Color = content[i][k + 1];
                     panel.Controls.Add(display);
                 }
-                flowLayoutPanel1.Controls.Add(panel);
+                parent.Controls.Add(panel);
             }
         }
     }

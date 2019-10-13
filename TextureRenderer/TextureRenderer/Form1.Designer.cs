@@ -29,17 +29,17 @@
         private void InitializeComponent()
         {
             this.groupBox1 = new System.Windows.Forms.GroupBox();
+            this.hint2ColorDisplay = new TextureRenderer.ColorDisplay();
+            this.flowLayoutPanel1 = new System.Windows.Forms.FlowLayoutPanel();
             this.armor2ColorDisplay = new TextureRenderer.ColorDisplay();
             this.nuclearBlackColorDisplay = new TextureRenderer.ColorDisplay();
             this.nuclearYellowColorDisplay = new TextureRenderer.ColorDisplay();
             this.rivet3ColorDisplay = new TextureRenderer.ColorDisplay();
             this.rivet2ColorDisplay = new TextureRenderer.ColorDisplay();
             this.rivet1ColorDisplay = new TextureRenderer.ColorDisplay();
-            this.hintColorDisplay = new TextureRenderer.ColorDisplay();
+            this.hint1ColorDisplay = new TextureRenderer.ColorDisplay();
             this.armor1ColorDisplay = new TextureRenderer.ColorDisplay();
             this.hullColorDisplay = new TextureRenderer.ColorDisplay();
-            this.radioButton2 = new System.Windows.Forms.RadioButton();
-            this.radioButton1 = new System.Windows.Forms.RadioButton();
             this.button1 = new System.Windows.Forms.Button();
             this.groupBox2 = new System.Windows.Forms.GroupBox();
             this.groupBox6 = new System.Windows.Forms.GroupBox();
@@ -62,8 +62,8 @@
             this.button2 = new System.Windows.Forms.Button();
             this.textBox2 = new System.Windows.Forms.TextBox();
             this.button3 = new System.Windows.Forms.Button();
-            this.betterPicturebox1 = new TextureRenderer.BetterPicturebox();
             this.button4 = new System.Windows.Forms.Button();
+            this.betterPicturebox1 = new TextureRenderer.BetterPicturebox();
             this.groupBox1.SuspendLayout();
             this.groupBox2.SuspendLayout();
             this.groupBox6.SuspendLayout();
@@ -76,23 +76,39 @@
             // 
             this.groupBox1.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
             | System.Windows.Forms.AnchorStyles.Left)));
+            this.groupBox1.Controls.Add(this.hint2ColorDisplay);
+            this.groupBox1.Controls.Add(this.flowLayoutPanel1);
             this.groupBox1.Controls.Add(this.armor2ColorDisplay);
             this.groupBox1.Controls.Add(this.nuclearBlackColorDisplay);
             this.groupBox1.Controls.Add(this.nuclearYellowColorDisplay);
             this.groupBox1.Controls.Add(this.rivet3ColorDisplay);
             this.groupBox1.Controls.Add(this.rivet2ColorDisplay);
             this.groupBox1.Controls.Add(this.rivet1ColorDisplay);
-            this.groupBox1.Controls.Add(this.hintColorDisplay);
+            this.groupBox1.Controls.Add(this.hint1ColorDisplay);
             this.groupBox1.Controls.Add(this.armor1ColorDisplay);
             this.groupBox1.Controls.Add(this.hullColorDisplay);
-            this.groupBox1.Controls.Add(this.radioButton2);
-            this.groupBox1.Controls.Add(this.radioButton1);
             this.groupBox1.Location = new System.Drawing.Point(12, 70);
             this.groupBox1.Name = "groupBox1";
-            this.groupBox1.Size = new System.Drawing.Size(243, 285);
+            this.groupBox1.Size = new System.Drawing.Size(409, 285);
             this.groupBox1.TabIndex = 0;
             this.groupBox1.TabStop = false;
             this.groupBox1.Text = "Colorset";
+            // 
+            // hint2ColorDisplay
+            // 
+            this.hint2ColorDisplay.Color = System.Drawing.Color.White;
+            this.hint2ColorDisplay.LabelText = "Hint 2";
+            this.hint2ColorDisplay.Location = new System.Drawing.Point(87, 111);
+            this.hint2ColorDisplay.Name = "hint2ColorDisplay";
+            this.hint2ColorDisplay.Size = new System.Drawing.Size(145, 17);
+            this.hint2ColorDisplay.TabIndex = 12;
+            // 
+            // flowLayoutPanel1
+            // 
+            this.flowLayoutPanel1.Location = new System.Drawing.Point(6, 19);
+            this.flowLayoutPanel1.Name = "flowLayoutPanel1";
+            this.flowLayoutPanel1.Size = new System.Drawing.Size(75, 213);
+            this.flowLayoutPanel1.TabIndex = 11;
             // 
             // armor2ColorDisplay
             // 
@@ -100,62 +116,62 @@
             this.armor2ColorDisplay.LabelText = "Armor 2";
             this.armor2ColorDisplay.Location = new System.Drawing.Point(87, 65);
             this.armor2ColorDisplay.Name = "armor2ColorDisplay";
-            this.armor2ColorDisplay.Size = new System.Drawing.Size(67, 17);
+            this.armor2ColorDisplay.Size = new System.Drawing.Size(145, 17);
             this.armor2ColorDisplay.TabIndex = 10;
             // 
             // nuclearBlackColorDisplay
             // 
             this.nuclearBlackColorDisplay.Color = System.Drawing.Color.White;
             this.nuclearBlackColorDisplay.LabelText = "N. Bla";
-            this.nuclearBlackColorDisplay.Location = new System.Drawing.Point(176, 111);
+            this.nuclearBlackColorDisplay.Location = new System.Drawing.Point(242, 111);
             this.nuclearBlackColorDisplay.Name = "nuclearBlackColorDisplay";
-            this.nuclearBlackColorDisplay.Size = new System.Drawing.Size(67, 17);
+            this.nuclearBlackColorDisplay.Size = new System.Drawing.Size(145, 17);
             this.nuclearBlackColorDisplay.TabIndex = 9;
             // 
             // nuclearYellowColorDisplay
             // 
             this.nuclearYellowColorDisplay.Color = System.Drawing.Color.White;
             this.nuclearYellowColorDisplay.LabelText = "N. Yel";
-            this.nuclearYellowColorDisplay.Location = new System.Drawing.Point(176, 88);
+            this.nuclearYellowColorDisplay.Location = new System.Drawing.Point(242, 88);
             this.nuclearYellowColorDisplay.Name = "nuclearYellowColorDisplay";
-            this.nuclearYellowColorDisplay.Size = new System.Drawing.Size(67, 17);
+            this.nuclearYellowColorDisplay.Size = new System.Drawing.Size(145, 17);
             this.nuclearYellowColorDisplay.TabIndex = 8;
             // 
             // rivet3ColorDisplay
             // 
             this.rivet3ColorDisplay.Color = System.Drawing.Color.White;
             this.rivet3ColorDisplay.LabelText = "Rivet 3";
-            this.rivet3ColorDisplay.Location = new System.Drawing.Point(176, 65);
+            this.rivet3ColorDisplay.Location = new System.Drawing.Point(242, 65);
             this.rivet3ColorDisplay.Name = "rivet3ColorDisplay";
-            this.rivet3ColorDisplay.Size = new System.Drawing.Size(67, 17);
+            this.rivet3ColorDisplay.Size = new System.Drawing.Size(145, 17);
             this.rivet3ColorDisplay.TabIndex = 7;
             // 
             // rivet2ColorDisplay
             // 
             this.rivet2ColorDisplay.Color = System.Drawing.Color.White;
             this.rivet2ColorDisplay.LabelText = "Rivet 2";
-            this.rivet2ColorDisplay.Location = new System.Drawing.Point(176, 42);
+            this.rivet2ColorDisplay.Location = new System.Drawing.Point(242, 42);
             this.rivet2ColorDisplay.Name = "rivet2ColorDisplay";
-            this.rivet2ColorDisplay.Size = new System.Drawing.Size(67, 17);
+            this.rivet2ColorDisplay.Size = new System.Drawing.Size(145, 17);
             this.rivet2ColorDisplay.TabIndex = 6;
             // 
             // rivet1ColorDisplay
             // 
             this.rivet1ColorDisplay.Color = System.Drawing.Color.White;
             this.rivet1ColorDisplay.LabelText = "Rivet 1";
-            this.rivet1ColorDisplay.Location = new System.Drawing.Point(176, 19);
+            this.rivet1ColorDisplay.Location = new System.Drawing.Point(242, 19);
             this.rivet1ColorDisplay.Name = "rivet1ColorDisplay";
-            this.rivet1ColorDisplay.Size = new System.Drawing.Size(67, 17);
+            this.rivet1ColorDisplay.Size = new System.Drawing.Size(145, 17);
             this.rivet1ColorDisplay.TabIndex = 5;
             // 
-            // hintColorDisplay
+            // hint1ColorDisplay
             // 
-            this.hintColorDisplay.Color = System.Drawing.Color.White;
-            this.hintColorDisplay.LabelText = "Hint";
-            this.hintColorDisplay.Location = new System.Drawing.Point(87, 88);
-            this.hintColorDisplay.Name = "hintColorDisplay";
-            this.hintColorDisplay.Size = new System.Drawing.Size(67, 17);
-            this.hintColorDisplay.TabIndex = 4;
+            this.hint1ColorDisplay.Color = System.Drawing.Color.White;
+            this.hint1ColorDisplay.LabelText = "Hint 1";
+            this.hint1ColorDisplay.Location = new System.Drawing.Point(87, 88);
+            this.hint1ColorDisplay.Name = "hint1ColorDisplay";
+            this.hint1ColorDisplay.Size = new System.Drawing.Size(145, 17);
+            this.hint1ColorDisplay.TabIndex = 4;
             // 
             // armor1ColorDisplay
             // 
@@ -163,7 +179,7 @@
             this.armor1ColorDisplay.LabelText = "Armor 1";
             this.armor1ColorDisplay.Location = new System.Drawing.Point(87, 42);
             this.armor1ColorDisplay.Name = "armor1ColorDisplay";
-            this.armor1ColorDisplay.Size = new System.Drawing.Size(67, 17);
+            this.armor1ColorDisplay.Size = new System.Drawing.Size(145, 17);
             this.armor1ColorDisplay.TabIndex = 3;
             // 
             // hullColorDisplay
@@ -172,31 +188,8 @@
             this.hullColorDisplay.LabelText = "Hull";
             this.hullColorDisplay.Location = new System.Drawing.Point(87, 19);
             this.hullColorDisplay.Name = "hullColorDisplay";
-            this.hullColorDisplay.Size = new System.Drawing.Size(73, 17);
+            this.hullColorDisplay.Size = new System.Drawing.Size(151, 17);
             this.hullColorDisplay.TabIndex = 2;
-            // 
-            // radioButton2
-            // 
-            this.radioButton2.AutoSize = true;
-            this.radioButton2.Location = new System.Drawing.Point(6, 42);
-            this.radioButton2.Name = "radioButton2";
-            this.radioButton2.Size = new System.Drawing.Size(34, 17);
-            this.radioButton2.TabIndex = 1;
-            this.radioButton2.TabStop = true;
-            this.radioButton2.Text = "...";
-            this.radioButton2.UseVisualStyleBackColor = true;
-            // 
-            // radioButton1
-            // 
-            this.radioButton1.AutoSize = true;
-            this.radioButton1.Location = new System.Drawing.Point(6, 19);
-            this.radioButton1.Name = "radioButton1";
-            this.radioButton1.Size = new System.Drawing.Size(75, 17);
-            this.radioButton1.TabIndex = 0;
-            this.radioButton1.TabStop = true;
-            this.radioButton1.Text = "Blue Metal";
-            this.radioButton1.UseVisualStyleBackColor = true;
-            this.radioButton1.CheckedChanged += new System.EventHandler(this.radioButton1_CheckedChanged);
             // 
             // button1
             // 
@@ -218,7 +211,7 @@
             this.groupBox2.Controls.Add(this._2x1);
             this.groupBox2.Controls.Add(this.groupBox3);
             this.groupBox2.Controls.Add(this._1x1);
-            this.groupBox2.Location = new System.Drawing.Point(261, 70);
+            this.groupBox2.Location = new System.Drawing.Point(427, 70);
             this.groupBox2.Name = "groupBox2";
             this.groupBox2.Size = new System.Drawing.Size(311, 542);
             this.groupBox2.TabIndex = 3;
@@ -423,7 +416,7 @@
             // 
             // textBox2
             // 
-            this.textBox2.Location = new System.Drawing.Point(261, 43);
+            this.textBox2.Location = new System.Drawing.Point(427, 43);
             this.textBox2.Name = "textBox2";
             this.textBox2.ReadOnly = true;
             this.textBox2.Size = new System.Drawing.Size(311, 20);
@@ -440,14 +433,6 @@
             this.button3.Text = "empty button";
             this.button3.UseVisualStyleBackColor = true;
             // 
-            // betterPicturebox1
-            // 
-            this.betterPicturebox1.Image = null;
-            this.betterPicturebox1.Location = new System.Drawing.Point(578, 70);
-            this.betterPicturebox1.Name = "betterPicturebox1";
-            this.betterPicturebox1.Size = new System.Drawing.Size(512, 512);
-            this.betterPicturebox1.TabIndex = 4;
-            // 
             // button4
             // 
             this.button4.Enabled = false;
@@ -458,11 +443,20 @@
             this.button4.Text = "nuclear rod";
             this.button4.UseVisualStyleBackColor = true;
             // 
+            // betterPicturebox1
+            // 
+            this.betterPicturebox1.BackColor = System.Drawing.SystemColors.ControlLight;
+            this.betterPicturebox1.Image = null;
+            this.betterPicturebox1.Location = new System.Drawing.Point(744, 70);
+            this.betterPicturebox1.Name = "betterPicturebox1";
+            this.betterPicturebox1.Size = new System.Drawing.Size(512, 512);
+            this.betterPicturebox1.TabIndex = 4;
+            // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(1102, 624);
+            this.ClientSize = new System.Drawing.Size(1268, 624);
             this.Controls.Add(this.button4);
             this.Controls.Add(this.button3);
             this.Controls.Add(this.textBox2);
@@ -475,7 +469,6 @@
             this.Name = "Form1";
             this.Text = " ";
             this.groupBox1.ResumeLayout(false);
-            this.groupBox1.PerformLayout();
             this.groupBox2.ResumeLayout(false);
             this.groupBox6.ResumeLayout(false);
             this.groupBox5.ResumeLayout(false);
@@ -490,14 +483,6 @@
         #endregion
 
         private System.Windows.Forms.GroupBox groupBox1;
-        private System.Windows.Forms.RadioButton radioButton1;
-        private System.Windows.Forms.RadioButton radioButton2;
-        private ColorDisplay hullColorDisplay;
-        private ColorDisplay hintColorDisplay;
-        private ColorDisplay armor1ColorDisplay;
-        private ColorDisplay rivet3ColorDisplay;
-        private ColorDisplay rivet2ColorDisplay;
-        private ColorDisplay rivet1ColorDisplay;
         private System.Windows.Forms.Button button1;
         private System.Windows.Forms.GroupBox groupBox2;
         private ImageDisplay _1x1;
@@ -518,13 +503,21 @@
         private System.Windows.Forms.Button button2;
         private System.Windows.Forms.TextBox textBox2;
         private System.Windows.Forms.Button button3;
-        private ColorDisplay nuclearBlackColorDisplay;
-        private ColorDisplay nuclearYellowColorDisplay;
-        private ColorDisplay armor2ColorDisplay;
         private System.Windows.Forms.GroupBox groupBox6;
         private ImageDisplay _1x2_core_container_outside;
         private ImageDisplay _1x2_core_container_inside;
         private System.Windows.Forms.Button button4;
+        private ColorDisplay armor2ColorDisplay;
+        private ColorDisplay nuclearBlackColorDisplay;
+        private ColorDisplay nuclearYellowColorDisplay;
+        private ColorDisplay rivet3ColorDisplay;
+        private ColorDisplay rivet2ColorDisplay;
+        private ColorDisplay rivet1ColorDisplay;
+        private ColorDisplay hint1ColorDisplay;
+        private ColorDisplay armor1ColorDisplay;
+        private ColorDisplay hullColorDisplay;
+        private System.Windows.Forms.FlowLayoutPanel flowLayoutPanel1;
+        private ColorDisplay hint2ColorDisplay;
     }
 }
 

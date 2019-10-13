@@ -17,7 +17,7 @@ namespace TextureRenderer
         public Form1()
         {
             InitializeComponent();
-
+            
             _1x1.PictureClicked += PictureClicked;
             _2x1.PictureClicked += PictureClicked;
             _2x2.PictureClicked += PictureClicked;
@@ -32,31 +32,131 @@ namespace TextureRenderer
             _1x1_corner_right_hypothenus.PictureClicked += PictureClicked;
             _1x2_core_container_outside.PictureClicked += PictureClicked;
             _1x2_core_container_inside.PictureClicked += PictureClicked;
+            
+            GenerateDisplays(new ColorDisplay[]
+            {
+                rivet1ColorDisplay,
+                rivet2ColorDisplay,
+                rivet3ColorDisplay,
+                nuclearYellowColorDisplay,
+                nuclearBlackColorDisplay
+            }, new List<dynamic>()
+            {
+                "Rivet 1", Color.FromArgb(112, 112, 112),
+                "Rivet 2", Color.FromArgb(143, 143, 143),
+                "Rivet 3", Color.FromArgb(80, 80, 80),
+                "Nuclear Yellow", Color.FromArgb(193, 174, 17),
+                "Nuclear Black", Color.FromArgb(70, 69, 59)
+            });
 
-            rivet1ColorDisplay.Color = Color.FromArgb(112, 112, 112);
-            rivet2ColorDisplay.Color = Color.FromArgb(143, 143, 143);
-            rivet3ColorDisplay.Color = Color.FromArgb(80, 80, 80);
-            nuclearYellowColorDisplay.Color = Color.FromArgb(0xc1, 0xae, 0x11);
-            nuclearBlackColorDisplay.Color = Color.FromArgb(0x46, 0x45, 0x3b);
+            List<dynamic> colours = GenerateContent();
+
+            for (int i = 0; i < colours.Count; i += 2)
+            {
+                RadioButton button = new RadioButton();
+                button.Text = colours[i];
+                flowLayoutPanel1.Controls.Add(button);
+                button.CheckedChanged += Button_CheckedChanged;
+
+                radios.Add(button, colours[i + 1]);
+            }
         }
 
+        Dictionary<RadioButton, List<dynamic>> radios = new Dictionary<RadioButton, List<dynamic>>();
+
+        private void Button_CheckedChanged(object sender, EventArgs e)
+        {
+            RadioButton button = (RadioButton)sender;
+            if (!button.Checked) return;
+
+            var value = radios.First(x => x.Key == button).Value;
+
+            GenerateDisplays(new ColorDisplay[]
+            {
+                hullColorDisplay,
+                armor1ColorDisplay,
+                armor2ColorDisplay,
+                hint1ColorDisplay,
+                hint2ColorDisplay
+            }, value);
+
+            button1.PerformClick();
+        }
+
+        List<dynamic> GenerateContent()
+        {
+            List<dynamic> colours = new List<dynamic>();
+
+            List<dynamic> plains = new List<dynamic>()
+            {
+                "Hull", Color.FromArgb(191, 191, 191),
+                "Armor 1", Color.FromArgb(181, 181, 181),
+                "Armor 2", Color.FromArgb(70, 70, 70),
+                "Hint 1", Color.FromArgb(201, 201, 201),
+                "Hint 2", Color.FromArgb(87, 87, 87),
+            };
+            colours.Add("");
+            colours.Add(plains);
+
+            int[] sats = new int[] { 30, 34, 16, 28, 17 };
+            List<dynamic> variants = new List<dynamic>()
+            {
+                "Blue ", 228,
+                "Red ", 0,
+                "Yellow ", 54,
+                "Green ", 116,
+                "Cyan ", 176,
+                "Purple ", 260
+            };
+
+            for (int i = 0; i < variants.Count; i += 2)
+            {
+                List<dynamic> set = new List<dynamic>();
+
+                for (int k = 0; k < plains.Count; k += 2)
+                {
+                    set.Add((string)variants[i] + plains[k]);
+
+                    Color og = plains[k + 1];
+
+                    var rgb = new ColorMine.ColorSpaces.Rgb();
+                    rgb.R = og.R / 256d;
+                    rgb.G = og.G / 256d;
+                    rgb.B = og.B / 256d;
+
+                    var col = new ColorMine.ColorSpaces.Hsv();
+                    col.Initialize(rgb);
+                    col.H = variants[i + 1];
+                    col.S = sats[k / 2] / 100d;
+
+                    var rgb2 = col.ToRgb();
+                    Color color = Color.FromArgb((int)(rgb2.R * 256), (int)(rgb2.G * 256), (int)(rgb2.B * 256));
+
+                    set.Add(color);
+                }
+
+                colours.Add(variants[i]);
+                colours.Add(set);
+            }
+
+            return colours;
+        }
+
+        void GenerateDisplays(ColorDisplay[] displays, List<dynamic> content)
+        {
+            for (int i = 0; i < content.Count; i += 2)
+            {
+                ColorDisplay display = displays[i / 2];
+                display.LabelText = content[i];
+                display.Color = content[i + 1];                
+            }
+        }
+    
         private void PictureClicked(object sender, EventArgs e)
         {
             betterPicturebox1.Image = (sender as ImageDisplay).Image;
         }
-
-        private void radioButton1_CheckedChanged(object sender, EventArgs e)
-        {
-            if (!radioButton1.Checked) return;
-
-            hullColorDisplay.Color = Color.FromArgb(134, 145, 191);
-            armor1ColorDisplay.Color = Color.FromArgb(120, 131, 181);
-            armor2ColorDisplay.Color = Color.FromArgb(0x3b, 0x3d, 0x46);
-            hintColorDisplay.Color = Color.FromArgb(145, 158, 201);
-
-            prefix = "blue_metal_";
-        }
-
+        
         string prefix = "";
 
         Brush hull;
@@ -75,7 +175,7 @@ namespace TextureRenderer
             hull = new SolidBrush(hullColorDisplay.Color);
             armor1 = new SolidBrush(armor1ColorDisplay.Color);
             armor2 = new SolidBrush(armor2ColorDisplay.Color);
-            hint = new SolidBrush(hintColorDisplay.Color);
+            hint = new SolidBrush(hint1ColorDisplay.Color);
             rivet1 = new SolidBrush(rivet1ColorDisplay.Color);
             rivet2 = new SolidBrush(rivet2ColorDisplay.Color);
             rivet3 = new SolidBrush(rivet3ColorDisplay.Color);
