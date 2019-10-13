@@ -58,7 +58,7 @@ namespace TextureRenderer
                 flowLayoutPanel1.Controls.Add(button);
                 button.CheckedChanged += Button_CheckedChanged;
 
-                radios.Add(button, colours[i + 1]);
+                radios.Add(button, new List<dynamic>() { colours[i], colours[i + 1] });
             }
         }
 
@@ -78,7 +78,10 @@ namespace TextureRenderer
                 armor2ColorDisplay,
                 hint1ColorDisplay,
                 hint2ColorDisplay
-            }, value);
+            }, value[1]);
+
+            string str = ((string)value[0]).ToLower().Replace(' ', '_');
+            prefix = str;
 
             button1.PerformClick();
         }
@@ -188,18 +191,22 @@ namespace TextureRenderer
             GenerateCorner();
             GenerateCore();
 
-            /*
+            if (!button3.Enabled) button3.Enabled = true;
+        }
+
+        private void button3_Click(object sender, EventArgs e)
+        {
             string path = textBox2.Text + "\\" + prefix;
-            _1x1.Image.Save(path + "1x1.png");
-            _2x1.Image.Save(path + "2x1.png");
-            _2x2.Image.Save(path + "2x2.png");
-            _1x1_slope_side.Image.Save(path + "1x1_slope_side.png");
-            _1x1_slope_top.Image.Save(path + "1x1_slope_top.png");
-            _1x1_slope_front.Image.Save(path + "1x1_slope_front.png");
-            _1x1_slope_hypothenus.Image.Save(path + "1x1_slope_hypothenus.png");
-            _1x1_corner_top.Image.Save(path + "1x1_corner_top.png");
-            _1x1_corner_left_hypothenus.Image.Save(path + "1x1_corner_left_hypothenus.png");
-            _1x1_corner_right_hypothenus.Image.Save(path + "1x1_corner_right_hypothenus.png");  /**/          
+            _1x1.Image.Save(path + "metal_1x1.png");
+            _2x1.Image.Save(path + "metal_2x1.png");
+            _2x2.Image.Save(path + "metal_2x2.png");
+            _1x1_slope_side.Image.Save(path + "metal_1x1_slope_side.png");
+            _1x1_slope_top.Image.Save(path + "metal_1x1_slope_top.png");
+            _1x1_slope_front.Image.Save(path + "metal_1x1_slope_front.png");
+            _1x1_slope_hypothenus.Image.Save(path + "metal_1x1_slope_hypothenus.png");
+            _1x1_corner_top.Image.Save(path + "metal_1x1_corner_top.png");
+            _1x1_corner_left_hypothenus.Image.Save(path + "metal_1x1_corner_left_hypothenus.png");
+            _1x1_corner_right_hypothenus.Image.Save(path + "metal_1x1_corner_right_hypothenus.png");
         }
 
         private void GenerateBasic()
