@@ -67,6 +67,21 @@
     <Compile Include="Form1.Designer.cs">
       <DependentUpon>Form1.cs</DependentUpon>
     </Compile>
+    <Compile Include="GenerateBasic.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GenerateCabin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GenerateCore.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GenerateCorner.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GenerateSlope.cs">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Include="ImageDisplay.cs">
       <SubType>UserControl</SubType>
     </Compile>
