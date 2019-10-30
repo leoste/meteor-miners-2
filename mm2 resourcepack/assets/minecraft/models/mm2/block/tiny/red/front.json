@@ -1,0 +1,6 @@
+{
+  "parent": "mm2/block/tiny/front",
+  "textures": {
+    "top": "mm2/blocks/red_metal_1x1"
+  }
+}

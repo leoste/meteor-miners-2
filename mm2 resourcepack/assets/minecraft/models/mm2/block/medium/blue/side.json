@@ -1,0 +1,7 @@
+{
+  "parent": "mm2/block/medium/side",
+  "textures": {
+		"top": "mm2/blocks/blue_metal_2x2",
+		"side": "mm2/blocks/blue_metal_2x1"
+	}
+}

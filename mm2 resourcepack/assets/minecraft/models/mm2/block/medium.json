@@ -1,7 +1,7 @@
 {
 	"textures": {
-		"top": "mm2/blocks/blue_metal_2x2",
-		"side": "mm2/blocks/blue_metal_2x1"
+		"top": "mm2/blocks/metal_2x2",
+		"side": "mm2/blocks/metal_2x1"
 	},
 	"elements": [
 		{
