@@ -214,8 +214,9 @@ namespace TextureRenderer
             {                
                 if (control is ImageDisplay display)
                 {
-                    newPrefix = prefix + display.LabelText + ".png";
-                    newPrefix = newPrefix.Replace(" ", "_");
+                    string temp = display.LabelText + ".png";
+                    temp = temp.Replace(" ", "_");
+                    newPrefix = prefix + temp;
 
                     if (display.Image != null) display.Image.Save(newPrefix);
                 }

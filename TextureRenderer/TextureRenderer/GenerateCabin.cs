@@ -105,6 +105,45 @@ namespace TextureRenderer
                 }
             }
             _2x2_cabin_exterior_top.Image = extTop;
+
+            Bitmap intBot = new Bitmap(32, 32);
+            using (Graphics g = Graphics.FromImage(intBot))
+            {
+                g.FillRectangle(hull, 0, 0, 30, 30);
+                for (int i = 0; i < 28; i+= 4)
+                {
+                    DrawRivet(g, i, 0);
+                    DrawRivet(g, i + 4, 28);
+                    DrawRivet(g, 0, i + 4);
+                    DrawRivet(g, 28, i);
+                }
+            }
+            _2x2_cabin_interior_bottom.Image = intBot;
+
+            Bitmap intSide = new Bitmap(32, 32);
+            using (Graphics g = Graphics.FromImage(intSide))
+            {
+                g.FillRectangle(hull, 0, 16, 30, 15);
+                g.FillRectangle(rivet2, 0, 0, 30, 1);
+                g.FillRectangle(rivet2, 0, 15, 30, 1);
+
+                for (int i = 4; i <= 8; i += 4)
+                {
+                    DrawHalfRivet(g, i, 0, FlowDirection.RightToLeft);
+                    DrawHalfRivet(g, i + 16, 0, FlowDirection.RightToLeft);
+                    DrawHalfRivet(g, i, 15, FlowDirection.LeftToRight);
+                    DrawHalfRivet(g, i + 16, 15, FlowDirection.LeftToRight);
+                }
+
+                for (int i = 0; i <= 16; i += 4)
+                {
+                    DrawRivet(g, 0, i + 17);
+                    DrawRivet(g, 28, i + 17);
+                    DrawRivet(g, i, 29);
+                    DrawRivet(g, i + 16, 29);
+                }
+            }
+            _2x2_cabin_interior_side.Image = intSide;
         }
     }
 }
