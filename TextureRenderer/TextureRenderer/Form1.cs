@@ -222,7 +222,11 @@ namespace TextureRenderer
                 }
                 else
                 {
-                    if (control is GroupBox) newPrefix = prefix + control.Text + "_";
+                    if (control is GroupBox)
+                    {
+                        string temp = control.Text.Replace(" ", "_");
+                        newPrefix = prefix + temp + "_";
+                    }
                     else newPrefix = prefix;
                     SaveRecursively(control, newPrefix);
                 }

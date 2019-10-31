@@ -1,0 +1,19 @@
+{
+  "parent": "mm2/block/cabin/top",
+  "textures": {
+		"0": "mm2/blocks/red_metal_2x2_cabin_exterior_side",
+		"1": "mm2/blocks/red_metal_2x2_cabin_exterior_top",
+		"2": "mm2/blocks/red_metal_2x2_cabin_exterior_bottom",
+		"3": "mm2/blocks/red_metal_2x2_cabin_interior_bottom",
+		"4": "mm2/blocks/red_metal_2x2_cabin_interior_side",
+		"5": "mm2/blocks/cabin_seat_bottom_top",
+		"6": "mm2/blocks/cabin_seat_bottom_side",
+		"7": "mm2/blocks/cabin_seat_back_back",
+		"8": "mm2/blocks/cabin_seat_back_front",
+		"9": "mm2/blocks/cabin_seat_back_top",
+		"10": "mm2/blocks/cabin_seat_back_side",
+		"11": "mm2/blocks/cabin_controls",
+		"12": "mm2/blocks/cabin_console",
+		"particle": "mm2/blocks/red_metal_2x2_cabin_exterior_bottom"
+	}
+}

@@ -1,0 +1,9 @@
+{
+  "parent": "mm2/block/core/side",
+  "textures": {
+		"0": "mm2/blocks/blue_metal_1x2_core_exterior",
+		"1": "mm2/blocks/blue_metal_1x2_core_interior",
+		"3": "mm2/blocks/1x2_core_uranium",
+		"particle": "mm2/blocks/blue_metal_1x2_core_exterior"
+	}
+}

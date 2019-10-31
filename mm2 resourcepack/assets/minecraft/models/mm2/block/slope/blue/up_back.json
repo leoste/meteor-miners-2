@@ -1,0 +1,10 @@
+{
+  "parent": "mm2/block/slope/up_back",
+  "textures": {
+		"0": "mm2/blocks/blue_metal_1x1",
+		"1": "mm2/blocks/blue_metal_1x1_slope_hypothenus",
+		"2": "mm2/blocks/blue_metal_1x1_slope_side",
+		"3": "mm2/blocks/blue_metal_1x1_slope_top",
+		"4": "mm2/blocks/blue_metal_1x1_slope_front"
+	}
+}
