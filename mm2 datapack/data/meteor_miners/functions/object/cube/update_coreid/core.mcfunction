@@ -29,6 +29,10 @@ scoreboard players set *Temp CubeUpForce 0
 scoreboard players set *Temp CubeDownForce 0
 scoreboard players set *Temp CubeCoreSeatId -1
 
+# this is to update stuff related to blocks, ik blocks is supposed to build upon cubes but at this point they're so intertwined it doesnt matter..
+scoreboard players operation *Temp BlockStyle = @s BlockStyle
+function meteor_miners:object/cube/update_coreid/tagged_block/core_block
+
 execute as @e[type=minecraft:area_effect_cloud,name=cube,tag=updatingcore] run function meteor_miners:object/cube/update_coreid/compare_side
 
 scoreboard players operation @s CubeCoreMinX = *Temp CubeCoreMinX

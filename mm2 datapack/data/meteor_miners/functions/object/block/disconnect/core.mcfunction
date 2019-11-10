@@ -2,8 +2,7 @@
 # 1) break all ties this block has
 # 2) do the same thing for all blocks that got disconnected from CubeCore as a result (makes things complicated!!!)
 
-scoreboard players operation *Temp BlockId = @s BlockId
-scoreboard players operation *Temp CubeCoreId = @s CubeCoreId
+function meteor_miners:object/block/disconnect/before_disconnect
 
 # does two things. 1) all cubes belonging to this structure get updatingcore and disconnecting tags 2) all cubes belonging to block being disconnected break their ties
 execute as @e[type=minecraft:area_effect_cloud,name=cube] if score @s CubeCoreId = *Temp CubeCoreId run function meteor_miners:object/block/disconnect/prep_for_update
