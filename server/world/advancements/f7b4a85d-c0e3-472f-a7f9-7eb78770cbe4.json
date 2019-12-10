@@ -581,12 +581,6 @@
     },
     "done": true
   },
-  "minecraft:recipes/decorations/slime_block": {
-    "criteria": {
-      "has_at_least_9_slime_ball": "2019-08-05 19:37:46 +0300"
-    },
-    "done": true
-  },
   "minecraft:recipes/decorations/granite_wall_from_granite_stonecutting": {
     "criteria": {
       "has_granite": "2019-03-23 02:21:14 +0200"
@@ -890,12 +884,6 @@
   "minecraft:recipes/redstone/stone_button": {
     "criteria": {
       "has_stone": "2019-03-18 21:00:43 +0200"
-    },
-    "done": true
-  },
-  "minecraft:recipes/misc/slime_ball": {
-    "criteria": {
-      "has_at_least_9_slime_ball": "2019-08-05 19:37:46 +0300"
     },
     "done": true
   },
@@ -1235,5 +1223,5 @@
     },
     "done": true
   },
-  "DataVersion": 1976
+  "DataVersion": 2225
 }
