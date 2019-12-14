@@ -1,0 +1,1 @@
+scoreboard players set *Counter SlimeId 0

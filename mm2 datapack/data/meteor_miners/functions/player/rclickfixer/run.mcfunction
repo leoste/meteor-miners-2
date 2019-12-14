@@ -4,4 +4,5 @@
 
 #technically using FindDistance is incorrect because it is defined by cubefinder and isn't guaranteed to exist by rclickfixer's setup
 scoreboard players set *Temp FindDistance 24
+scoreboard players operation *Temp SlimeId = @s SlimeId
 execute at @s anchored eyes rotated as @s run function meteor_miners:player/rclickfixer/recurse
