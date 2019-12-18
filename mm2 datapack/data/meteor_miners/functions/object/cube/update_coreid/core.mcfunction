@@ -33,7 +33,14 @@ scoreboard players set *Temp CubeCoreSeatId -1
 scoreboard players operation *Temp BlockStyle = @s BlockStyle
 function meteor_miners:object/cube/update_coreid/tagged_block/core_block
 
+# this is to determine if any blocks are connected to the core, if yes then we will lock it
+scoreboard players set *TempCount Calc 0
+
 execute as @e[type=minecraft:area_effect_cloud,name=cube,tag=updatingcore] run function meteor_miners:object/cube/update_coreid/compare_side
+
+scoreboard players operation *Temp BlockId = @s BlockId
+execute if score *TempCount Calc matches 1.. as @e[type=minecraft:area_effect_cloud,name=cube] if score @s BlockId = *Temp BlockId run tag @s add lock
+execute unless score *TempCount Calc matches 1.. as @e[type=minecraft:area_effect_cloud,name=cube] if score @s BlockId = *Temp BlockId run tag @s remove lock
 
 scoreboard players operation @s CubeCoreMinX = *Temp CubeCoreMinX
 scoreboard players operation @s CubeCoreMaxX = *Temp CubeCoreMaxX
