@@ -12,3 +12,5 @@ scoreboard players operation *TempZ1 Calc = *Output1 MathsIO
 scoreboard players operation *TempZ1 Calc *= @s CubeStrSpeed
 scoreboard players operation *TempZ1 Calc /= *1000000 Constant
 scoreboard players operation *TempZ1 Calc /= *2 Constant
+
+scoreboard players operation *TempY1 Calc = @s CubeStrSpeed

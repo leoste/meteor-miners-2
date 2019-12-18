@@ -89,9 +89,6 @@ execute if score @s CubeAngSpeed matches -5000..-1 run function meteor_miners:ob
 execute if score @s CubeAngSpeed matches 1..5000 run function meteor_miners:object/cube/update_momentum/calc_point_tiny
 
 
-scoreboard players operation *TempX1 test = *TempX1 Calc
-scoreboard players operation *TempZ1 test = *TempZ1 Calc
-
 # transform point based on current rotation
 
 # around y-axis
@@ -117,21 +114,40 @@ scoreboard players operation *Temp Calc *= *TempSin1 Calc
 scoreboard players operation *TempZ Calc -= *Temp Calc
 scoreboard players operation *TempZ Calc /= *1000 Constant
 
+# add third dimension component
+
+execute store result score *TempRotX Calc run data get entity @s Rotation[1] 1000
+scoreboard players operation *Input1 MathsIO = *TempRotX Calc
+function meteor_miners:maths/calculate/sin_and_cos
+scoreboard players operation *TempSin1 Calc = *Output1 MathsIO
+scoreboard players operation *TempCos1 Calc = *Output2 MathsIO
+
+scoreboard players operation *TempX Calc *= *TempCos1 Calc
+scoreboard players operation *TempX Calc /= *1000 Constant
+scoreboard players operation *TempZ Calc *= *TempCos1 Calc
+scoreboard players operation *TempZ Calc /= *1000 Constant
+
+scoreboard players set *TempY Calc 0
+scoreboard players operation *TempY Calc -= *TempY1 Calc
+scoreboard players operation *TempY Calc *= *TempSin1 Calc
+scoreboard players operation *TempY Calc /= *1000 Constant
+
+scoreboard players operation *TempY1 test = *TempY1 Calc
+scoreboard players operation *TempY test = *TempY Calc
 
 # add rotation and movement
 execute store result score *TempX1 Calc run data get entity @s Pos[0] 1000
+execute store result score *TempY1 Calc run data get entity @s Pos[1] 1000
 execute store result score *TempZ1 Calc run data get entity @s Pos[2] 1000
 
 scoreboard players operation *TempX1 Calc += *TempX Calc
+scoreboard players operation *TempY1 Calc += *TempY Calc
 scoreboard players operation *TempZ1 Calc += *TempZ Calc
 scoreboard players operation *TempRotY Calc += @s CubeAngSpeed
 
 execute store result entity @s Rotation[0] float 0.001 run scoreboard players get *TempRotY Calc
 execute store result entity @s Pos[0] double 0.001 run scoreboard players get *TempX1 Calc
+execute store result entity @s Pos[1] double 0.001 run scoreboard players get *TempY1 Calc
 execute store result entity @s Pos[2] double 0.001 run scoreboard players get *TempZ1 Calc
 
 execute positioned as @s rotated as @s run tp @s ~ ~ ~ ~ ~
-
-scoreboard players operation *TempX test = *TempX Calc
-scoreboard players operation *TempZ test = *TempZ Calc
-scoreboard players operation *TempRotY test = *TempRotY Calc

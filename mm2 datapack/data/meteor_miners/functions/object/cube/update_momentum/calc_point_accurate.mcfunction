@@ -18,3 +18,5 @@ scoreboard players operation *Temp2 Calc *= *Temp1 Calc
 scoreboard players operation *Temp2 Calc /= *1000 Constant
 scoreboard players operation *TempZ1 Calc = *Temp1 Calc
 scoreboard players operation *TempZ1 Calc -= *Temp2 Calc
+
+scoreboard players operation *TempY1 Calc = @s CubeStrSpeed
