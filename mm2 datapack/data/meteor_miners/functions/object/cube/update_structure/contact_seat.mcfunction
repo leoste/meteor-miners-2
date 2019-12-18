@@ -15,4 +15,6 @@ execute if score *Temp SeatInputMove matches 2..4 run scoreboard players operati
 execute if score *Temp SeatInputMove matches 6..8 run scoreboard players operation @s CubeAngForce = @s CubeEastForce
 
 # up/down force
-# coming soon
+scoreboard players set @s CubeVerForce 0
+execute if score *Temp SeatInputRotY matches ..-15000 run scoreboard players operation @s CubeVerForce -= @s CubeUpForce
+execute if score *Temp SeatInputRotY matches 15000.. run scoreboard players operation @s CubeVerForce = @s CubeDownForce

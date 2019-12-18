@@ -35,8 +35,10 @@ scoreboard objectives remove CubeCoreMaxZId
 
 scoreboard objectives remove CubeStrForce
 scoreboard objectives remove CubeAngForce
+scoreboard objectives remove CubeVerForce
 scoreboard objectives remove CubeStrSpeed
 scoreboard objectives remove CubeAngSpeed
+scoreboard objectives remove CubeVerSpeed
 scoreboard objectives remove CubeWeight
 scoreboard objectives remove CubeTotalWeight
 

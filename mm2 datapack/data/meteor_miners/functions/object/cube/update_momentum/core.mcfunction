@@ -75,6 +75,50 @@ execute if score @s CubeAngSpeed matches -50..-1 run scoreboard players set @s C
 execute if score @s CubeAngSpeed matches 1..50 run scoreboard players set @s CubeAngSpeed 0
 
 
+# vertical speed
+
+# NOTE: theoretically I should've extended the bottom block's functionality to include vertical rotation too, but i'm TOO lazy to do that +
+# + vertical rotation change wouldn't be so drastical usually, so for now I won't implement it so in-depth. the difference isn't even noticeable! (like 0.005 blocks difference in final location probably)
+
+scoreboard players set *Temp1 Calc 1000
+
+# calculate universe restriction to gaining new speed
+
+# radius in 1/1000
+scoreboard players operation *Temp2 Calc = @s CubeCoreMaxR
+scoreboard players operation *Temp2 Calc *= *1000 Constant
+scoreboard players add *Temp2 Calc 500
+
+# times angular speed in degrees/tick
+scoreboard players operation *Temp2 Calc *= @s CubeVerSpeed
+
+scoreboard players operation *Temp2 Calc /= *360/2PI Constant
+
+execute if score @s CubeVerSpeed matches 0.. run scoreboard players operation *Temp1 Calc -= *Temp2 Calc
+execute unless score @s CubeVerSpeed matches 0.. run scoreboard players operation *Temp1 Calc += *Temp2 Calc
+
+# calculate restriction with the force that should be added
+scoreboard players operation *Temp1 Calc *= @s CubeVerForce
+
+# combine with universe drag
+scoreboard players operation *Temp3 Calc = *universeDrag Constant
+scoreboard players operation *Temp3 Calc *= *Temp2 Calc
+scoreboard players operation *Temp1 Calc -= *Temp3 Calc
+
+# very basic calculation to take inertia into account, sort of, basically more weight = less speed gain
+execute if score @s CubeTotalWeight matches 1.. run scoreboard players operation *Temp1 Calc /= @s CubeTotalWeight
+
+# add speed gain and universe drag to current speed
+scoreboard players operation *Temp1 Calc *= *1000 Constant
+scoreboard players operation *Temp1 Calc /= *2PI/360m Constant
+
+scoreboard players operation @s CubeVerSpeed += *Temp1 Calc
+
+# very hacky solution to the problem but hey it works
+execute if score @s CubeVerSpeed matches -50..-1 run scoreboard players set @s CubeVerSpeed 0
+execute if score @s CubeVerSpeed matches 1..50 run scoreboard players set @s CubeVerSpeed 0
+
+
 # calculate next point where to go
 # if there is no rotation then skip calculating radiuses etc because otherwise we would get a divide by zero
 execute if score @s CubeAngSpeed matches 0 run function meteor_miners:object/cube/update_momentum/calc_point_zero
@@ -88,6 +132,24 @@ execute if score @s CubeAngSpeed matches 5001..30000 run function meteor_miners:
 execute if score @s CubeAngSpeed matches -5000..-1 run function meteor_miners:object/cube/update_momentum/calc_point_tiny
 execute if score @s CubeAngSpeed matches 1..5000 run function meteor_miners:object/cube/update_momentum/calc_point_tiny
 
+
+# transform rotation based on verspeed
+execute store result score *TempRotX1 Calc run data get entity @s Rotation[1] 1000
+
+# additional restriction which comes from being too close to 0 or 180
+scoreboard players operation *Temp3 Calc = *TempRotX1 Calc
+scoreboard players operation *Temp3 Calc /= *90 Constant
+scoreboard players operation hihi3 test = *Temp3 Calc
+scoreboard players set *Temp4 Calc 1000
+execute if score @s CubeVerForce matches 0.. run scoreboard players operation *Temp4 Calc -= *Temp3 Calc
+execute unless score @s CubeVerForce matches 0.. run scoreboard players operation *Temp4 Calc += *Temp3 Calc
+scoreboard players operation hihi2 test = *Temp2 Calc
+scoreboard players operation hihi1 test = @s CubeVerSpeed
+
+scoreboard players operation *TempRotX1 Calc += @s CubeVerSpeed
+#scoreboard players operation haha test = *TempRotX1 Calc
+#scoreboard players operation hehe test = @s CubeVerSpeed
+execute store result entity @s Rotation[1] float 0.001 run scoreboard players get *TempRotX1 Calc
 
 # transform point based on current rotation
 
