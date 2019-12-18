@@ -6,3 +6,6 @@ execute if score *Temp FindCubeSide matches 3 run function meteor_miners:player/
 execute if score *Temp FindCubeSide matches 4 run function meteor_miners:player/tools/grab/place/north
 execute if score *Temp FindCubeSide matches 5 run function meteor_miners:player/tools/grab/place/south
 function meteor_miners:player/tools/grab/resetstate
+
+# player feedback
+function meteor_miners:text/actionbar/tools/block/connect

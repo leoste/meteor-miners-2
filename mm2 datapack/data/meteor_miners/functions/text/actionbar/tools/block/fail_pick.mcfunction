@@ -1,0 +1,1 @@
+title @s actionbar {"color":"red","text":"Can't pick up this block!"}
