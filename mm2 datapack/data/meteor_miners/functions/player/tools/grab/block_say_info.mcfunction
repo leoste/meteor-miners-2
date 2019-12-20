@@ -1,0 +1,2 @@
+execute if score @s BlockId = *Temp BlockId run scoreboard players operation *Temp BlockStyle = @s BlockStyle
+execute if score @s BlockId = *Temp ToolBlockId run scoreboard players operation *Temp BlockPurpose = @s BlockPurpose
