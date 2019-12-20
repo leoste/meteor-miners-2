@@ -146,7 +146,9 @@ execute unless score @s CubeVerForce matches 0.. run scoreboard players operatio
 scoreboard players operation hihi2 test = *Temp2 Calc
 scoreboard players operation hihi1 test = @s CubeVerSpeed
 
-scoreboard players operation *TempRotX1 Calc += @s CubeVerSpeed
+# this is a compromise between realism and making my life simpler - i am dropping the speed up/speed down cause i then would also have to transform
+# final speed based on rotation (to not over-rotate) and that would make calculations harder. so instead i just say that acceleration = velocity
+scoreboard players operation *TempRotX1 Calc = @s CubeVerSpeed
 #scoreboard players operation haha test = *TempRotX1 Calc
 #scoreboard players operation hehe test = @s CubeVerSpeed
 execute store result entity @s Rotation[1] float 0.001 run scoreboard players get *TempRotX1 Calc
