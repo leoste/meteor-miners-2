@@ -139,12 +139,12 @@ execute store result score *TempRotX1 Calc run data get entity @s Rotation[1] 10
 # additional restriction which comes from being too close to 0 or 180
 scoreboard players operation *Temp3 Calc = *TempRotX1 Calc
 scoreboard players operation *Temp3 Calc /= *90 Constant
-scoreboard players operation hihi3 test = *Temp3 Calc
+#scoreboard players operation hihi3 test = *Temp3 Calc
 scoreboard players set *Temp4 Calc 1000
 execute if score @s CubeVerForce matches 0.. run scoreboard players operation *Temp4 Calc -= *Temp3 Calc
 execute unless score @s CubeVerForce matches 0.. run scoreboard players operation *Temp4 Calc += *Temp3 Calc
-scoreboard players operation hihi2 test = *Temp2 Calc
-scoreboard players operation hihi1 test = @s CubeVerSpeed
+#scoreboard players operation hihi2 test = *Temp2 Calc
+#scoreboard players operation hihi1 test = @s CubeVerSpeed
 
 # this is a compromise between realism and making my life simpler - i am dropping the speed up/speed down cause i then would also have to transform
 # final speed based on rotation (to not over-rotate) and that would make calculations harder. so instead i just say that acceleration = velocity
@@ -196,8 +196,8 @@ scoreboard players operation *TempY Calc -= *TempY1 Calc
 scoreboard players operation *TempY Calc *= *TempSin1 Calc
 scoreboard players operation *TempY Calc /= *1000 Constant
 
-scoreboard players operation *TempY1 test = *TempY1 Calc
-scoreboard players operation *TempY test = *TempY Calc
+#scoreboard players operation *TempY1 test = *TempY1 Calc
+#scoreboard players operation *TempY test = *TempY Calc
 
 # add rotation and movement
 execute store result score *TempX1 Calc run data get entity @s Pos[0] 1000
