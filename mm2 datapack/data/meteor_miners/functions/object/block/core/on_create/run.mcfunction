@@ -8,7 +8,12 @@ scoreboard players operation *Temp1 CubeId = *Counter CubeId
 scoreboard players operation *Temp2 CubeId = *Counter CubeId
 scoreboard players add *Temp2 CubeId 1
 
-function meteor_miners:object/block/core_on_create_before
+# because of particular things override core_on_create_before lol
+#function meteor_miners:object/block/core_on_create_before
+scoreboard players set @s BlockData 0
+scoreboard players operation @s BlockStyle = *Temp BlockStyle
+scoreboard players operation *Temp BlockType = @s BlockType
+scoreboard players operation *Temp BlockPurpose = @s BlockPurpose
 
 scoreboard players operation @s CubeId = *Temp2 CubeId
 
