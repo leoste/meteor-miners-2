@@ -1,0 +1,14 @@
+{
+  "parent": "mm2/block/rocket_small/front",
+  "textures": {
+    "0": "mm2/blocks/blue_metal_1x2_rocket_ring_side",
+		"1": "mm2/blocks/blue_metal_1x2_rocket_ring_top",
+		"2": "mm2/blocks/blue_metal_1x2_rocket_body_cap",
+		"3": "mm2/blocks/blue_metal_1x2_rocket_body_side",
+		"4": "mm2/blocks/blue_metal_1x2_rocket_ring_front",
+		"5": "mm2/blocks/blue_metal_1x2_rocket_body_ring",
+		"6": "mm2/blocks/blue_metal_1x2_rocket_body_back",
+		"7": "mm2/blocks/blue_metal_1x2_rocket_body_inside",
+		"particle": "mm2/blocks/blue_metal_1x2_rocket_ring_side"
+  }
+}

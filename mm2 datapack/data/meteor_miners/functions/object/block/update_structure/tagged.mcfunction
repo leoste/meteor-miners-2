@@ -7,6 +7,7 @@ execute if entity @s[scores={BlockType=6}] run function meteor_miners:object/blo
 execute if entity @s[scores={BlockType=8}] run function meteor_miners:object/block/core/on_update_structure/run
 execute if entity @s[scores={BlockType=9}] run function meteor_miners:object/block/cabin/on_update_structure/run
 execute if entity @s[scores={BlockType=10}] run function meteor_miners:object/block/emp/on_update_structure/run
+execute if entity @s[scores={BlockType=11}] run function meteor_miners:object/block/rocket_small/on_update_structure/run
 
 data modify entity @s Pose.Head set value [0.1f,0.0f,0.0f]
 execute as @s store result entity @s Pose.Head[0] float 1 run data get entity @s Rotation[1] 1
