@@ -195,6 +195,7 @@ namespace TextureRenderer
             GenerateCorner();
             GenerateCore();
             GenerateCabin();
+            GenerateRocket();
 
             if (!button3.Enabled) button3.Enabled = true;
         }

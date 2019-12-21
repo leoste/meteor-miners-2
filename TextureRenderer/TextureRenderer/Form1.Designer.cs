@@ -46,15 +46,26 @@
             this._1x1 = new TextureRenderer.ImageDisplay();
             this._2x1 = new TextureRenderer.ImageDisplay();
             this._2x2 = new TextureRenderer.ImageDisplay();
+            this.groupBox5 = new System.Windows.Forms.GroupBox();
+            this._1x1_corner_right_hypothenus = new TextureRenderer.ImageDisplay();
+            this._1x1_corner_left_hypothenus = new TextureRenderer.ImageDisplay();
+            this._1x1_corner_top = new TextureRenderer.ImageDisplay();
             this.groupBox3 = new System.Windows.Forms.GroupBox();
             this._1x1_slope_hypothenus = new TextureRenderer.ImageDisplay();
             this._1x1_slope_top = new TextureRenderer.ImageDisplay();
             this._1x1_slope_front = new TextureRenderer.ImageDisplay();
             this._1x1_slope_side = new TextureRenderer.ImageDisplay();
-            this.groupBox5 = new System.Windows.Forms.GroupBox();
-            this._1x1_corner_right_hypothenus = new TextureRenderer.ImageDisplay();
-            this._1x1_corner_left_hypothenus = new TextureRenderer.ImageDisplay();
-            this._1x1_corner_top = new TextureRenderer.ImageDisplay();
+            this.groupBox10 = new System.Windows.Forms.GroupBox();
+            this.groupBox11 = new System.Windows.Forms.GroupBox();
+            this._1x2_rocket_ring_front = new TextureRenderer.ImageDisplay();
+            this._1x2_rocket_ring_side = new TextureRenderer.ImageDisplay();
+            this._1x2_rocket_ring_top = new TextureRenderer.ImageDisplay();
+            this.groupBox12 = new System.Windows.Forms.GroupBox();
+            this._1x2_rocket_body_inside = new TextureRenderer.ImageDisplay();
+            this._1x2_rocket_body_cap = new TextureRenderer.ImageDisplay();
+            this._1x2_rocket_body_ring = new TextureRenderer.ImageDisplay();
+            this._1x2_rocket_body_back = new TextureRenderer.ImageDisplay();
+            this._1x2_rocket_body_side = new TextureRenderer.ImageDisplay();
             this.groupBox6 = new System.Windows.Forms.GroupBox();
             this._1x2_core_container_inside = new TextureRenderer.ImageDisplay();
             this._1x2_core_container_outside = new TextureRenderer.ImageDisplay();
@@ -75,11 +86,15 @@
             this.textureGroupBox = new System.Windows.Forms.GroupBox();
             this.flowLayoutPanel3 = new System.Windows.Forms.FlowLayoutPanel();
             this.betterPicturebox1 = new TextureRenderer.BetterPicturebox();
+            this._1x2_rocket_ring_back = new TextureRenderer.ImageDisplay();
             this.groupBox1.SuspendLayout();
             this.groupBox2.SuspendLayout();
             this.flowLayoutPanel2.SuspendLayout();
-            this.groupBox3.SuspendLayout();
             this.groupBox5.SuspendLayout();
+            this.groupBox3.SuspendLayout();
+            this.groupBox10.SuspendLayout();
+            this.groupBox11.SuspendLayout();
+            this.groupBox12.SuspendLayout();
             this.groupBox6.SuspendLayout();
             this.groupBox7.SuspendLayout();
             this.groupBox9.SuspendLayout();
@@ -226,7 +241,7 @@
             this.groupBox2.Controls.Add(this.flowLayoutPanel2);
             this.groupBox2.Location = new System.Drawing.Point(3, 3);
             this.groupBox2.Name = "groupBox2";
-            this.groupBox2.Size = new System.Drawing.Size(333, 578);
+            this.groupBox2.Size = new System.Drawing.Size(371, 578);
             this.groupBox2.TabIndex = 3;
             this.groupBox2.TabStop = false;
             this.groupBox2.Text = "metal";
@@ -240,14 +255,15 @@
             this.flowLayoutPanel2.Controls.Add(this._1x1);
             this.flowLayoutPanel2.Controls.Add(this._2x1);
             this.flowLayoutPanel2.Controls.Add(this._2x2);
-            this.flowLayoutPanel2.Controls.Add(this.groupBox3);
             this.flowLayoutPanel2.Controls.Add(this.groupBox5);
+            this.flowLayoutPanel2.Controls.Add(this.groupBox3);
+            this.flowLayoutPanel2.Controls.Add(this.groupBox10);
             this.flowLayoutPanel2.Controls.Add(this.groupBox6);
             this.flowLayoutPanel2.Controls.Add(this.groupBox7);
             this.flowLayoutPanel2.Location = new System.Drawing.Point(4, 19);
             this.flowLayoutPanel2.Margin = new System.Windows.Forms.Padding(1);
             this.flowLayoutPanel2.Name = "flowLayoutPanel2";
-            this.flowLayoutPanel2.Size = new System.Drawing.Size(325, 555);
+            this.flowLayoutPanel2.Size = new System.Drawing.Size(363, 555);
             this.flowLayoutPanel2.TabIndex = 10;
             // 
             // _1x1
@@ -283,15 +299,60 @@
             this._2x2.Size = new System.Drawing.Size(54, 67);
             this._2x2.TabIndex = 9;
             // 
+            // groupBox5
+            // 
+            this.groupBox5.Controls.Add(this._1x1_corner_right_hypothenus);
+            this.groupBox5.Controls.Add(this._1x1_corner_left_hypothenus);
+            this.groupBox5.Controls.Add(this._1x1_corner_top);
+            this.groupBox5.Location = new System.Drawing.Point(3, 76);
+            this.groupBox5.Name = "groupBox5";
+            this.groupBox5.Size = new System.Drawing.Size(336, 93);
+            this.groupBox5.TabIndex = 9;
+            this.groupBox5.TabStop = false;
+            this.groupBox5.Text = "1x1 corner";
+            // 
+            // _1x1_corner_right_hypothenus
+            // 
+            this._1x1_corner_right_hypothenus.BackColor = System.Drawing.SystemColors.Control;
+            this._1x1_corner_right_hypothenus.Color = System.Drawing.SystemColors.Control;
+            this._1x1_corner_right_hypothenus.Image = null;
+            this._1x1_corner_right_hypothenus.LabelText = "right hypothenus";
+            this._1x1_corner_right_hypothenus.Location = new System.Drawing.Point(126, 19);
+            this._1x1_corner_right_hypothenus.Name = "_1x1_corner_right_hypothenus";
+            this._1x1_corner_right_hypothenus.Size = new System.Drawing.Size(54, 67);
+            this._1x1_corner_right_hypothenus.TabIndex = 9;
+            // 
+            // _1x1_corner_left_hypothenus
+            // 
+            this._1x1_corner_left_hypothenus.BackColor = System.Drawing.SystemColors.Control;
+            this._1x1_corner_left_hypothenus.Color = System.Drawing.SystemColors.Control;
+            this._1x1_corner_left_hypothenus.Image = null;
+            this._1x1_corner_left_hypothenus.LabelText = "left hypothenus";
+            this._1x1_corner_left_hypothenus.Location = new System.Drawing.Point(66, 19);
+            this._1x1_corner_left_hypothenus.Name = "_1x1_corner_left_hypothenus";
+            this._1x1_corner_left_hypothenus.Size = new System.Drawing.Size(54, 67);
+            this._1x1_corner_left_hypothenus.TabIndex = 6;
+            // 
+            // _1x1_corner_top
+            // 
+            this._1x1_corner_top.BackColor = System.Drawing.SystemColors.Control;
+            this._1x1_corner_top.Color = System.Drawing.SystemColors.Control;
+            this._1x1_corner_top.Image = null;
+            this._1x1_corner_top.LabelText = "top";
+            this._1x1_corner_top.Location = new System.Drawing.Point(6, 20);
+            this._1x1_corner_top.Name = "_1x1_corner_top";
+            this._1x1_corner_top.Size = new System.Drawing.Size(54, 67);
+            this._1x1_corner_top.TabIndex = 5;
+            // 
             // groupBox3
             // 
             this.groupBox3.Controls.Add(this._1x1_slope_hypothenus);
             this.groupBox3.Controls.Add(this._1x1_slope_top);
             this.groupBox3.Controls.Add(this._1x1_slope_front);
             this.groupBox3.Controls.Add(this._1x1_slope_side);
-            this.groupBox3.Location = new System.Drawing.Point(3, 76);
+            this.groupBox3.Location = new System.Drawing.Point(3, 175);
             this.groupBox3.Name = "groupBox3";
-            this.groupBox3.Size = new System.Drawing.Size(299, 93);
+            this.groupBox3.Size = new System.Drawing.Size(336, 93);
             this.groupBox3.TabIndex = 7;
             this.groupBox3.TabStop = false;
             this.groupBox3.Text = "1x1 slope";
@@ -340,58 +401,139 @@
             this._1x1_slope_side.Size = new System.Drawing.Size(54, 67);
             this._1x1_slope_side.TabIndex = 5;
             // 
-            // groupBox5
+            // groupBox10
             // 
-            this.groupBox5.Controls.Add(this._1x1_corner_right_hypothenus);
-            this.groupBox5.Controls.Add(this._1x1_corner_left_hypothenus);
-            this.groupBox5.Controls.Add(this._1x1_corner_top);
-            this.groupBox5.Location = new System.Drawing.Point(3, 175);
-            this.groupBox5.Name = "groupBox5";
-            this.groupBox5.Size = new System.Drawing.Size(299, 93);
-            this.groupBox5.TabIndex = 9;
-            this.groupBox5.TabStop = false;
-            this.groupBox5.Text = "1x1 corner";
+            this.groupBox10.Controls.Add(this.groupBox11);
+            this.groupBox10.Controls.Add(this.groupBox12);
+            this.groupBox10.Location = new System.Drawing.Point(3, 274);
+            this.groupBox10.Name = "groupBox10";
+            this.groupBox10.Size = new System.Drawing.Size(336, 215);
+            this.groupBox10.TabIndex = 13;
+            this.groupBox10.TabStop = false;
+            this.groupBox10.Text = "1x2 rocket";
             // 
-            // _1x1_corner_right_hypothenus
+            // groupBox11
             // 
-            this._1x1_corner_right_hypothenus.BackColor = System.Drawing.SystemColors.Control;
-            this._1x1_corner_right_hypothenus.Color = System.Drawing.SystemColors.Control;
-            this._1x1_corner_right_hypothenus.Image = null;
-            this._1x1_corner_right_hypothenus.LabelText = "right hypothenus";
-            this._1x1_corner_right_hypothenus.Location = new System.Drawing.Point(126, 19);
-            this._1x1_corner_right_hypothenus.Name = "_1x1_corner_right_hypothenus";
-            this._1x1_corner_right_hypothenus.Size = new System.Drawing.Size(54, 67);
-            this._1x1_corner_right_hypothenus.TabIndex = 9;
+            this.groupBox11.Controls.Add(this._1x2_rocket_ring_back);
+            this.groupBox11.Controls.Add(this._1x2_rocket_ring_front);
+            this.groupBox11.Controls.Add(this._1x2_rocket_ring_side);
+            this.groupBox11.Controls.Add(this._1x2_rocket_ring_top);
+            this.groupBox11.Location = new System.Drawing.Point(6, 117);
+            this.groupBox11.Name = "groupBox11";
+            this.groupBox11.Size = new System.Drawing.Size(324, 92);
+            this.groupBox11.TabIndex = 12;
+            this.groupBox11.TabStop = false;
+            this.groupBox11.Text = "ring";
             // 
-            // _1x1_corner_left_hypothenus
+            // _1x2_rocket_ring_front
             // 
-            this._1x1_corner_left_hypothenus.BackColor = System.Drawing.SystemColors.Control;
-            this._1x1_corner_left_hypothenus.Color = System.Drawing.SystemColors.Control;
-            this._1x1_corner_left_hypothenus.Image = null;
-            this._1x1_corner_left_hypothenus.LabelText = "left hypothenus";
-            this._1x1_corner_left_hypothenus.Location = new System.Drawing.Point(66, 19);
-            this._1x1_corner_left_hypothenus.Name = "_1x1_corner_left_hypothenus";
-            this._1x1_corner_left_hypothenus.Size = new System.Drawing.Size(54, 67);
-            this._1x1_corner_left_hypothenus.TabIndex = 6;
+            this._1x2_rocket_ring_front.BackColor = System.Drawing.SystemColors.Control;
+            this._1x2_rocket_ring_front.Color = System.Drawing.SystemColors.Control;
+            this._1x2_rocket_ring_front.Image = null;
+            this._1x2_rocket_ring_front.LabelText = "front";
+            this._1x2_rocket_ring_front.Location = new System.Drawing.Point(126, 19);
+            this._1x2_rocket_ring_front.Name = "_1x2_rocket_ring_front";
+            this._1x2_rocket_ring_front.Size = new System.Drawing.Size(54, 67);
+            this._1x2_rocket_ring_front.TabIndex = 12;
             // 
-            // _1x1_corner_top
+            // _1x2_rocket_ring_side
             // 
-            this._1x1_corner_top.BackColor = System.Drawing.SystemColors.Control;
-            this._1x1_corner_top.Color = System.Drawing.SystemColors.Control;
-            this._1x1_corner_top.Image = null;
-            this._1x1_corner_top.LabelText = "top";
-            this._1x1_corner_top.Location = new System.Drawing.Point(6, 20);
-            this._1x1_corner_top.Name = "_1x1_corner_top";
-            this._1x1_corner_top.Size = new System.Drawing.Size(54, 67);
-            this._1x1_corner_top.TabIndex = 5;
+            this._1x2_rocket_ring_side.BackColor = System.Drawing.SystemColors.Control;
+            this._1x2_rocket_ring_side.Color = System.Drawing.SystemColors.Control;
+            this._1x2_rocket_ring_side.Image = null;
+            this._1x2_rocket_ring_side.LabelText = "side";
+            this._1x2_rocket_ring_side.Location = new System.Drawing.Point(66, 19);
+            this._1x2_rocket_ring_side.Name = "_1x2_rocket_ring_side";
+            this._1x2_rocket_ring_side.Size = new System.Drawing.Size(54, 67);
+            this._1x2_rocket_ring_side.TabIndex = 11;
+            // 
+            // _1x2_rocket_ring_top
+            // 
+            this._1x2_rocket_ring_top.BackColor = System.Drawing.SystemColors.Control;
+            this._1x2_rocket_ring_top.Color = System.Drawing.SystemColors.Control;
+            this._1x2_rocket_ring_top.Image = null;
+            this._1x2_rocket_ring_top.LabelText = "top";
+            this._1x2_rocket_ring_top.Location = new System.Drawing.Point(6, 19);
+            this._1x2_rocket_ring_top.Name = "_1x2_rocket_ring_top";
+            this._1x2_rocket_ring_top.Size = new System.Drawing.Size(54, 67);
+            this._1x2_rocket_ring_top.TabIndex = 10;
+            // 
+            // groupBox12
+            // 
+            this.groupBox12.Controls.Add(this._1x2_rocket_body_inside);
+            this.groupBox12.Controls.Add(this._1x2_rocket_body_cap);
+            this.groupBox12.Controls.Add(this._1x2_rocket_body_ring);
+            this.groupBox12.Controls.Add(this._1x2_rocket_body_back);
+            this.groupBox12.Controls.Add(this._1x2_rocket_body_side);
+            this.groupBox12.Location = new System.Drawing.Point(6, 19);
+            this.groupBox12.Name = "groupBox12";
+            this.groupBox12.Size = new System.Drawing.Size(324, 92);
+            this.groupBox12.TabIndex = 11;
+            this.groupBox12.TabStop = false;
+            this.groupBox12.Text = "body";
+            // 
+            // _1x2_rocket_body_inside
+            // 
+            this._1x2_rocket_body_inside.BackColor = System.Drawing.SystemColors.Control;
+            this._1x2_rocket_body_inside.Color = System.Drawing.SystemColors.Control;
+            this._1x2_rocket_body_inside.Image = null;
+            this._1x2_rocket_body_inside.LabelText = "inside";
+            this._1x2_rocket_body_inside.Location = new System.Drawing.Point(246, 19);
+            this._1x2_rocket_body_inside.Name = "_1x2_rocket_body_inside";
+            this._1x2_rocket_body_inside.Size = new System.Drawing.Size(54, 67);
+            this._1x2_rocket_body_inside.TabIndex = 11;
+            // 
+            // _1x2_rocket_body_cap
+            // 
+            this._1x2_rocket_body_cap.BackColor = System.Drawing.SystemColors.Control;
+            this._1x2_rocket_body_cap.Color = System.Drawing.SystemColors.Control;
+            this._1x2_rocket_body_cap.Image = null;
+            this._1x2_rocket_body_cap.LabelText = "cap";
+            this._1x2_rocket_body_cap.Location = new System.Drawing.Point(186, 19);
+            this._1x2_rocket_body_cap.Name = "_1x2_rocket_body_cap";
+            this._1x2_rocket_body_cap.Size = new System.Drawing.Size(54, 67);
+            this._1x2_rocket_body_cap.TabIndex = 10;
+            // 
+            // _1x2_rocket_body_ring
+            // 
+            this._1x2_rocket_body_ring.BackColor = System.Drawing.SystemColors.Control;
+            this._1x2_rocket_body_ring.Color = System.Drawing.SystemColors.Control;
+            this._1x2_rocket_body_ring.Image = null;
+            this._1x2_rocket_body_ring.LabelText = "ring";
+            this._1x2_rocket_body_ring.Location = new System.Drawing.Point(126, 19);
+            this._1x2_rocket_body_ring.Name = "_1x2_rocket_body_ring";
+            this._1x2_rocket_body_ring.Size = new System.Drawing.Size(54, 67);
+            this._1x2_rocket_body_ring.TabIndex = 9;
+            // 
+            // _1x2_rocket_body_back
+            // 
+            this._1x2_rocket_body_back.BackColor = System.Drawing.SystemColors.Control;
+            this._1x2_rocket_body_back.Color = System.Drawing.SystemColors.Control;
+            this._1x2_rocket_body_back.Image = null;
+            this._1x2_rocket_body_back.LabelText = "back";
+            this._1x2_rocket_body_back.Location = new System.Drawing.Point(66, 19);
+            this._1x2_rocket_body_back.Name = "_1x2_rocket_body_back";
+            this._1x2_rocket_body_back.Size = new System.Drawing.Size(54, 67);
+            this._1x2_rocket_body_back.TabIndex = 8;
+            // 
+            // _1x2_rocket_body_side
+            // 
+            this._1x2_rocket_body_side.BackColor = System.Drawing.SystemColors.Control;
+            this._1x2_rocket_body_side.Color = System.Drawing.SystemColors.Control;
+            this._1x2_rocket_body_side.Image = null;
+            this._1x2_rocket_body_side.LabelText = "side";
+            this._1x2_rocket_body_side.Location = new System.Drawing.Point(6, 19);
+            this._1x2_rocket_body_side.Name = "_1x2_rocket_body_side";
+            this._1x2_rocket_body_side.Size = new System.Drawing.Size(54, 67);
+            this._1x2_rocket_body_side.TabIndex = 7;
             // 
             // groupBox6
             // 
             this.groupBox6.Controls.Add(this._1x2_core_container_inside);
             this.groupBox6.Controls.Add(this._1x2_core_container_outside);
-            this.groupBox6.Location = new System.Drawing.Point(3, 274);
+            this.groupBox6.Location = new System.Drawing.Point(3, 495);
             this.groupBox6.Name = "groupBox6";
-            this.groupBox6.Size = new System.Drawing.Size(299, 93);
+            this.groupBox6.Size = new System.Drawing.Size(336, 93);
             this.groupBox6.TabIndex = 9;
             this.groupBox6.TabStop = false;
             this.groupBox6.Text = "1x2 core";
@@ -422,9 +564,9 @@
             // 
             this.groupBox7.Controls.Add(this.groupBox9);
             this.groupBox7.Controls.Add(this.groupBox8);
-            this.groupBox7.Location = new System.Drawing.Point(3, 373);
+            this.groupBox7.Location = new System.Drawing.Point(3, 594);
             this.groupBox7.Name = "groupBox7";
-            this.groupBox7.Size = new System.Drawing.Size(299, 215);
+            this.groupBox7.Size = new System.Drawing.Size(336, 215);
             this.groupBox7.TabIndex = 10;
             this.groupBox7.TabStop = false;
             this.groupBox7.Text = "2x2 cabin";
@@ -435,7 +577,7 @@
             this.groupBox9.Controls.Add(this._2x2_cabin_interior_bottom);
             this.groupBox9.Location = new System.Drawing.Point(6, 117);
             this.groupBox9.Name = "groupBox9";
-            this.groupBox9.Size = new System.Drawing.Size(287, 92);
+            this.groupBox9.Size = new System.Drawing.Size(324, 92);
             this.groupBox9.TabIndex = 12;
             this.groupBox9.TabStop = false;
             this.groupBox9.Text = "interior";
@@ -469,7 +611,7 @@
             this.groupBox8.Controls.Add(this._2x2_cabin_exterior_bottom);
             this.groupBox8.Location = new System.Drawing.Point(6, 19);
             this.groupBox8.Name = "groupBox8";
-            this.groupBox8.Size = new System.Drawing.Size(287, 92);
+            this.groupBox8.Size = new System.Drawing.Size(324, 92);
             this.groupBox8.TabIndex = 11;
             this.groupBox8.TabStop = false;
             this.groupBox8.Text = "exterior";
@@ -570,7 +712,7 @@
             this.textureGroupBox.Controls.Add(this.flowLayoutPanel3);
             this.textureGroupBox.Location = new System.Drawing.Point(388, 70);
             this.textureGroupBox.Name = "textureGroupBox";
-            this.textureGroupBox.Size = new System.Drawing.Size(350, 604);
+            this.textureGroupBox.Size = new System.Drawing.Size(384, 604);
             this.textureGroupBox.TabIndex = 10;
             this.textureGroupBox.TabStop = false;
             this.textureGroupBox.Text = "Textures";
@@ -585,23 +727,34 @@
             this.flowLayoutPanel3.Location = new System.Drawing.Point(4, 17);
             this.flowLayoutPanel3.Margin = new System.Windows.Forms.Padding(1);
             this.flowLayoutPanel3.Name = "flowLayoutPanel3";
-            this.flowLayoutPanel3.Size = new System.Drawing.Size(342, 583);
+            this.flowLayoutPanel3.Size = new System.Drawing.Size(376, 583);
             this.flowLayoutPanel3.TabIndex = 0;
             // 
             // betterPicturebox1
             // 
             this.betterPicturebox1.BackColor = System.Drawing.SystemColors.ControlLight;
             this.betterPicturebox1.Image = null;
-            this.betterPicturebox1.Location = new System.Drawing.Point(744, 70);
+            this.betterPicturebox1.Location = new System.Drawing.Point(778, 70);
             this.betterPicturebox1.Name = "betterPicturebox1";
             this.betterPicturebox1.Size = new System.Drawing.Size(512, 512);
             this.betterPicturebox1.TabIndex = 4;
+            // 
+            // _1x2_rocket_ring_back
+            // 
+            this._1x2_rocket_ring_back.BackColor = System.Drawing.SystemColors.Control;
+            this._1x2_rocket_ring_back.Color = System.Drawing.SystemColors.Control;
+            this._1x2_rocket_ring_back.Image = null;
+            this._1x2_rocket_ring_back.LabelText = "back";
+            this._1x2_rocket_ring_back.Location = new System.Drawing.Point(186, 19);
+            this._1x2_rocket_ring_back.Name = "_1x2_rocket_ring_back";
+            this._1x2_rocket_ring_back.Size = new System.Drawing.Size(54, 67);
+            this._1x2_rocket_ring_back.TabIndex = 13;
             // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(1268, 686);
+            this.ClientSize = new System.Drawing.Size(1302, 686);
             this.Controls.Add(this.textureGroupBox);
             this.Controls.Add(this.button4);
             this.Controls.Add(this.button3);
@@ -616,8 +769,11 @@
             this.groupBox1.ResumeLayout(false);
             this.groupBox2.ResumeLayout(false);
             this.flowLayoutPanel2.ResumeLayout(false);
-            this.groupBox3.ResumeLayout(false);
             this.groupBox5.ResumeLayout(false);
+            this.groupBox3.ResumeLayout(false);
+            this.groupBox10.ResumeLayout(false);
+            this.groupBox11.ResumeLayout(false);
+            this.groupBox12.ResumeLayout(false);
             this.groupBox6.ResumeLayout(false);
             this.groupBox7.ResumeLayout(false);
             this.groupBox9.ResumeLayout(false);
@@ -680,6 +836,18 @@
         private ImageDisplay _2x2_cabin_exterior_top;
         private ImageDisplay _2x2_cabin_exterior_side;
         private ImageDisplay _2x2_cabin_exterior_bottom;
+        private System.Windows.Forms.GroupBox groupBox10;
+        private System.Windows.Forms.GroupBox groupBox11;
+        private ImageDisplay _1x2_rocket_ring_front;
+        private ImageDisplay _1x2_rocket_ring_side;
+        private ImageDisplay _1x2_rocket_ring_top;
+        private System.Windows.Forms.GroupBox groupBox12;
+        private ImageDisplay _1x2_rocket_body_inside;
+        private ImageDisplay _1x2_rocket_body_cap;
+        private ImageDisplay _1x2_rocket_body_ring;
+        private ImageDisplay _1x2_rocket_body_back;
+        private ImageDisplay _1x2_rocket_body_side;
+        private ImageDisplay _1x2_rocket_ring_back;
     }
 }
 
