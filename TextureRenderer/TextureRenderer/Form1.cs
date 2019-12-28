@@ -50,12 +50,36 @@ namespace TextureRenderer
                 radios.Add(button, new List<dynamic>() { colours[i], colours[i + 1] });
             }            
         }
+        
+        private void button1_Click(object sender, EventArgs e)
+        {
+            hull = new SolidBrush(hullColorDisplay.Color);
+            armor1 = new SolidBrush(armor1ColorDisplay.Color);
+            armor2 = new SolidBrush(armor2ColorDisplay.Color);
+            hint1 = new SolidBrush(hint1ColorDisplay.Color);
+            hint2 = new SolidBrush(hint2ColorDisplay.Color);
+            rivet1 = new SolidBrush(rivet1ColorDisplay.Color);
+            rivet2 = new SolidBrush(rivet2ColorDisplay.Color);
+            rivet3 = new SolidBrush(rivet3ColorDisplay.Color);
+            radioYellow = new SolidBrush(nuclearYellowColorDisplay.Color);
+            radioBlack = new SolidBrush(nuclearBlackColorDisplay.Color);
+            scale = Convert.ToInt32(textBox1.Text) / 16;
+
+            GenerateBasic();
+            GenerateSlope();
+            GenerateCorner();
+            GenerateCore();
+            GenerateCabin();
+            GenerateRockets();
+
+            if (!button3.Enabled) button3.Enabled = true;
+        }
 
         void GeneratePictures()
         {
             GroupBox metal = new GroupBox()
             {
-                Size = new Size(371, 578),
+                Size = new Size(826, 578),
                 Text = "metal"
             };
             FlowLayoutPanel panel2 = new FlowLayoutPanel()
@@ -67,9 +91,11 @@ namespace TextureRenderer
             };
             metal.Controls.Add(panel2);
 
-            panel2.Controls.Add(new ImageDisplay() { LabelText = "1x1", Name = "_1x1", Left = 6, Top = 19 });
-            panel2.Controls.Add(new ImageDisplay() { LabelText = "2x1", Name = "_2x1", Left = 66, Top = 19 });
-            panel2.Controls.Add(new ImageDisplay() { LabelText = "2x2", Name = "_2x2", Left = 126, Top = 19 });
+            panel2.Controls.Add(new ImageDisplay() { LabelText = "1x1", Name = "_1x1" });
+            panel2.Controls.Add(new ImageDisplay() { LabelText = "2x1", Name = "_2x1" });
+            panel2.Controls.Add(new ImageDisplay() { LabelText = "2x2", Name = "_2x2" });
+
+            panel2.Controls.Add(new ImageDisplay() { LabelText = "1x1 rocket", Name = "_1x1_rocket" });
 
             GroupBox corner1x1 = new GroupBox() { AutoSize = true, Text = "1x1 corner" };
             corner1x1.Controls.Add(new ImageDisplay() { LabelText = "top", Name = "_1x1_corner_top", Left = 6, Top = 19 });
@@ -246,30 +272,6 @@ namespace TextureRenderer
         Brush radioYellow;
         Brush radioBlack;
         int scale;
-
-        private void button1_Click(object sender, EventArgs e)
-        {
-            hull = new SolidBrush(hullColorDisplay.Color);
-            armor1 = new SolidBrush(armor1ColorDisplay.Color);
-            armor2 = new SolidBrush(armor2ColorDisplay.Color);
-            hint1 = new SolidBrush(hint1ColorDisplay.Color);
-            hint2 = new SolidBrush(hint2ColorDisplay.Color);
-            rivet1 = new SolidBrush(rivet1ColorDisplay.Color);
-            rivet2 = new SolidBrush(rivet2ColorDisplay.Color);
-            rivet3 = new SolidBrush(rivet3ColorDisplay.Color);
-            radioYellow = new SolidBrush(nuclearYellowColorDisplay.Color);
-            radioBlack = new SolidBrush(nuclearBlackColorDisplay.Color);
-            scale = Convert.ToInt32(textBox1.Text) / 16;
-
-            GenerateBasic();
-            GenerateSlope();
-            GenerateCorner();
-            GenerateCore();
-            GenerateCabin();
-            GenerateRocket();
-
-            if (!button3.Enabled) button3.Enabled = true;
-        }
 
         private void button3_Click(object sender, EventArgs e)
         {

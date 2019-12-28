@@ -10,7 +10,7 @@ namespace TextureRenderer
 {
     public partial class Form1 : Form
     {
-        private void GenerateRocket()
+        private void GenerateRockets()
         {
             Bitmap bodySide = new Bitmap(32, 32);
             using (Graphics g = Graphics.FromImage(bodySide))
@@ -152,6 +152,34 @@ namespace TextureRenderer
                 g.FillRectangle(armor2, 15, 1, 1, 14);
             }
             (textureGroupBox.Controls.Find("_1x2_rocket_ring_back", true).First() as ImageDisplay).Image = ringBack;
+
+            Bitmap tinyRocket = new Bitmap(32, 32);
+            using (Graphics g = Graphics.FromImage(tinyRocket))
+            {
+                for (int i = 0; i < 2; i++)
+                {
+                    for (int k = 0; k < 2; k++)
+                    {
+                        g.FillRectangle(armor1, 5 + i * 16, k * 11, 2, 5);
+                        g.FillRectangle(armor1, 9 + i * 16, k * 11, 2, 5);
+                        g.FillRectangle(armor1, k * 11 + i * 16, 5, 5, 2);
+                        g.FillRectangle(armor1, k * 11 + i * 16, 9, 5, 2);
+                        if (i == 0)
+                        {
+                            DrawRivet(g, 1 + k * 12, 5);
+                            DrawRivet(g, 1 + k * 12, 9);
+                        }
+                        else
+                        {
+                            DrawRivet(g, 21, 1 + k * 12);
+                            DrawRivet(g, 25, 1 + k * 12);
+                        }
+                        g.FillRectangle(armor1, i * 16 + k * 14, 7, 2, 2);
+                        g.FillRectangle(armor1, 7 + i * 16, k * 14, 2, 2);
+                    }
+                }                
+            }
+            (textureGroupBox.Controls.Find("_1x1_rocket", true).First() as ImageDisplay).Image = tinyRocket;
         }
     }
 }

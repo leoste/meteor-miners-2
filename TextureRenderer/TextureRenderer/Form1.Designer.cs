@@ -49,7 +49,6 @@
             this.hint1ColorDisplay = new TextureRenderer.ColorDisplay();
             this.armor1ColorDisplay = new TextureRenderer.ColorDisplay();
             this.hullColorDisplay = new TextureRenderer.ColorDisplay();
-            this.flowLayoutPanel3 = new System.Windows.Forms.FlowLayoutPanel();
             this.groupBox1.SuspendLayout();
             this.groupBox4.SuspendLayout();
             this.SuspendLayout();
@@ -63,6 +62,7 @@
             this.groupBox1.Controls.Add(this.armor2ColorDisplay);
             this.groupBox1.Controls.Add(this.nuclearBlackColorDisplay);
             this.groupBox1.Controls.Add(this.nuclearYellowColorDisplay);
+            this.groupBox1.Controls.Add(this.groupBox4);
             this.groupBox1.Controls.Add(this.rivet3ColorDisplay);
             this.groupBox1.Controls.Add(this.rivet2ColorDisplay);
             this.groupBox1.Controls.Add(this.rivet1ColorDisplay);
@@ -71,7 +71,7 @@
             this.groupBox1.Controls.Add(this.hullColorDisplay);
             this.groupBox1.Location = new System.Drawing.Point(12, 70);
             this.groupBox1.Name = "groupBox1";
-            this.groupBox1.Size = new System.Drawing.Size(370, 347);
+            this.groupBox1.Size = new System.Drawing.Size(243, 604);
             this.groupBox1.TabIndex = 0;
             this.groupBox1.TabStop = false;
             this.groupBox1.Text = "Colorset";
@@ -80,7 +80,7 @@
             // 
             this.flowLayoutPanel1.Location = new System.Drawing.Point(6, 19);
             this.flowLayoutPanel1.Name = "flowLayoutPanel1";
-            this.flowLayoutPanel1.Size = new System.Drawing.Size(75, 259);
+            this.flowLayoutPanel1.Size = new System.Drawing.Size(75, 473);
             this.flowLayoutPanel1.TabIndex = 11;
             // 
             // button1
@@ -96,9 +96,9 @@
             // groupBox4
             // 
             this.groupBox4.Controls.Add(this.textBox1);
-            this.groupBox4.Location = new System.Drawing.Point(12, 361);
+            this.groupBox4.Location = new System.Drawing.Point(6, 498);
             this.groupBox4.Name = "groupBox4";
-            this.groupBox4.Size = new System.Drawing.Size(160, 100);
+            this.groupBox4.Size = new System.Drawing.Size(75, 100);
             this.groupBox4.TabIndex = 5;
             this.groupBox4.TabStop = false;
             this.groupBox4.Text = "Resolution";
@@ -123,7 +123,7 @@
             // 
             // textBox2
             // 
-            this.textBox2.Location = new System.Drawing.Point(427, 43);
+            this.textBox2.Location = new System.Drawing.Point(261, 44);
             this.textBox2.Name = "textBox2";
             this.textBox2.ReadOnly = true;
             this.textBox2.Size = new System.Drawing.Size(311, 20);
@@ -153,9 +153,9 @@
             // 
             // textureGroupBox
             // 
-            this.textureGroupBox.Location = new System.Drawing.Point(388, 70);
+            this.textureGroupBox.Location = new System.Drawing.Point(261, 70);
             this.textureGroupBox.Name = "textureGroupBox";
-            this.textureGroupBox.Size = new System.Drawing.Size(384, 604);
+            this.textureGroupBox.Size = new System.Drawing.Size(842, 604);
             this.textureGroupBox.TabIndex = 10;
             this.textureGroupBox.TabStop = false;
             this.textureGroupBox.Text = "Textures";
@@ -164,7 +164,7 @@
             // 
             this.betterPicturebox1.BackColor = System.Drawing.SystemColors.ControlLight;
             this.betterPicturebox1.Image = null;
-            this.betterPicturebox1.Location = new System.Drawing.Point(778, 70);
+            this.betterPicturebox1.Location = new System.Drawing.Point(1109, 70);
             this.betterPicturebox1.Name = "betterPicturebox1";
             this.betterPicturebox1.Size = new System.Drawing.Size(512, 512);
             this.betterPicturebox1.TabIndex = 4;
@@ -191,7 +191,7 @@
             // 
             this.nuclearBlackColorDisplay.Color = System.Drawing.Color.White;
             this.nuclearBlackColorDisplay.LabelText = "N. Bla";
-            this.nuclearBlackColorDisplay.Location = new System.Drawing.Point(238, 111);
+            this.nuclearBlackColorDisplay.Location = new System.Drawing.Point(87, 475);
             this.nuclearBlackColorDisplay.Name = "nuclearBlackColorDisplay";
             this.nuclearBlackColorDisplay.Size = new System.Drawing.Size(139, 17);
             this.nuclearBlackColorDisplay.TabIndex = 9;
@@ -200,7 +200,7 @@
             // 
             this.nuclearYellowColorDisplay.Color = System.Drawing.Color.White;
             this.nuclearYellowColorDisplay.LabelText = "N. Yel";
-            this.nuclearYellowColorDisplay.Location = new System.Drawing.Point(238, 88);
+            this.nuclearYellowColorDisplay.Location = new System.Drawing.Point(87, 452);
             this.nuclearYellowColorDisplay.Name = "nuclearYellowColorDisplay";
             this.nuclearYellowColorDisplay.Size = new System.Drawing.Size(139, 17);
             this.nuclearYellowColorDisplay.TabIndex = 8;
@@ -209,7 +209,7 @@
             // 
             this.rivet3ColorDisplay.Color = System.Drawing.Color.White;
             this.rivet3ColorDisplay.LabelText = "Rivet 3";
-            this.rivet3ColorDisplay.Location = new System.Drawing.Point(238, 65);
+            this.rivet3ColorDisplay.Location = new System.Drawing.Point(87, 429);
             this.rivet3ColorDisplay.Name = "rivet3ColorDisplay";
             this.rivet3ColorDisplay.Size = new System.Drawing.Size(139, 17);
             this.rivet3ColorDisplay.TabIndex = 7;
@@ -218,7 +218,7 @@
             // 
             this.rivet2ColorDisplay.Color = System.Drawing.Color.White;
             this.rivet2ColorDisplay.LabelText = "Rivet 2";
-            this.rivet2ColorDisplay.Location = new System.Drawing.Point(238, 42);
+            this.rivet2ColorDisplay.Location = new System.Drawing.Point(87, 406);
             this.rivet2ColorDisplay.Name = "rivet2ColorDisplay";
             this.rivet2ColorDisplay.Size = new System.Drawing.Size(139, 17);
             this.rivet2ColorDisplay.TabIndex = 6;
@@ -227,7 +227,7 @@
             // 
             this.rivet1ColorDisplay.Color = System.Drawing.Color.White;
             this.rivet1ColorDisplay.LabelText = "Rivet 1";
-            this.rivet1ColorDisplay.Location = new System.Drawing.Point(238, 19);
+            this.rivet1ColorDisplay.Location = new System.Drawing.Point(87, 383);
             this.rivet1ColorDisplay.Name = "rivet1ColorDisplay";
             this.rivet1ColorDisplay.Size = new System.Drawing.Size(139, 17);
             this.rivet1ColorDisplay.TabIndex = 5;
@@ -259,30 +259,16 @@
             this.hullColorDisplay.Size = new System.Drawing.Size(151, 17);
             this.hullColorDisplay.TabIndex = 2;
             // 
-            // flowLayoutPanel3
-            // 
-            this.flowLayoutPanel3.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
-            | System.Windows.Forms.AnchorStyles.Left) 
-            | System.Windows.Forms.AnchorStyles.Right)));
-            this.flowLayoutPanel3.FlowDirection = System.Windows.Forms.FlowDirection.TopDown;
-            this.flowLayoutPanel3.Location = new System.Drawing.Point(18, 474);
-            this.flowLayoutPanel3.Margin = new System.Windows.Forms.Padding(1);
-            this.flowLayoutPanel3.Name = "flowLayoutPanel3";
-            this.flowLayoutPanel3.Size = new System.Drawing.Size(376, 583);
-            this.flowLayoutPanel3.TabIndex = 0;
-            // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(1302, 686);
-            this.Controls.Add(this.flowLayoutPanel3);
+            this.ClientSize = new System.Drawing.Size(1633, 686);
             this.Controls.Add(this.textureGroupBox);
             this.Controls.Add(this.button4);
             this.Controls.Add(this.button3);
             this.Controls.Add(this.textBox2);
             this.Controls.Add(this.button2);
-            this.Controls.Add(this.groupBox4);
             this.Controls.Add(this.betterPicturebox1);
             this.Controls.Add(this.button1);
             this.Controls.Add(this.groupBox1);
@@ -319,7 +305,6 @@
         private System.Windows.Forms.FlowLayoutPanel flowLayoutPanel1;
         private ColorDisplay hint2ColorDisplay;
         private System.Windows.Forms.GroupBox textureGroupBox;
-        private System.Windows.Forms.FlowLayoutPanel flowLayoutPanel3;
     }
 }
 
