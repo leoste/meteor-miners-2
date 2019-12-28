@@ -90,7 +90,7 @@ namespace TextureRenderer
 
                 g.Clip = oldclip;
             }
-            _1x2_core_container_outside.Image = outside;
+            (textureGroupBox.Controls.Find("_1x2_core_exterior", true).First() as ImageDisplay).Image = outside;
 
             Bitmap inside = new Bitmap(32 * scale, 32 * scale);
             using (Graphics g = Graphics.FromImage(inside))
@@ -124,7 +124,7 @@ namespace TextureRenderer
                     DrawArmorRivet(g, x2, y2 + 4, brush);
                 }
             }
-            _1x2_core_container_inside.Image = inside;
+            (textureGroupBox.Controls.Find("_1x2_core_interior", true).First() as ImageDisplay).Image = inside;
         }
     }
 }

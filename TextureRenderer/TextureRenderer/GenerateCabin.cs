@@ -47,7 +47,7 @@ namespace TextureRenderer
                     DrawHint(g, 17, i, scale, false);
                 }
             }
-            _2x2_cabin_exterior_bottom.Image = extBottom;
+            (textureGroupBox.Controls.Find("_2x2_cabin_exterior_bottom", true).First() as ImageDisplay).Image = extBottom;
 
             Bitmap extSide = new Bitmap(scale * 32, scale * 32);
             using (Graphics g = Graphics.FromImage(extSide))
@@ -84,7 +84,7 @@ namespace TextureRenderer
                     DrawHalfRivet(g, 31, i, FlowDirection.BottomUp, scale);
                 }
             }
-            _2x2_cabin_exterior_side.Image = extSide;
+            (textureGroupBox.Controls.Find("_2x2_cabin_exterior_side", true).First() as ImageDisplay).Image = extSide;
 
             Bitmap extTop = new Bitmap(32, 32);
             using (Graphics g = Graphics.FromImage(extTop))
@@ -104,7 +104,7 @@ namespace TextureRenderer
                     DrawHalfRivet(g, 31, bossbab[i], FlowDirection.BottomUp);
                 }
             }
-            _2x2_cabin_exterior_top.Image = extTop;
+            (textureGroupBox.Controls.Find("_2x2_cabin_exterior_top", true).First() as ImageDisplay).Image = extTop;
 
             Bitmap intBot = new Bitmap(32, 32);
             using (Graphics g = Graphics.FromImage(intBot))
@@ -118,7 +118,7 @@ namespace TextureRenderer
                     DrawRivet(g, 28, i);
                 }
             }
-            _2x2_cabin_interior_bottom.Image = intBot;
+            (textureGroupBox.Controls.Find("_2x2_cabin_interior_bottom", true).First() as ImageDisplay).Image = intBot;
 
             Bitmap intSide = new Bitmap(32, 32);
             using (Graphics g = Graphics.FromImage(intSide))
@@ -143,7 +143,7 @@ namespace TextureRenderer
                     DrawRivet(g, i + 16, 29);
                 }
             }
-            _2x2_cabin_interior_side.Image = intSide;
+            (textureGroupBox.Controls.Find("_2x2_cabin_interior_side", true).First() as ImageDisplay).Image = intSide;
         }
     }
 }

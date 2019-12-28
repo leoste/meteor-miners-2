@@ -32,7 +32,7 @@ namespace TextureRenderer
                 DrawRivet(g, 9, 13);
                 DrawRivet(g, 13, 13);
             }
-            _1x1.Image = tiny;
+            (textureGroupBox.Controls.Find("_1x1", true).First() as ImageDisplay).Image = tiny;            
 
             Bitmap longer = new Bitmap(32, 32);
             using (Graphics g = Graphics.FromImage(longer))
@@ -67,7 +67,7 @@ namespace TextureRenderer
                 DrawHint(g, 17, 5);
                 DrawHint(g, 17, 9);
             }
-            _2x1.Image = longer;
+            (textureGroupBox.Controls.Find("_2x1", true).First() as ImageDisplay).Image = longer;
 
             Bitmap medium = new Bitmap(32, 32);
             using (Graphics g = Graphics.FromImage(medium))
@@ -129,7 +129,7 @@ namespace TextureRenderer
                 DrawHint(g, 13, 25);
                 DrawHint(g, 17, 25);
             }
-            _2x2.Image = medium;
+            (textureGroupBox.Controls.Find("_2x2", true).First() as ImageDisplay).Image = medium;
         }
     }
 }

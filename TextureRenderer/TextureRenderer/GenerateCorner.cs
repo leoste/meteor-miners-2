@@ -26,7 +26,7 @@ namespace TextureRenderer
                 DrawArmorRivet(g, 9, 1);
                 DrawArmorRivet(g, 13, 1);
             }
-            _1x1_corner_top.Image = top;
+            (textureGroupBox.Controls.Find("_1x1_corner_top", true).First() as ImageDisplay).Image = top;
 
             Bitmap left = new Bitmap(16 * scale, 16 * scale);
             using (Graphics g = Graphics.FromImage(left))
@@ -42,7 +42,7 @@ namespace TextureRenderer
                     new Point(x3, y2), new Point(x1, y2)
                 }));
             }
-            _1x1_corner_left_hypothenus.Image = left;
+            (textureGroupBox.Controls.Find("_1x1_corner_left_hypothenus", true).First() as ImageDisplay).Image = left;
 
             Bitmap right = new Bitmap(16 * scale, 16 * scale);
             using (Graphics g = Graphics.FromImage(right))
@@ -60,7 +60,7 @@ namespace TextureRenderer
                     new Point(x3, y1), new Point(x3, y3)
                 }));
             }
-            _1x1_corner_right_hypothenus.Image = right;
+            (textureGroupBox.Controls.Find("_1x1_corner_right_hypothenus", true).First() as ImageDisplay).Image = right;
         }
     }
 }

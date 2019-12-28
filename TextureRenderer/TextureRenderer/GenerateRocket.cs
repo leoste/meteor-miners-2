@@ -52,7 +52,7 @@ namespace TextureRenderer
                     }
                 }
             }
-            _1x2_rocket_body_side.Image = bodySide;
+            (textureGroupBox.Controls.Find("_1x2_rocket_body_side", true).First() as ImageDisplay).Image = bodySide;
 
             Bitmap bodyBack = new Bitmap(16, 16);
             using (Graphics g = Graphics.FromImage(bodyBack))
@@ -67,7 +67,7 @@ namespace TextureRenderer
                 g.FillRectangle(hint2, 1, 2, 1, 12);
                 g.FillRectangle(hint2, 14, 2, 1, 12);
             }
-            _1x2_rocket_body_back.Image = bodyBack;
+            (textureGroupBox.Controls.Find("_1x2_rocket_body_back", true).First() as ImageDisplay).Image = bodyBack;
 
             Bitmap bodyRing = new Bitmap(16, 16);
             using (Graphics g = Graphics.FromImage(bodyRing))
@@ -77,7 +77,7 @@ namespace TextureRenderer
                 g.FillRectangle(armor2, 0, 1, 1, 12);
                 g.FillRectangle(armor2, 13, 1, 3, 12);
             }
-            _1x2_rocket_body_ring.Image = bodyRing;
+            (textureGroupBox.Controls.Find("_1x2_rocket_body_ring", true).First() as ImageDisplay).Image = bodyRing;
 
             Bitmap bodyCap = new Bitmap(16, 16);
             using (Graphics g = Graphics.FromImage(bodyCap))
@@ -98,7 +98,7 @@ namespace TextureRenderer
                 DrawRivet(g, 9, 13);
                 DrawRivet(g, 13, 13);
             }
-            _1x2_rocket_body_cap.Image = bodyCap;
+            (textureGroupBox.Controls.Find("_1x2_rocket_body_cap", true).First() as ImageDisplay).Image = bodyCap;
 
             Bitmap bodyInside = new Bitmap(32, 32);
             using (Graphics g = Graphics.FromImage(bodyInside))
@@ -106,7 +106,7 @@ namespace TextureRenderer
                 g.FillRectangle(armor2, 0, 0, 31, 10);
                 g.FillRectangle(armor2, 0, 12, 10, 10);
             }
-            _1x2_rocket_body_inside.Image = bodyInside;
+            (textureGroupBox.Controls.Find("_1x2_rocket_body_inside", true).First() as ImageDisplay).Image = bodyInside;
 
             Bitmap ringTop = new Bitmap(16, 16);
             using (Graphics g = Graphics.FromImage(ringTop))
@@ -121,7 +121,7 @@ namespace TextureRenderer
                 DrawRivet(g, 1, 9);
                 DrawRivet(g, 1, 13);
             }
-            _1x2_rocket_ring_top.Image = ringTop;
+            (textureGroupBox.Controls.Find("_1x2_rocket_ring_top", true).First() as ImageDisplay).Image = ringTop;
 
             Bitmap ringSide = new Bitmap(16, 16);
             using (Graphics g = Graphics.FromImage(ringSide))
@@ -131,7 +131,7 @@ namespace TextureRenderer
                 g.FillRectangle(armor1, 0, 2, 2, 12);
                 g.FillRectangle(armor1, 14, 2, 2, 12);
             }
-            _1x2_rocket_ring_side.Image = ringSide;
+            (textureGroupBox.Controls.Find("_1x2_rocket_ring_side", true).First() as ImageDisplay).Image = ringSide;
 
             Bitmap ringFront = new Bitmap(16, 16);
             using (Graphics g = Graphics.FromImage(ringFront))
@@ -141,7 +141,7 @@ namespace TextureRenderer
                 g.FillRectangle(armor1, 0, 1, 1, 14);
                 g.FillRectangle(armor1, 15, 1, 1, 14);
             }
-            _1x2_rocket_ring_front.Image = ringFront;
+            (textureGroupBox.Controls.Find("_1x2_rocket_ring_front", true).First() as ImageDisplay).Image = ringFront;
 
             Bitmap ringBack = new Bitmap(16, 16);
             using (Graphics g = Graphics.FromImage(ringBack))
@@ -151,7 +151,7 @@ namespace TextureRenderer
                 g.FillRectangle(armor2, 0, 1, 1, 14);
                 g.FillRectangle(armor2, 15, 1, 1, 14);
             }
-            _1x2_rocket_ring_back.Image = ringBack;
+            (textureGroupBox.Controls.Find("_1x2_rocket_ring_back", true).First() as ImageDisplay).Image = ringBack;
         }
     }
 }

@@ -52,17 +52,18 @@
             this.betterPicturebox1.Image = null;
             this.betterPicturebox1.Location = new System.Drawing.Point(3, 16);
             this.betterPicturebox1.Name = "betterPicturebox1";
-            this.betterPicturebox1.Size = new System.Drawing.Size(64, 64);
+            this.betterPicturebox1.Size = new System.Drawing.Size(48, 48);
             this.betterPicturebox1.TabIndex = 1;
             // 
             // ImageDisplay
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.BackColor = System.Drawing.SystemColors.ControlLight;
             this.Controls.Add(this.betterPicturebox1);
             this.Controls.Add(this.label1);
             this.Name = "ImageDisplay";
-            this.Size = new System.Drawing.Size(70, 83);
+            this.Size = new System.Drawing.Size(54, 67);
             this.ResumeLayout(false);
             this.PerformLayout();
 

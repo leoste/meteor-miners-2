@@ -18,6 +18,8 @@ namespace TextureRenderer
         {
             InitializeComponent();
 
+            GeneratePictures();
+
             AddClicks(textureGroupBox);
             
             GenerateDisplays(new ColorDisplay[]
@@ -46,7 +48,76 @@ namespace TextureRenderer
                 button.CheckedChanged += Button_CheckedChanged;
 
                 radios.Add(button, new List<dynamic>() { colours[i], colours[i + 1] });
-            }
+            }            
+        }
+
+        void GeneratePictures()
+        {
+            GroupBox metal = new GroupBox()
+            {
+                Size = new Size(371, 578),
+                Text = "metal"
+            };
+            FlowLayoutPanel panel2 = new FlowLayoutPanel()
+            {
+                AutoScroll = true,
+                FlowDirection = FlowDirection.LeftToRight,
+                Dock = DockStyle.Fill,
+                BackColor = Color.WhiteSmoke
+            };
+            metal.Controls.Add(panel2);
+
+            panel2.Controls.Add(new ImageDisplay() { LabelText = "1x1", Name = "_1x1", Left = 6, Top = 19 });
+            panel2.Controls.Add(new ImageDisplay() { LabelText = "2x1", Name = "_2x1", Left = 66, Top = 19 });
+            panel2.Controls.Add(new ImageDisplay() { LabelText = "2x2", Name = "_2x2", Left = 126, Top = 19 });
+
+            GroupBox corner1x1 = new GroupBox() { AutoSize = true, Text = "1x1 corner" };
+            corner1x1.Controls.Add(new ImageDisplay() { LabelText = "top", Name = "_1x1_corner_top", Left = 6, Top = 19 });
+            corner1x1.Controls.Add(new ImageDisplay() { LabelText = "left hypothenus", Name = "_1x1_corner_left_hypothenus", Left = 66, Top = 19 });
+            corner1x1.Controls.Add(new ImageDisplay() { LabelText = "right hypothenus", Name = "_1x1_corner_right_hypothenus", Left = 126, Top = 19 });
+            panel2.Controls.Add(corner1x1);
+
+            GroupBox core1x2 = new GroupBox() { AutoSize = true, Text = "1x2 core" };
+            core1x2.Controls.Add(new ImageDisplay() { LabelText = "exterior", Name = "_1x2_core_exterior", Left = 6, Top = 19 });
+            core1x2.Controls.Add(new ImageDisplay() { LabelText = "interior", Name = "_1x2_core_interior", Left = 66, Top = 19 });
+            panel2.Controls.Add(core1x2);
+
+            GroupBox slope1x1 = new GroupBox() { AutoSize = true, Text = "1x1 slope" };
+            slope1x1.Controls.Add(new ImageDisplay() { LabelText = "side", Name = "_1x1_slope_side", Left = 6, Top = 19 });
+            slope1x1.Controls.Add(new ImageDisplay() { LabelText = "front", Name = "_1x1_slope_front", Left = 66, Top = 19 });
+            slope1x1.Controls.Add(new ImageDisplay() { LabelText = "top", Name = "_1x1_slope_top", Left = 126, Top = 19 });
+            slope1x1.Controls.Add(new ImageDisplay() { LabelText = "hypothenus", Name = "_1x1_slope_hypothenus", Left = 186, Top = 19 });
+            panel2.Controls.Add(slope1x1);
+
+            GroupBox cabin2x2 = new GroupBox() { AutoSize = true, Text = "2x2 cabin" };
+            GroupBox cabin2x2exterior = new GroupBox() { AutoSize = true, Text = "exterior", Left = 6, Top = 19 };
+            cabin2x2exterior.Controls.Add(new ImageDisplay() { LabelText = "bottom", Name = "_2x2_cabin_exterior_bottom", Left = 6, Top = 19 });
+            cabin2x2exterior.Controls.Add(new ImageDisplay() { LabelText = "side", Name = "_2x2_cabin_exterior_side", Left = 66, Top = 19 });
+            cabin2x2exterior.Controls.Add(new ImageDisplay() { LabelText = "top", Name = "_2x2_cabin_exterior_top", Left = 126, Top = 19 });
+            cabin2x2.Controls.Add(cabin2x2exterior);
+            GroupBox cabin2x2interior = new GroupBox() { AutoSize = true, Text = "interior", Left = 6, Top = 127 };
+            cabin2x2interior.Controls.Add(new ImageDisplay() { LabelText = "bottom", Name = "_2x2_cabin_interior_bottom", Left = 6, Top = 19 });
+            cabin2x2interior.Controls.Add(new ImageDisplay() { LabelText = "side", Name = "_2x2_cabin_interior_side", Left = 66, Top = 19 });
+            cabin2x2.Controls.Add(cabin2x2interior);
+            panel2.Controls.Add(cabin2x2);
+
+            GroupBox rocket1x2 = new GroupBox() { AutoSize = true, Text = "1x2 rocket" };
+            GroupBox rocket1x2body = new GroupBox() { AutoSize = true, Text = "body", Left = 6, Top = 19 };
+            rocket1x2body.Controls.Add(new ImageDisplay() { LabelText = "side", Name = "_1x2_rocket_body_side", Left = 6, Top = 19 });
+            rocket1x2body.Controls.Add(new ImageDisplay() { LabelText = "back", Name = "_1x2_rocket_body_back", Left = 66, Top = 19 });
+            rocket1x2body.Controls.Add(new ImageDisplay() { LabelText = "ring", Name = "_1x2_rocket_body_ring", Left = 126, Top = 19 });
+            rocket1x2body.Controls.Add(new ImageDisplay() { LabelText = "cap", Name = "_1x2_rocket_body_cap", Left = 186, Top = 19 });
+            rocket1x2body.Controls.Add(new ImageDisplay() { LabelText = "inside", Name = "_1x2_rocket_body_inside", Left = 246, Top = 19 });
+            rocket1x2.Controls.Add(rocket1x2body);
+            GroupBox rocket1x2ring = new GroupBox() { AutoSize = true, Text = "ring", Left = 6, Top = 127 };
+            rocket1x2ring.Controls.Add(new ImageDisplay() { LabelText = "top", Name = "_1x2_rocket_ring_top", Left = 6, Top = 19 });
+            rocket1x2ring.Controls.Add(new ImageDisplay() { LabelText = "side", Name = "_1x2_rocket_ring_side", Left = 66, Top = 19 });
+            rocket1x2ring.Controls.Add(new ImageDisplay() { LabelText = "front", Name = "_1x2_rocket_ring_front", Left = 126, Top = 19 });
+            rocket1x2ring.Controls.Add(new ImageDisplay() { LabelText = "back", Name = "_1x2_rocket_ring_back", Left = 186, Top = 19 });
+            rocket1x2.Controls.Add(rocket1x2ring);
+            panel2.Controls.Add(rocket1x2);
+
+            textureGroupBox.Controls.Add(metal);
         }
 
         void AddClicks(Control control)

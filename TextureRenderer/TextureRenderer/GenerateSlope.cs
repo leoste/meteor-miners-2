@@ -50,7 +50,7 @@ namespace TextureRenderer
                 DrawArmorRivet(g, 10, 10);
                 DrawArmorRivet(g, 13, 13);
             }
-            _1x1_slope_side.Image = side;
+            (textureGroupBox.Controls.Find("_1x1_slope_side", true).First() as ImageDisplay).Image = side;
 
             Bitmap front = new Bitmap(16 * scale, 16 * scale);
             using (Graphics g = Graphics.FromImage(front))
@@ -65,7 +65,7 @@ namespace TextureRenderer
                 DrawArmorRivet(g, 9, 13);
                 DrawArmorRivet(g, 13, 13);
             }
-            _1x1_slope_front.Image = front;
+            (textureGroupBox.Controls.Find("_1x1_slope_front", true).First() as ImageDisplay).Image = front;
 
             Bitmap top = new Bitmap(16 * scale, 16 * scale);
             using (Graphics g = Graphics.FromImage(top))
@@ -80,14 +80,14 @@ namespace TextureRenderer
                 DrawArmorRivet(g, 9, 1);
                 DrawArmorRivet(g, 13, 1);
             }
-            _1x1_slope_top.Image = top;
+            (textureGroupBox.Controls.Find("_1x1_slope_top", true).First() as ImageDisplay).Image = top;
 
             Bitmap diagonal = new Bitmap(16, 16);
             using (Graphics g = Graphics.FromImage(diagonal))
             {
                 g.FillRectangle(armor1, 0, 0, 16, 16);
             }
-            _1x1_slope_hypothenus.Image = diagonal;
+            (textureGroupBox.Controls.Find("_1x1_slope_hypothenus", true).First() as ImageDisplay).Image = diagonal;
         }
     }
 }
