@@ -177,9 +177,57 @@ namespace TextureRenderer
                         g.FillRectangle(armor1, i * 16 + k * 14, 7, 2, 2);
                         g.FillRectangle(armor1, 7 + i * 16, k * 14, 2, 2);
                     }
-                }                
+                }
+                g.FillRectangle(armor2, 5, 5, 6, 6);
+
+                g.FillRectangle(armor1, 0, 16, 5, 3);
+                g.FillRectangle(armor1, 11, 16, 5, 3);
+                //yeah it overlaps what are you gonna do about it
+                g.FillRectangle(armor1, 0, 16, 3, 5);
+                g.FillRectangle(armor1, 0, 27, 3, 5);
+                //loooooool no loops u mad???? XD
+                g.FillRectangle(armor2, 7, 16, 2, 3);
+                g.FillRectangle(armor2, 0, 23, 3, 2);
+
+                g.FillRectangle(armor1, 4, 20, 8, 4);
+                g.FillRectangle(armor1, 4, 20, 4, 8);
+                DrawRivet(g, 5, 21);
+                DrawRivet(g, 9, 21);
+                DrawRivet(g, 5, 25);
+
+                g.FillRectangle(armor1, 13, 20, 3, 3);
+                g.FillRectangle(armor1, 13, 29, 3, 3);
+                g.FillRectangle(armor1, 10, 25, 3, 2);
+                g.FillRectangle(armor2, 12, 12, 4, 4);
+
+                g.FillRectangle(armor2, 16, 24, 1, 10);
+                g.FillRectangle(armor2, 16, 24, 10, 1);
+                g.FillRectangle(armor2, 16, 31, 10, 1);
+                g.FillRectangle(armor2, 23, 24, 3, 10);
+                g.FillRectangle(armor2, 26, 24, 6, 2);
+                g.FillRectangle(armor2, 26, 30, 6, 2);
+                g.FillRectangle(armor2, 30, 26, 2, 4);
+
+                g.FillRectangle(armor2, 16, 16, 16, 6);
+                g.FillRectangle(hint2, 17, 17, 11, 1);
+                g.FillRectangle(hint2, 17, 20, 11, 1);
+                g.FillRectangle(hint2, 28, 16, 1, 6);
+
+                g.FillRectangle(armor2, 4, 29, 8, 3);
+                g.FillRectangle(hint2, 5, 30, 2, 1);
+                g.FillRectangle(hint2, 9, 30, 2, 1);
+
+                g.FillRectangle(armor2, 12, 0, 2, 4);
+                g.FillRectangle(armor2, 12, 0, 4, 2);
+                g.FillRectangle(hint2, 14, 2, 1, 1);
+                g.FillRectangle(hint2, 12, 4, 4, 1);
+                g.FillRectangle(armor2, 16, 0, 4, 1);
+                g.FillRectangle(armor2, 16, 0, 1, 4);
+                g.FillRectangle(armor2, 16, 3, 4, 1);
+                g.FillRectangle(armor2, 19, 0, 1, 4);
             }
             (textureGroupBox.Controls.Find("_1x1_rocket", true).First() as ImageDisplay).Image = tinyRocket;
         }
     }
 }
+
