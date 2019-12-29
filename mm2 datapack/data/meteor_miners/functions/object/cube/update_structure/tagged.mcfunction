@@ -1,10 +1,6 @@
-# do block-specific stuff such as updating booster position
-execute if score @s BlockPurpose matches 3 run function meteor_miners:object/cube/update_structure/cube_block/cabin
-# this is mainly noises and particles
-execute if score @s BlockPurpose matches 4 run function meteor_miners:object/cube/update_structure/cube_block/rocket
-
-tag @s remove structuring
-scoreboard players operation @s CubeIdTemp = *Temp CubeId
-scoreboard players operation *Temp CubeId = @s CubeId
-execute as @e[type=minecraft:area_effect_cloud,name=cube,tag=structuring] run function meteor_miners:object/cube/update_structure/compare_side
-scoreboard players operation *Temp CubeId = @s CubeIdTemp
+execute if score *Temp CubeId = @s CubeWestId run function meteor_miners:object/cube/update_structure/side_west
+execute if score *Temp CubeId = @s CubeEastId run function meteor_miners:object/cube/update_structure/side_east
+execute if score *Temp CubeId = @s CubeSouthId run function meteor_miners:object/cube/update_structure/side_south
+execute if score *Temp CubeId = @s CubeNorthId run function meteor_miners:object/cube/update_structure/side_north
+execute if score *Temp CubeId = @s CubeDownId run function meteor_miners:object/cube/update_structure/side_down
+execute if score *Temp CubeId = @s CubeUpId run function meteor_miners:object/cube/update_structure/side_up
