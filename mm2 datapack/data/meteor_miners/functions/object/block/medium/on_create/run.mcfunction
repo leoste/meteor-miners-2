@@ -24,3 +24,5 @@ function meteor_miners:object/cube/create/marked_cube
 execute as @e[type=minecraft:area_effect_cloud,name=cube,tag=marked] run function meteor_miners:object/block/medium/on_create/cube3
 function meteor_miners:object/cube/create/marked_core
 execute as @e[type=minecraft:area_effect_cloud,name=cube,tag=marked] run function meteor_miners:object/block/medium/on_create/core
+
+function meteor_miners:object/block/block_on_create_after

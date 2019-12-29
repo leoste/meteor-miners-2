@@ -12,3 +12,5 @@ function meteor_miners:object/block/core_on_create_before
 
 function meteor_miners:object/cube/create/marked_core
 execute as @e[type=minecraft:area_effect_cloud,name=cube,tag=marked] run function meteor_miners:object/block/corner/on_create/core
+
+function meteor_miners:object/block/block_on_create_after

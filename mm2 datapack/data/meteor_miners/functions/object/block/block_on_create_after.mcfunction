@@ -1,0 +1,1 @@
+function meteor_miners:object/block/give_cube_data

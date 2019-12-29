@@ -1,0 +1,1 @@
+execute as @s at @s rotated ~-90 ~ run function meteor_miners:decorations/rocket/misc/tiny_row

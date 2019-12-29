@@ -21,3 +21,8 @@ execute if score *Temp SeatInputMove matches 6..8 run scoreboard players operati
 scoreboard players set @s CubeVerForce 0
 execute if score *Temp SeatInputRotY matches ..-15000 run scoreboard players operation @s CubeVerForce -= @s CubeUpForce
 execute if score *Temp SeatInputRotY matches 15000.. run scoreboard players operation @s CubeVerForce = @s CubeDownForce
+
+# this will be used by particles and sounds lol
+scoreboard players operation *Info CubeStrForce = @s CubeStrForce
+scoreboard players operation *Info CubeAngForce = @s CubeAngForce
+scoreboard players operation *Info CubeVerForce = @s CubeVerForce
