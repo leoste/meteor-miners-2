@@ -3,4 +3,5 @@ scoreboard players operation @s CubeNorthId = @s CubeWestId
 scoreboard players operation @s CubeWestId = @s CubeSouthId
 scoreboard players operation @s CubeSouthId = @s CubeEastId
 scoreboard players operation @s CubeEastId = *Temp CubeId
+execute if score *Temp BlockPurpose matches 4 run function meteor_miners:object/cube/rotate/y90/cube_force
 function meteor_miners:object/cube/rotate/cube_post

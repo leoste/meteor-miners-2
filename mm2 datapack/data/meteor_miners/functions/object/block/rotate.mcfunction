@@ -6,3 +6,4 @@ execute if entity @s[scores={BlockType=8}] run function meteor_miners:object/blo
 execute if entity @s[scores={BlockType=9}] run function meteor_miners:object/block/cabin/on_rotate/run
 execute if entity @s[scores={BlockType=10}] run function meteor_miners:object/block/emp/on_rotate/run
 execute if entity @s[scores={BlockType=11}] run function meteor_miners:object/block/rocket_small/on_rotate/run
+execute if entity @s[scores={BlockType=12}] run function meteor_miners:object/block/rocket_tiny/on_rotate/run

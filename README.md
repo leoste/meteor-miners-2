@@ -27,5 +27,5 @@ otherwise: run /reload
 - block/<name>/on_update_structure/run
 
 ###add entries to files:
-- block/update_structure/block
+- block/update_structure/tagged
 - block/rotate
