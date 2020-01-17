@@ -175,6 +175,9 @@
 		{ "predicate": {"custom_model_data": 204}, "model": "mm2/block/rocket_tiny/right"},
 		{ "predicate": {"custom_model_data": 205}, "model": "mm2/block/rocket_tiny/blue/right"},
 		{ "predicate": {"custom_model_data": 206}, "model": "mm2/block/rocket_tiny/red/right"},
-		{ "predicate": {"custom_model_data": 207}, "model": ""}
+		{ "predicate": {"custom_model_data": 207}, "model": ""},
+
+
+		{ "predicate": {"custom_model_data": 208}, "model": "mm2/block/turret_gun"}
 	]
 }

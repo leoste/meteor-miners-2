@@ -1,0 +1,53 @@
+{
+	"credit": "Made with Blockbench",
+	"textures": {
+		"0": "mm2/blocks/blue_metal_1x1_gun_top",
+		"1": "mm2/blocks/blue_metal_1x1_gun_back",
+		"particle": "mm2/blocks/blue_metal_1x1_gun_top"
+	},
+	"elements": [
+		{
+			"from": [5, 0, 0],
+			"to": [11, 2, 8],
+			"faces": {
+				"north": {"uv": [12, 10, 16, 16], "rotation": 90, "texture": "#0"},
+				"east": {"uv": [12, 8, 16, 16], "rotation": 90, "texture": "#0"},
+				"west": {"uv": [12, 8, 16, 16], "rotation": 90, "texture": "#0"},
+				"up": {"uv": [6, 8, 12, 16], "rotation": 180, "texture": "#0"},
+				"down": {"uv": [0, 8, 6, 16], "texture": "#0"}
+			}
+		},
+		{
+			"from": [5, 12, 0],
+			"to": [11, 14, 8],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 22, 8]},
+			"faces": {
+				"north": {"uv": [11, 10, 15, 16], "rotation": 90, "texture": "#0"},
+				"east": {"uv": [12, 8, 16, 16], "rotation": 90, "texture": "#0"},
+				"west": {"uv": [12, 8, 16, 16], "rotation": 90, "texture": "#0"},
+				"up": {"uv": [0, 8, 6, 16], "rotation": 180, "texture": "#0"},
+				"down": {"uv": [6, 8, 12, 16], "texture": "#0"}
+			}
+		},
+		{
+			"from": [0, 0, 8],
+			"to": [16, 16, 16],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 22, 8]},
+			"faces": {
+				"north": {"uv": [0, 0, 16, 16], "texture": "#1"},
+				"east": {"uv": [0, 0, 8, 16], "texture": "#1"},
+				"south": {"uv": [0, 0, 16, 16], "texture": "#1"},
+				"west": {"uv": [8, 0, 16, 16], "texture": "#1"},
+				"up": {"uv": [0, 0, 16, 8], "rotation": 180, "texture": "#0"},
+				"down": {"uv": [0, 0, 16, 8], "texture": "#0"}
+			}
+		}
+  ],
+  "display": {
+		"head": {
+			"scale": [1.6, 1.6, 1.6],
+			"translation": [0, -6.3875, 0],
+			"rotation": [0, 270, 0]
+		}
+	}
+}
