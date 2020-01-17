@@ -617,6 +617,12 @@
     },
     "done": true
   },
+  "minecraft:recipes/decorations/snow": {
+    "criteria": {
+      "has_snowball": "2020-01-02 16:01:32 +0200"
+    },
+    "done": true
+  },
   "minecraft:recipes/decorations/anvil": {
     "criteria": {
       "has_iron_block": "2019-03-29 23:20:41 +0200"
@@ -1019,6 +1025,12 @@
     },
     "done": true
   },
+  "minecraft:recipes/building_blocks/snow_block": {
+    "criteria": {
+      "has_snowball": "2020-01-02 16:01:32 +0200"
+    },
+    "done": true
+  },
   "minecraft:recipes/decorations/magenta_banner": {
     "criteria": {
       "has_magenta_wool": "2019-03-20 19:06:27 +0200"
@@ -1223,5 +1235,5 @@
     },
     "done": true
   },
-  "DataVersion": 2225
+  "DataVersion": 2227
 }
