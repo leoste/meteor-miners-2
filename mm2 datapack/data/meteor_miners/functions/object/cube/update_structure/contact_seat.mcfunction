@@ -26,3 +26,5 @@ execute if score *Temp SeatInputRotY matches 15000.. run scoreboard players oper
 scoreboard players operation *Info CubeStrForce = @s CubeStrForce
 scoreboard players operation *Info CubeAngForce = @s CubeAngForce
 scoreboard players operation *Info CubeVerForce = @s CubeVerForce
+scoreboard players operation *Info SeatInputRotY = *Temp SeatInputRotY
+scoreboard players operation *Info SeatInputRotX = *Temp SeatInputRotX

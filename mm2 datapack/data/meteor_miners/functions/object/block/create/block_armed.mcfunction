@@ -1,0 +1,1 @@
+summon minecraft:armor_stand ~ ~ ~ {CustomName:"\"create_block\"",Invulnerable:1,NoGravity:1,Marker:0,Invisible:1,ArmorItems:[{},{},{},{id:"minecraft:golden_hoe",Count:1b,tag:{Unbreakable:1,Damage:1,CustomModelData:0}}],ShowArms:1,HandItems:[{id:"minecraft:wooden_hoe",Count:1b,tag:{Unbreakable:1,Damage:1,CustomModelData:0}}],DisabledSlots:2039583,Tags:["armed"]}

@@ -32,6 +32,7 @@ scoreboard objectives add BlockStyle dummy
 # 2 - block. just a normal building block
 # 3 - movement controller. block that controls the movement of the ship
 # 4 - booster. blocks that enable the structure to change its motion
+# 5 - weapon. this includes rotating and nonrotating weapons
 scoreboard objectives add BlockPurpose dummy
 
 # mostly just block rotation, meaning of values depends on each block

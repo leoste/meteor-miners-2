@@ -178,6 +178,20 @@
 		{ "predicate": {"custom_model_data": 207}, "model": ""},
 
 
-		{ "predicate": {"custom_model_data": 208}, "model": "mm2/block/turret_gun"}
+		{ "predicate": {"custom_model_data": 208}, "model": "mm2/block/gun_tiny"},
+		{ "predicate": {"custom_model_data": 209}, "model": "mm2/block/gun_tiny"},
+		{ "predicate": {"custom_model_data": 210}, "model": "mm2/block/gun_tiny"},
+
+		{ "predicate": {"custom_model_data": 212}, "model": "mm2/block/gun_tiny"},
+		{ "predicate": {"custom_model_data": 213}, "model": "mm2/block/gun_tiny"},
+		{ "predicate": {"custom_model_data": 214}, "model": "mm2/block/gun_tiny"},
+
+		{ "predicate": {"custom_model_data": 216}, "model": "mm2/block/gun_tiny"},
+		{ "predicate": {"custom_model_data": 217}, "model": "mm2/block/gun_tiny"},
+		{ "predicate": {"custom_model_data": 218}, "model": "mm2/block/gun_tiny"},
+
+		{ "predicate": {"custom_model_data": 220}, "model": "mm2/block/gun_tiny"},
+		{ "predicate": {"custom_model_data": 221}, "model": "mm2/block/gun_tiny"},
+		{ "predicate": {"custom_model_data": 222}, "model": "mm2/block/gun_tiny"}
 	]
 }
