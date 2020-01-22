@@ -1,0 +1,8 @@
+{
+  "parent": "mm2/block/gun_tiny/left",
+  "textures": {
+		"0": "mm2/blocks/red_metal_1x1_gun_top",
+		"1": "mm2/blocks/red_metal_1x1_gun_back",
+		"particle": "mm2/blocks/red_metal_1x1_gun_top"
+	}
+}

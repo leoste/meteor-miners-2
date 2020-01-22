@@ -1,0 +1,2 @@
+execute if score @s BlockData matches 0 store result entity @s HandItems[0].tag.CustomModelData int 1 run scoreboard players get *Temp BlockType
+execute if score @s BlockData matches 1 store result entity @s HandItems[1].tag.CustomModelData int 1 run scoreboard players get *Temp BlockType

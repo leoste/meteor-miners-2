@@ -1,2 +1,4 @@
-# 1x1x1 cube can't be rotated lolwut!??! xDDD
-# i am a very swaggy dragon and i play blocky games a lot
+scoreboard players operation *Temp BlockId = @s BlockId
+scoreboard players operation *Temp BlockData = @s BlockData
+execute if score *Temp BlockData matches 0 run function meteor_miners:object/block/gun_tiny/on_rotate/data0
+execute if score *Temp BlockData matches 1 run function meteor_miners:object/block/gun_tiny/on_rotate/data1

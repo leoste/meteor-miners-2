@@ -1,0 +1,1 @@
+data merge entity @s {HandItems:[{id:"minecraft:wooden_hoe",Count:1b,tag:{Unbreakable:1,CustomModelData:0,Damage:1}},{}]}
