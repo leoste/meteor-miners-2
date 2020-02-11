@@ -1,5 +1,6 @@
 scoreboard players operation @s SeatInputRotX = *Temp SeatInputRotX
 scoreboard players operation @s SeatInputRotY = *Temp SeatInputRotY
+scoreboard players operation @s SeatInputFire = *Temp SeatInputFire
 
 scoreboard players operation *Input1 MathsIO = *Temp SeatInputRotX
 function meteor_miners:maths/calculate/sin_and_cos

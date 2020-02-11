@@ -11,3 +11,5 @@ scoreboard objectives add SeatInputRotY dummy
 # reflects which of WASD was pressed. value ranges from 0 - 8, where
 # 0 is no movement and 1-8 are movement directions counter-clockwise starting from y-rotation 0
 scoreboard objectives add SeatInputMove dummy
+
+scoreboard objectives add SeatInputFire dummy

@@ -28,3 +28,4 @@ scoreboard players operation *Info CubeAngForce = @s CubeAngForce
 scoreboard players operation *Info CubeVerForce = @s CubeVerForce
 scoreboard players operation *Info SeatInputRotY = *Temp SeatInputRotY
 scoreboard players operation *Info SeatInputRotX = *Temp SeatInputRotX
+scoreboard players operation *Info SeatInputFire = *Temp SeatInputFire

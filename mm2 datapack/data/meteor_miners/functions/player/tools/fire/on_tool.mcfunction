@@ -1,0 +1,3 @@
+scoreboard players set @s SeatInputFire 0
+execute if score @s PlayerRightClick matches 1.. if entity @s[nbt={RootVehicle:{Entity:{Passengers:[{id:"minecraft:minecart"}]}}}] run function meteor_miners:player/tools/fire/on_ship
+execute if score @s PlayerRightClick matches 1.. unless entity @s[nbt={RootVehicle:{Entity:{Passengers:[{id:"minecraft:minecart"}]}}}] run function meteor_miners:text/actionbar/tools/fire/fail_not_in_ship

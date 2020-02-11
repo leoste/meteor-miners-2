@@ -4,3 +4,4 @@ scoreboard objectives remove SeatMocapZ
 scoreboard objectives remove SeatInputRotX
 scoreboard objectives remove SeatInputRotY
 scoreboard objectives remove SeatInputMove
+scoreboard objectives remove SeatInputFire
