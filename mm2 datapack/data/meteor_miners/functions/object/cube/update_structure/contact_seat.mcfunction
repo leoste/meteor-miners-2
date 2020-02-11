@@ -1,6 +1,7 @@
 scoreboard players set *Temp SeatInputMove 0
 scoreboard players set *Temp SeatInputRotX 0
 scoreboard players set *Temp SeatInputRotY 0
+scoreboard players set *Temp SeatInputFire 0
 scoreboard players operation *Temp SeatId = @s CubeCoreSeatId
 execute as @e[type=minecart,name=seat] if score @s SeatId = *Temp SeatId run function meteor_miners:object/cube/update_structure/seat
 
