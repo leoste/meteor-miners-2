@@ -1,3 +1,9 @@
+scoreboard players set *Info CubeStrForce 0
+scoreboard players set *Info CubeAngForce 0
+scoreboard players set *Info CubeVerForce 0
+scoreboard players set *Info SeatInputRotY 0
+scoreboard players set *Info SeatInputRotX 0
+scoreboard players set *Info SeatInputFire 0
 # contact the seat to get controls and do stuff with them
 execute unless score @s SeatId matches -1 run function meteor_miners:object/cube/update_structure/contact_seat
 

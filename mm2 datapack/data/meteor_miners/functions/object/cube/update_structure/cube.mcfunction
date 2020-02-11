@@ -11,3 +11,5 @@ execute if score @s BlockPurpose matches 3 run function meteor_miners:object/cub
 execute if score @s BlockPurpose matches 4 run function meteor_miners:object/cube/update_structure/cube_block/rocket
 # this is firing particles i think yeah
 execute if score @s BlockPurpose matches 5 run function meteor_miners:object/cube/update_structure/cube_block/weapon
+
+execute if entity @s[tag=block] run function meteor_miners:object/cube/update_structure/blocky_cube

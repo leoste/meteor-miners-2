@@ -1,3 +1,5 @@
+tag @e[type=minecraft:armor_stand,name=block] add updatingblock
+
 # do generic stuff here
 execute run function meteor_miners:object/cube/update_structure/run
 

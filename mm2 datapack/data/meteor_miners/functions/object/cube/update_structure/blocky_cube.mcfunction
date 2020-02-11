@@ -1,0 +1,1 @@
+function meteor_miners:object/block/update_structure/cube
