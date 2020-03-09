@@ -1,0 +1,1 @@
+execute as @e[type=minecraft:small_fireball] run function meteor_miners:object/projectile/on_loop

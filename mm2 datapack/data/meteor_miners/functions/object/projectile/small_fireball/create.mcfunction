@@ -1,0 +1,2 @@
+summon minecraft:small_fireball 0.0 0.0 0.0 {direction:[0.0,0.0,0.0],power:[0.0,0.0,0.0],Tags:["create_fireball"]}
+execute at @s as @e[x=0.0,y=0.0,z=0.0,dx=0.0,dz=0.0,dy=0.0,type=small_fireball,tag=create_fireball] run function meteor_miners:object/projectile/small_fireball/on_create

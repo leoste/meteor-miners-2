@@ -1,0 +1,3 @@
+scoreboard objectives remove ProjectileDamage
+scoreboard objectives remove ProjectileCurAge
+scoreboard objectives remove ProjectileMaxAge

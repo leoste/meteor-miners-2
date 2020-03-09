@@ -1,1 +1,1 @@
-execute if score @s BlockType matches 13 if score *Info SeatInputFire matches 1.. run say fire!
+execute if score @s BlockType matches 13 if score *Info SeatInputFire matches 1.. at @s run function meteor_miners:object/projectile/small_fireball/create

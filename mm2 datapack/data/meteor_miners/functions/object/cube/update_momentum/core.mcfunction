@@ -216,5 +216,7 @@ execute store result entity @s Pos[2] double 0.001 run scoreboard players get *T
 
 execute positioned as @s rotated as @s run tp @s ~ ~ ~ ~ ~
 
+scoreboard players operation *Fire1 Calc = *Info SeatInputRotY
+scoreboard players operation *Fire0 Calc = *Info SeatInputRotX
 scoreboard players operation *Info SeatInputRotY -= *TempRotX1 Calc
 scoreboard players operation *Info SeatInputRotX -= *TempRotY Calc
