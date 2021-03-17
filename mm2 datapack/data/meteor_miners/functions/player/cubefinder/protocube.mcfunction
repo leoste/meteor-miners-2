@@ -1,6 +1,6 @@
 execute unless score @s CubeId = *Temp CubeId run function meteor_miners:player/cubefinder/protocube_data
 
-execute as @e[x=0,y=0,z=0,dx=0,dy=0,dz=0,type=minecraft:area_effect_cloud,name=ozero,limit=1] run function meteor_miners:player/cubefinder/ray
+execute as @e[x=0,y=0,z=0,dx=0,dy=0,dz=0,type=minecraft:area_effect_cloud,tag=ozero,limit=1] run function meteor_miners:player/cubefinder/ray
 scoreboard players operation *TempRayX Find -= *TempCubeX Find
 scoreboard players operation *TempRayY Find -= *TempCubeY Find
 scoreboard players operation *TempRayZ Find -= *TempCubeZ Find

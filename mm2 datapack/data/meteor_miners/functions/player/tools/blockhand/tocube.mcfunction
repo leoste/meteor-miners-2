@@ -1,6 +1,6 @@
-execute if score *Temp FindCubeSide matches 0 as @e[type=minecraft:area_effect_cloud,name=cube,tag=core] if score @s CubeId = *Temp ToolBlockCubeId run function meteor_miners:player/tools/blockhand/westfromcube
-execute if score *Temp FindCubeSide matches 1 as @e[type=minecraft:area_effect_cloud,name=cube,tag=core] if score @s CubeId = *Temp ToolBlockCubeId run function meteor_miners:player/tools/blockhand/eastfromcube
-execute if score *Temp FindCubeSide matches 2 as @e[type=minecraft:area_effect_cloud,name=cube,tag=core] if score @s CubeId = *Temp ToolBlockCubeId run function meteor_miners:player/tools/blockhand/upfromcube
-execute if score *Temp FindCubeSide matches 3 as @e[type=minecraft:area_effect_cloud,name=cube,tag=core] if score @s CubeId = *Temp ToolBlockCubeId run function meteor_miners:player/tools/blockhand/downfromcube
-execute if score *Temp FindCubeSide matches 4 as @e[type=minecraft:area_effect_cloud,name=cube,tag=core] if score @s CubeId = *Temp ToolBlockCubeId run function meteor_miners:player/tools/blockhand/northfromcube
-execute if score *Temp FindCubeSide matches 5 as @e[type=minecraft:area_effect_cloud,name=cube,tag=core] if score @s CubeId = *Temp ToolBlockCubeId run function meteor_miners:player/tools/blockhand/southfromcube
+execute if score *Temp FindCubeSide matches 0 as @e[type=minecraft:area_effect_cloud,tag=cube,tag=core] if score @s CubeId = *Temp ToolBlockCubeId run function meteor_miners:player/tools/blockhand/westfromcube
+execute if score *Temp FindCubeSide matches 1 as @e[type=minecraft:area_effect_cloud,tag=cube,tag=core] if score @s CubeId = *Temp ToolBlockCubeId run function meteor_miners:player/tools/blockhand/eastfromcube
+execute if score *Temp FindCubeSide matches 2 as @e[type=minecraft:area_effect_cloud,tag=cube,tag=core] if score @s CubeId = *Temp ToolBlockCubeId run function meteor_miners:player/tools/blockhand/upfromcube
+execute if score *Temp FindCubeSide matches 3 as @e[type=minecraft:area_effect_cloud,tag=cube,tag=core] if score @s CubeId = *Temp ToolBlockCubeId run function meteor_miners:player/tools/blockhand/downfromcube
+execute if score *Temp FindCubeSide matches 4 as @e[type=minecraft:area_effect_cloud,tag=cube,tag=core] if score @s CubeId = *Temp ToolBlockCubeId run function meteor_miners:player/tools/blockhand/northfromcube
+execute if score *Temp FindCubeSide matches 5 as @e[type=minecraft:area_effect_cloud,tag=cube,tag=core] if score @s CubeId = *Temp ToolBlockCubeId run function meteor_miners:player/tools/blockhand/southfromcube

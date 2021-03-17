@@ -22,7 +22,7 @@ scoreboard players add *TempUp CubeCoreY 1
 scoreboard players remove *TempNorth CubeCoreZ 1
 scoreboard players add *TempSouth CubeCoreZ 1
 
-execute as @e[type=minecraft:area_effect_cloud,name=cube,tag=potential_from] run function meteor_miners:object/cube/connect/compare_cube
+execute as @e[type=minecraft:area_effect_cloud,tag=cube,tag=potential_from] run function meteor_miners:object/cube/connect/compare_cube
 
 execute unless score *TempWest CubeId = @s CubeId run scoreboard players operation @s CubeWestId = *TempWest CubeId
 execute unless score *TempEast CubeId = @s CubeId run scoreboard players operation @s CubeEastId = *TempEast CubeId

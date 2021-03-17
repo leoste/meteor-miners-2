@@ -1,2 +1,3 @@
 scoreboard players operation @s SeatId = *Counter SeatId
-data merge entity @s {CustomName:"\"seat\""}
+tag @s add seat
+tag @s remove create_seat

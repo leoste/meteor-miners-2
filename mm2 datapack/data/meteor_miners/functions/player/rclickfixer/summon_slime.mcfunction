@@ -1,2 +1,2 @@
-summon minecraft:slime 0.0 0.0 0.0 {CustomName:"\"create_rclickable\"",NoAI:1,NoGravity:1,Invulnerable:1,Size:1,Silent:1,ActiveEffects:[{Id:14,Amplifier:0,Duration:20000000,ShowParticles:0b}]}
-execute as @e[type=minecraft:slime,name=create_rclickable,x=0,y=0,z=0,dx=0,dy=0,dz=0] run function meteor_miners:player/rclickfixer/slime_setup
+summon minecraft:slime 0.0 0.0 0.0 {Tags:["create_rclickable"],NoAI:1,NoGravity:1,Invulnerable:1,Size:1,Silent:1,ActiveEffects:[{Id:14,Amplifier:0,Duration:20000000,ShowParticles:0b}]}
+execute as @e[type=minecraft:slime,tag=create_rclickable,x=0,y=0,z=0,dx=0,dy=0,dz=0] run function meteor_miners:player/rclickfixer/slime_setup

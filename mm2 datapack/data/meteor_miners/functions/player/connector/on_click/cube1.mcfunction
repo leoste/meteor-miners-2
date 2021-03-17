@@ -2,7 +2,7 @@
 scoreboard players operation @s ConCubeToId = *Temp FindCubeId
 scoreboard players operation *Temp ConCubeFromId = @s ConCubeFromId
 scoreboard players operation *Temp ConCubeToId = @s ConCubeToId
-execute as @e[type=minecraft:area_effect_cloud,name=cube] run function meteor_miners:player/connector/on_click/cube_prepare
+execute as @e[type=minecraft:area_effect_cloud,tag=cube] run function meteor_miners:player/connector/on_click/cube_prepare
 execute if score @s ConDirection matches 1 run function meteor_miners:object/cube/connect/run/eastwest
 execute if score @s ConDirection matches 0 run function meteor_miners:object/cube/connect/run/westeast
 execute if score @s ConDirection matches 3 run function meteor_miners:object/cube/connect/run/downup

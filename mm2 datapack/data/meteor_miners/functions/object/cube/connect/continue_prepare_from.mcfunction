@@ -8,4 +8,4 @@ scoreboard players operation *Temp CubeCoreY -= *Temp2 CubeCoreY
 scoreboard players operation *Temp CubeCoreY += *Temp1 CubeCoreY
 scoreboard players operation *Temp CubeCoreZ -= *Temp2 CubeCoreZ
 scoreboard players operation *Temp CubeCoreZ += *Temp1 CubeCoreZ
-execute as @e[type=minecraft:area_effect_cloud,name=cube] if score @s CubeCoreId = *Temp2 CubeCoreId run function meteor_miners:object/cube/connect/from_cube
+execute as @e[type=minecraft:area_effect_cloud,tag=cube] if score @s CubeCoreId = *Temp2 CubeCoreId run function meteor_miners:object/cube/connect/from_cube

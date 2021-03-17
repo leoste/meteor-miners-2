@@ -1,2 +1,2 @@
 function meteor_miners:object/block/disconnect/before_disconnect
-execute as @e[type=minecraft:area_effect_cloud,name=cube,tag=disconnecting] if score @s BlockId = *Temp BlockId run function meteor_miners:object/block/disconnect/cube
+execute as @e[type=minecraft:area_effect_cloud,tag=cube,tag=disconnecting] if score @s BlockId = *Temp BlockId run function meteor_miners:object/block/disconnect/cube
