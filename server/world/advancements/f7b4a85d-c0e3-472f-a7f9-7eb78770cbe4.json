@@ -803,12 +803,6 @@
     },
     "done": true
   },
-  "minecraft:recipes/building_blocks/oak_planks": {
-    "criteria": {
-      "has_log": "2019-03-20 17:48:28 +0200"
-    },
-    "done": true
-  },
   "minecraft:recipes/decorations/light_gray_banner": {
     "criteria": {
       "has_light_gray_wool": "2019-03-21 21:02:38 +0200"
@@ -881,12 +875,6 @@
     },
     "done": true
   },
-  "minecraft:recipes/building_blocks/birch_planks": {
-    "criteria": {
-      "has_log": "2019-04-28 15:41:44 +0300"
-    },
-    "done": true
-  },
   "minecraft:recipes/decorations/orange_banner": {
     "criteria": {
       "has_orange_wool": "2019-03-20 19:05:26 +0200"
@@ -938,12 +926,6 @@
   "minecraft:recipes/misc/iron_nugget_from_blasting": {
     "criteria": {
       "has_chainmail_helmet": "2019-04-28 16:02:01 +0300"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/acacia_planks": {
-    "criteria": {
-      "has_logs": "2019-03-20 18:50:53 +0200"
     },
     "done": true
   },
@@ -1241,5 +1223,5 @@
     },
     "done": true
   },
-  "DataVersion": 2227
+  "DataVersion": 2586
 }
