@@ -1,5 +1,3 @@
-function meteor_miners:player/cubefinder/run
-
 # something to tp blocks that need to do so
 scoreboard players operation *Temp ToolBlockCubeId = @s ToolBlockCubeId
 

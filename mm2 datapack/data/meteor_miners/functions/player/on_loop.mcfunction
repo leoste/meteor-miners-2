@@ -1,6 +1,11 @@
 # this is also part of the below-mentioned hacky fix
 scoreboard players operation *Temp SlimeId = @s SlimeId
 
+# get block that is looked at and if needed see if hand block can fit. i just do it here cause this info is needed in many places
+function meteor_miners:player/cubefinder/run
+scoreboard players set *TempVerify Calc -1
+execute unless score *Temp FindCubeId matches -1 if score @s ToolBlockState matches 1 run function meteor_miners:player/verifyplace/run
+
 # run different actions a player might be doing
 execute if entity @s[nbt={SelectedItem:{tag:{ItemType:"tool"}}}] run function meteor_miners:player/tools/on_tool
 
