@@ -70,11 +70,6 @@ scoreboard players operation *Temp1 Calc /= *2PI/360m Constant
 
 scoreboard players operation @s CubeAngSpeed += *Temp1 Calc
 
-# very hacky solution to the problem but hey it works
-execute if score @s CubeAngSpeed matches -64..-1 run scoreboard players set @s CubeAngSpeed 0
-execute if score @s CubeAngSpeed matches 1..64 run scoreboard players set @s CubeAngSpeed 0
-
-
 # vertical speed
 
 # NOTE: theoretically I should've extended the bottom block's functionality to include vertical rotation too, but i'm TOO lazy to do that +
@@ -113,11 +108,6 @@ scoreboard players operation *Temp1 Calc *= *1000 Constant
 scoreboard players operation *Temp1 Calc /= *2PI/360m Constant
 
 scoreboard players operation @s CubeVerSpeed += *Temp1 Calc
-
-# very hacky solution to the problem but hey it works
-execute if score @s CubeVerSpeed matches -64..-1 run scoreboard players set @s CubeVerSpeed 0
-execute if score @s CubeVerSpeed matches 1..64 run scoreboard players set @s CubeVerSpeed 0
-
 
 # calculate next point where to go
 # if there is no rotation then skip calculating radiuses etc because otherwise we would get a divide by zero
@@ -220,3 +210,14 @@ scoreboard players operation *Fire1 Calc = *Info SeatInputRotY
 scoreboard players operation *Fire0 Calc = *Info SeatInputRotX
 scoreboard players operation *Info SeatInputRotY -= *TempRotX1 Calc
 scoreboard players operation *Info SeatInputRotX -= *TempRotY Calc
+
+# sometimes calculations never want to go to 0. a bit less hacky solution to the problem and hey it works
+execute if score @s CubeStrSpeed matches 1.. if score @s CubeStrSpeedOld = @s CubeStrSpeed run scoreboard players remove @s CubeStrSpeed 1
+execute if score @s CubeStrSpeed matches ..-1 if score @s CubeStrSpeedOld = @s CubeStrSpeed run scoreboard players add @s CubeStrSpeed 1
+execute if score @s CubeAngSpeed matches 1.. if score @s CubeAngSpeedOld = @s CubeAngSpeed run scoreboard players remove @s CubeAngSpeed 1
+execute if score @s CubeAngSpeed matches ..-1 if score @s CubeAngSpeedOld = @s CubeAngSpeed run scoreboard players add @s CubeAngSpeed 1
+execute if score @s CubeVerSpeed matches 1.. if score @s CubeVerSpeedOld = @s CubeVerSpeed run scoreboard players remove @s CubeVerSpeed 1
+execute if score @s CubeVerSpeed matches ..-1 if score @s CubeVerSpeedOld = @s CubeVerSpeed run scoreboard players add @s CubeVerSpeed 1
+scoreboard players operation @s CubeStrSpeedOld = @s CubeStrSpeed
+scoreboard players operation @s CubeAngSpeedOld = @s CubeAngSpeed
+scoreboard players operation @s CubeVerSpeedOld = @s CubeVerSpeed

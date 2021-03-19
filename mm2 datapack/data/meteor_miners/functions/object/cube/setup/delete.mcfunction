@@ -41,6 +41,9 @@ scoreboard objectives remove CubeAngSpeed
 scoreboard objectives remove CubeVerSpeed
 scoreboard objectives remove CubeWeight
 scoreboard objectives remove CubeTotalWeight
+scoreboard objectives remove CubeStrSpeedOld
+scoreboard objectives remove CubeAngSpeedOld
+scoreboard objectives remove CubeVerSpeedOld
 
 scoreboard objectives remove CubeNorthForce
 scoreboard objectives remove CubeSouthForce
