@@ -71,8 +71,8 @@ scoreboard players operation *Temp1 Calc /= *2PI/360m Constant
 scoreboard players operation @s CubeAngSpeed += *Temp1 Calc
 
 # very hacky solution to the problem but hey it works
-execute if score @s CubeAngSpeed matches -50..-1 run scoreboard players set @s CubeAngSpeed 0
-execute if score @s CubeAngSpeed matches 1..50 run scoreboard players set @s CubeAngSpeed 0
+execute if score @s CubeAngSpeed matches -64..-1 run scoreboard players set @s CubeAngSpeed 0
+execute if score @s CubeAngSpeed matches 1..64 run scoreboard players set @s CubeAngSpeed 0
 
 
 # vertical speed
@@ -115,8 +115,8 @@ scoreboard players operation *Temp1 Calc /= *2PI/360m Constant
 scoreboard players operation @s CubeVerSpeed += *Temp1 Calc
 
 # very hacky solution to the problem but hey it works
-execute if score @s CubeVerSpeed matches -50..-1 run scoreboard players set @s CubeVerSpeed 0
-execute if score @s CubeVerSpeed matches 1..50 run scoreboard players set @s CubeVerSpeed 0
+execute if score @s CubeVerSpeed matches -64..-1 run scoreboard players set @s CubeVerSpeed 0
+execute if score @s CubeVerSpeed matches 1..64 run scoreboard players set @s CubeVerSpeed 0
 
 
 # calculate next point where to go
