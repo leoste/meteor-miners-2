@@ -1,0 +1,3 @@
+# its called we do a little use ozero to convey rotation data from fire0 and fire1 into the raycast
+execute at @s as @e[x=0,y=0,z=0,dx=0,dy=0,dz=0,type=minecraft:area_effect_cloud,tag=ozero,limit=1] run function meteor_miners:object/cube/update_structure/cube_block/weapon/ozero
+execute at @s rotated as @e[x=0,y=0,z=0,dx=0,dy=0,dz=0,type=minecraft:area_effect_cloud,tag=ozero,limit=1] run function meteor_miners:object/cube/update_structure/cube_block/weapon/rotated

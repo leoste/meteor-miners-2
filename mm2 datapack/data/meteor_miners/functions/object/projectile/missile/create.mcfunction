@@ -1,0 +1,2 @@
+summon minecraft:area_effect_cloud ~ ~ ~ {Tags:["create_missile"],Age:-2147483648,Duration:-1,WaitTime:-2147483648}
+execute at @s as @e[x=0.0,y=0.0,z=0.0,dx=0.0,dz=0.0,dy=0.0,type=minecraft:area_effect_cloud,tag=create_missile] run function meteor_miners:object/projectile/missile/on_create
