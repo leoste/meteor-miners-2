@@ -51,6 +51,10 @@ scoreboard objectives add CubeAngSpeed dummy
 scoreboard objectives add CubeVerSpeed dummy
 scoreboard objectives add CubeWeight dummy
 scoreboard objectives add CubeTotalWeight dummy
+#momentum hackfix
+scoreboard objectives add CubeStrSpeedOld dummy
+scoreboard objectives add CubeAngSpeedOld dummy
+scoreboard objectives add CubeVerSpeedOld dummy
 
 # force calculations
 scoreboard objectives add CubeNorthForce dummy

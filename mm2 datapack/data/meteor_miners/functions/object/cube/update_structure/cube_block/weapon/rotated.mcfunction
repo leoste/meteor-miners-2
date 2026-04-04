@@ -1,0 +1,1 @@
+execute if score @s BlockType matches 13 run function meteor_miners:object/projectile/gunfire/create

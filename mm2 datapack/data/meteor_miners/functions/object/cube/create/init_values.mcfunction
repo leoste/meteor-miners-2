@@ -1,6 +1,7 @@
 scoreboard players operation @s CubeId = *Counter CubeId
 scoreboard players operation @s CubeCoreId = @s CubeId
-data merge entity @s {CustomName:"\"cube\""}
+tag @s add cube
+tag @s remove create_cube
 scoreboard players add *Counter CubeId 1
 
 scoreboard players set @s CubeNorthId -1

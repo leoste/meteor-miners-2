@@ -19,8 +19,8 @@ scoreboard players operation *Temp BlockPurpose = @s BlockPurpose
 scoreboard players operation @s CubeId = *Temp2 CubeId
 
 function meteor_miners:object/cube/create/marked_cube
-execute as @e[type=minecraft:area_effect_cloud,name=cube,tag=marked] run function meteor_miners:object/block/core/on_create/cube1
+execute as @e[type=minecraft:area_effect_cloud,tag=cube,tag=marked] run function meteor_miners:object/block/core/on_create/cube1
 function meteor_miners:object/cube/create/marked_core
-execute as @e[type=minecraft:area_effect_cloud,name=cube,tag=marked] run function meteor_miners:object/block/core/on_create/core
+execute as @e[type=minecraft:area_effect_cloud,tag=cube,tag=marked] run function meteor_miners:object/block/core/on_create/core
 
 function meteor_miners:object/block/block_on_create_after

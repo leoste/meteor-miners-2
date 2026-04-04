@@ -1,2 +1,2 @@
 scoreboard players operation *Temp BlockId = @s ToolBlockId
-execute as @e[type=minecraft:armor_stand,name=block] if score @s BlockId = *Temp BlockId run function meteor_miners:player/tools/rotate/block_rotate
+execute as @e[type=minecraft:armor_stand,tag=block] if score @s BlockId = *Temp BlockId run function meteor_miners:player/tools/rotate/block_rotate
