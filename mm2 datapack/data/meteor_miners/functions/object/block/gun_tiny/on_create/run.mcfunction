@@ -2,6 +2,7 @@ function meteor_miners:object/block/on_create
 
 scoreboard players set @s BlockType 13
 scoreboard players set @s BlockPurpose 5
+scoreboard players set @s BlockHealth 150
 
 scoreboard players operation *Temp BlockId = @s BlockId
 scoreboard players operation *Temp1 CubeId = *Counter CubeId

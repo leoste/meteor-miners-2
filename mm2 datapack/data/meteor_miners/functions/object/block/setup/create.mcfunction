@@ -38,3 +38,6 @@ scoreboard objectives add BlockPurpose dummy
 # mostly just block rotation, meaning of values depends on each block
 scoreboard objectives add BlockData dummy
 scoreboard objectives add BlockDataOld dummy
+
+# lol selfexplanatory
+scoreboard objectives add BlockHealth dummy

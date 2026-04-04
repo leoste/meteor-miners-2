@@ -3,3 +3,4 @@ scoreboard objectives remove BlockType
 scoreboard objectives remove BlockPurpose
 scoreboard objectives remove BlockData
 scoreboard objectives remove BlockDataOld
+scoreboard objectives remove BlockHealth
